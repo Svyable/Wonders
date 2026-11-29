@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Validate provenance and generated artifact consistency."""
+from pathlib import Path
+import json, re
+ROOT=Path(__file__).resolve().parents[1]
+data=json.loads((ROOT/"source/subsurface/catalogue.json").read_text())
+sources={s["id"]:s for s in data["sources"]}
+sites={s["id"]:s for s in data["sites"]}
+assert len(sources)==len(data["sources"])
+assert len(sites)==len(data["sites"])
+assert len({f["id"] for f in data["features"]})==len(data["features"])
+assert data["registration"]["rawScans"] is False
+for f in data["features"]:
+    assert f["site"] in sites and f["evidence"] in ("explored","detected","disputed")
+    assert f["sources"] and all(s in sources for s in f["sources"])
+    assert f["datum"] and f["note"] and f["method"]
+    assert f["depth"] is None or 0<=f["depth"][0]<=f["depth"][1]
+    if f["geometry"]=="hypothesis": assert f["evidence"]=="disputed"
+    if f["depth"] is None: assert f["geometry"] in ("unlocated","hypothesis")
+    if "sar" in f["sources"]: assert "retraction" in f["sources"] and f["evidence"]=="disputed"
+assert sources["sar"]["status"]=="retracted"
+assert all(s["url"].startswith("https://") for s in sources.values())
+page=(ROOT/"beneath/index.html").read_text()
+embedded=re.search(r'<script id="catalogue" type="application/json">(.*?)</script>',page,re.S)
+assert embedded and json.loads(embedded.group(1))==data
+assert "__CATALOGUE__" not in page
+assert 'id="disputed" type="checkbox">' in page
+template=(ROOT/"source/subsurface/template.html").read_text()
+payload=json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
+assert page==template.replace("__CATALOGUE__",payload)
+print("Subsurface catalogue contract passed")

@@ -1,0 +1,34 @@
+name: BENEATH contract
+on:
+  pull_request:
+    paths:
+      - 'source/subsurface/**'
+      - 'beneath/**'
+      - 'tests/subsurface_contract.py'
+      - '.github/workflows/beneath.yml'
+  push:
+    paths:
+      - 'source/subsurface/**'
+      - 'beneath/**'
+      - 'tests/subsurface_contract.py'
+      - '.github/workflows/beneath.yml'
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python tests/subsurface_contract.py
+      - run: python source/subsurface/build.py
+      - run: git diff --exit-code -- beneath/index.html
+      - name: Check embedded JavaScript syntax
+        run: |
+          python -c 'import re,pathlib; p=pathlib.Path("beneath/index.html").read_text(); pathlib.Path("/tmp/beneath.js").write_text(re.search(r"<script>\n(.*?)</script>",p,re.S).group(1))'
+          node --check /tmp/beneath.js
