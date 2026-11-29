@@ -1,0 +1,60 @@
+"""Exercise the generated BENEATH page offline, desktop and mobile."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True)
+    for width,height in [(1440,900),(390,844)]:
+        page=browser.new_page(viewport={"width":width,"height":height},accept_downloads=True)
+        errors=[]
+        page.on("pageerror",lambda err: errors.append(str(err)))
+        page.route("https://*",lambda route:route.abort())
+        page.goto((ROOT/"beneath/index.html").as_uri())
+        assert page.locator("#records button").count()==7
+        assert not page.locator("#disputed").is_checked()
+        assert page.locator("#section [data-id='khafre-shafts']").count()==0
+        page.select_option("#depth","800")
+        page.select_option("#view","orbit")
+        assert page.locator("#orbitControls").is_visible()
+        page.check("#disputed")
+        assert page.locator("#warning").is_visible()
+        assert page.locator("#section [data-id='khafre-shafts']").count()==1
+        def slider(id,value):
+            page.locator("#"+id).evaluate("(e,v)=>{e.value=String(v);e.dispatchEvent(new Event('input',{bubbles:true}))}",value)
+        slider("near",100)
+        slider("far",200)
+        assert page.locator("#nearOut").inner_text()=="100 m"
+        assert page.locator("#farOut").inner_text()=="200 m"
+        assert page.locator("#section [data-id='osiris']").count()==0
+        assert page.locator("#section [data-id='khafre-shafts']").count()==1
+        before=page.locator("#section [data-id='khafre-shafts']").inner_html()
+        slider("az",-60)
+        assert page.locator("#section [data-id='khafre-shafts']").inner_html()!=before
+        with page.expect_download() as download:
+            page.click("#export")
+        assert download.value.suggested_filename.endswith(".svg")
+        page.click("#descend")
+        page.wait_for_timeout(250)
+        assert int(page.locator("#near").input_value())>0
+        page.click("#descend")
+        page.select_option("#view","matrix")
+        assert page.locator("#matrixPanel").is_visible()
+        assert page.locator("#matrix tbody tr").count()==10
+        assert page.locator("#export").is_disabled()
+        page.select_option("#method","Muon radiography")
+        assert page.locator("#matrix tbody tr").count()==2
+        page.select_option("#method","")
+        slider("year",2017)
+        assert page.locator("#matrix tbody tr").count()==2
+        assert page.locator("#warning").is_visible()
+        slider("year",2026)
+        page.select_option("#site","hawara")
+        assert page.locator("#matrix tbody tr").count()==1
+        page.select_option("#view","orbit")
+        assert "No local-depth geometry" in page.locator("#section").inner_text()
+        assert not page.locator("#warning").is_visible()
+        assert not errors,(width,errors)
+        page.close()
+        print(width,"BENEATH browser interactions passed")
+    browser.close()
