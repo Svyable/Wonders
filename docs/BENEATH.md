@@ -8,7 +8,7 @@ Open `beneath/index.html` directly in a browser. This independent pilot avoids c
 - Horizontal spacing is categorical, not spatial. WGS84 anchors are copied from the main site registry; no feature coordinates or shared vertical datum have been established. Depths are relative to each local surface. A facade offset or corridor length is not a depth.
 - The deep shaft illustration encodes eight shafts and the reported 648 m depth only. Spiral pitch, shaft diameter and positions are arbitrary display choices; the two reported cubes remain catalogue-only because their placement is uncertain.
 - No raw SAR, muon, GPR, ERT, LiDAR or other measured scans are embedded. Do not label the diagrams tomograms. No copied research figures or third-party images are redistributed.
-- Knowledge-year filtering is based on recorded discovery/report years (the Hawara record uses a reference-era marker, not a discovery date). It does not change architecture in antiquity.
+- Knowledge-year filtering is based on recorded discovery/report years (the Hawara record uses a reference-era marker, not a discovery date). It does not change architecture in antiquity. Current retraction and hypothesis warnings remain visible at all knowledge years to avoid misleading historical playback.
 
 ## Scope
 
