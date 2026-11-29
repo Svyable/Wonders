@@ -17,3 +17,9 @@ Round 01 delivers a structured research registry, metric local-depth sections, e
 ## Next
 
 Register feature-level geometry using authoritative plans, CRS/vertical datum and uncertainty; acquire rights-cleared processed data with acquisition metadata; integrate the independent panel with the existing Giza atlas; add three-dimensional clipping, geological context, survey footprints and comparative tomography. Preserve the offline shell and require evidence separation in regression tests.
+
+## Round 02 — comparative orbit and method matrix
+
+The new orthographic view projects local-depth intervals into categorical display lanes, not real-world x/z positions. Orbit with drag or sliders; set near/far depth planes; use Descend to animate a moving depth window. Clipping intersects the original-depth helices rather than stretching their depth to fit the visible interval. Shaft radius, pitch and placement are illustrative, not measured; claimed cubes remain unregistered. Vertical scale is metric at a given camera setting, with normal foreshortening at nonzero elevation. No common vertical datum or instrument volume is claimed.
+
+Survey comparison is a method-by-feature matrix derived from the catalogue. A check is a listed association, not independent validation. Both views share evidence, date, method and site filters. SVG export is available for depth and orbit views only. Current evidence warnings remain visible. Run `node tests/subsurface_orbit.test.js` for deterministic projection, clipping and lane checks. Browser testing and root-shell integration remain separate steps.

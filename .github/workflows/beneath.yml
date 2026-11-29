@@ -5,12 +5,14 @@ on:
       - 'source/subsurface/**'
       - 'beneath/**'
       - 'tests/subsurface_contract.py'
+      - 'tests/subsurface_orbit.test.js'
       - '.github/workflows/beneath.yml'
   push:
     paths:
       - 'source/subsurface/**'
       - 'beneath/**'
       - 'tests/subsurface_contract.py'
+      - 'tests/subsurface_orbit.test.js'
       - '.github/workflows/beneath.yml'
 permissions:
   contents: read
@@ -26,6 +28,7 @@ jobs:
         with:
           node-version: '22'
       - run: python tests/subsurface_contract.py
+      - run: node tests/subsurface_orbit.test.js
       - run: python source/subsurface/build.py
       - run: git diff --exit-code -- beneath/index.html
       - name: Check embedded JavaScript syntax
