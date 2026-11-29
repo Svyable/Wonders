@@ -62,3 +62,7 @@ This release replaces the handmade map art with an embedded NASA Blue Marble com
 The new **Discoveries** tab opens an original interactive remote-sensing laboratory with five documented archaeological studies (Angkor, Caracol, Guatemala Maya lowlands, Campeche, and Bolivia Casarabe). Reveal illustrative under-canopy earthwork geometry, toggle feature outlines, follow scholarly links, or fly to the study region on Earth. These views illustrate evidence types; they are *not genuine LiDAR DEMs* or exact surveyed layouts. See `docs/SATELLITE_AND_LIDAR.md` and `source/discoveries.json` for evidence provenance and licensing.
 
 Rebuild: `python source/build.py`. Extra checks: `python tests/discovery_contract.py`, `python tests/globe_discovery_regression.py` and the existing `tests/timeportal_regression.py`.
+
+## BENEATH — Round 01
+
+Open [`beneath/index.html`](beneath/index.html) for the independent offline Giza depth explorer and Hawara catalogue pilot. See [research provenance and limitations](docs/BENEATH.md). Rebuild with `python source/subsurface/build.py`; validate with `python tests/subsurface_contract.py`. The existing root atlas is unchanged.

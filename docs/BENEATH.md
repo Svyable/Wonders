@@ -1,0 +1,19 @@
+# BENEATH — round 01
+
+Open `beneath/index.html` directly in a browser. This independent pilot avoids changing the existing compressed legacy atlas or generated root application. Rebuild with `python source/subsurface/build.py`; validate with `python tests/subsurface_contract.py`.
+
+## Evidence and registration
+
+- Source-linked observations are distinct from interpretive and disputed geometry. The 2022 Khufu SAR paper was retracted on 10 August 2026; the 2025 Khafre claims are separate, disputed press-reported hypotheses.
+- Horizontal spacing is categorical, not spatial. WGS84 anchors are copied from the main site registry; no feature coordinates or shared vertical datum have been established. Depths are relative to each local surface. A facade offset or corridor length is not a depth.
+- The deep shaft illustration encodes eight shafts and the reported 648 m depth only. Spiral pitch, shaft diameter and positions are arbitrary display choices; the two reported cubes remain catalogue-only because their placement is uncertain.
+- No raw SAR, muon, GPR, ERT, LiDAR or other measured scans are embedded. Do not label the diagrams tomograms. No copied research figures or third-party images are redistributed.
+- Knowledge-year filtering is based on recorded discovery/report years (the Hawara record uses a reference-era marker, not a discovery date). It does not change architecture in antiquity.
+
+## Scope
+
+Round 01 delivers a structured research registry, metric local-depth sections, evidence and method filters, source inspection, knowledge-year playback, SVG export and a second site catalogue pilot. Not yet delivered: common geospatial registration, true 3D clipping, geological models, instrument volume ingestion, measured assets, historical architecture timeline synchronization, root UI integration, browser regression.
+
+## Next
+
+Register feature-level geometry using authoritative plans, CRS/vertical datum and uncertainty; acquire rights-cleared processed data with acquisition metadata; integrate the independent panel with the existing Giza atlas; add three-dimensional clipping, geological context, survey footprints and comparative tomography. Preserve the offline shell and require evidence separation in regression tests.

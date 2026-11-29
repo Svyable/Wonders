@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "asOf": "2026-11-29",
+  "sites": [
+    {
+      "id": "giza",
+      "name": "Giza Plateau",
+      "lat": 29.9792,
+      "lon": 31.1342
+    },
+    {
+      "id": "hawara",
+      "name": "Hawara",
+      "lat": 29.2742,
+      "lon": 30.8992
+    }
+  ],
+  "registration": {
+    "horizontal": "WGS84 site anchors copied from source/sites.json; not surveyed feature coordinates",
+    "vertical": "Positive depth below each feature's local reference surface; not a common elevation datum",
+    "featureCoordinates": null,
+    "rawScans": false,
+    "geometryRights": "Original schematic geometry only; no copied figures or raw scan assets"
+  },
+  "sources": [
+    {
+      "id": "osiris",
+      "title": "Hawass — Discovery of the Osiris Shaft at Giza",
+      "url": "https://giza.fas.harvard.edu/pubdocs/476/full/",
+      "status": "excavation archive",
+      "year": 2007
+    },
+    {
+      "id": "bigvoid",
+      "title": "Morishima et al. — Discovery of a big void in Khufu’s Pyramid",
+      "url": "https://doi.org/10.1038/nature24647",
+      "status": "peer-reviewed",
+      "year": 2017
+    },
+    {
+      "id": "nfc",
+      "title": "Procureur et al. — Precise characterization of a corridor-shaped structure",
+      "url": "https://doi.org/10.1038/s41467-023-36351-0",
+      "status": "peer-reviewed",
+      "year": 2023
+    },
+    {
+      "id": "ndt",
+      "title": "Localization and shape determination using non-destructive testing",
+      "url": "https://doi.org/10.1016/j.ndteint.2023.102809",
+      "status": "peer-reviewed",
+      "year": 2023
+    },
+    {
+      "id": "west",
+      "title": "GPR and ERT Exploration in the Western Cemetery",
+      "url": "https://doi.org/10.1002/arp.1940",
+      "status": "peer-reviewed",
+      "year": 2024
+    },
+    {
+      "id": "fusion",
+      "title": "Confirmation of the North Face Corridor using multi-modal image fusion",
+      "url": "https://doi.org/10.1038/s41598-025-91115-8",
+      "status": "peer-reviewed",
+      "year": 2025
+    },
+    {
+      "id": "ert",
+      "title": "Investigation of the North Face Corridor using electrical resistivity tomography",
+      "url": "https://doi.org/10.1038/s41598-025-29081-4",
+      "status": "peer-reviewed",
+      "year": 2025
+    },
+    {
+      "id": "menkaure",
+      "title": "Detection of two anomalies behind the eastern face of Menkaure Pyramid",
+      "url": "https://doi.org/10.1016/j.ndteint.2025.103331",
+      "status": "peer-reviewed",
+      "year": 2025
+    },
+    {
+      "id": "menkaure-tum",
+      "title": "TUM — Detection of air-filled anomalies in Menkaure Pyramid",
+      "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/detection-of-air-filled-anomalies-in-menkaure-pyramid-could-indicate-new-entrance",
+      "status": "institutional report",
+      "year": 2025
+    },
+    {
+      "id": "sar",
+      "title": "Biondi and Malanga — Synthetic Aperture Radar Doppler Tomography",
+      "url": "https://doi.org/10.3390/rs14205231",
+      "status": "retracted",
+      "year": 2022
+    },
+    {
+      "id": "khafre",
+      "title": "Khafre Project — March 2025 claims, reported and critically assessed",
+      "url": "https://english.ahram.org.eg/NewsContent/50/1224/544236/AlAhram-Weekly/Heritage/Controversy-over-Pyramid-claims.aspx",
+      "status": "reported claim and critique",
+      "year": 2025
+    },
+    {
+      "id": "afp",
+      "title": "AFP — assessment of claims beneath Khafre",
+      "url": "https://factcheck.afp.com/doc.afp.com.42LQ7G3",
+      "status": "independent reporting",
+      "year": 2025
+    },
+    {
+      "id": "retraction",
+      "title": "Remote Sensing — formal retraction, 10 August 2026",
+      "url": "https://doi.org/10.3390/rs18162679",
+      "status": "retraction notice",
+      "year": 2026
+    },
+    {
+      "id": "hawara",
+      "title": "UCL Digital Egypt — Hawara",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/hawara1/index.html",
+      "status": "archaeological reference",
+      "year": 2000
+    }
+  ],
+  "features": [
+    {
+      "id": "osiris",
+      "site": "giza",
+      "zone": "Osiris Shaft",
+      "name": "Osiris Shaft",
+      "evidence": "explored",
+      "year": 1999,
+      "method": [
+        "Excavation"
+      ],
+      "depth": [
+        0,
+        30
+      ],
+      "datum": "local shaft entrance; approximate",
+      "geometry": "schematic",
+      "metrics": "Approximately 30 m deep",
+      "sources": [
+        "osiris"
+      ],
+      "note": "Explored multilevel shaft; not evidence of a continuous pyramid-wide tunnel network."
+    },
+    {
+      "id": "bigvoid",
+      "site": "giza",
+      "zone": "Khufu",
+      "name": "ScanPyramids Big Void",
+      "evidence": "detected",
+      "year": 2017,
+      "method": [
+        "Muon radiography"
+      ],
+      "depth": null,
+      "datum": "inside pyramid; no ground-depth registration",
+      "geometry": "unlocated",
+      "metrics": "At least 30 m long; cross-section comparable to Grand Gallery",
+      "sources": [
+        "bigvoid"
+      ],
+      "note": "Three detector technologies; exact shape and inclination unresolved. Length is not depth."
+    },
+    {
+      "id": "nfc",
+      "site": "giza",
+      "zone": "Khufu",
+      "name": "North Face Corridor",
+      "evidence": "explored",
+      "year": 2023,
+      "method": [
+        "Muon radiography",
+        "GPR",
+        "UST",
+        "ERT",
+        "Endoscopy"
+      ],
+      "depth": null,
+      "datum": "inside north face; not depth below ground",
+      "geometry": "unlocated",
+      "metrics": "Approximately 9 m long, 2 m × 2 m cross-section",
+      "sources": [
+        "nfc",
+        "ndt",
+        "fusion",
+        "ert"
+      ],
+      "note": "Confirmed by complementary surveys and inspected by endoscope; no public point cloud included."
+    },
+    {
+      "id": "west-shallow",
+      "site": "giza",
+      "zone": "Western Cemetery",
+      "name": "Shallow L-shaped anomaly",
+      "evidence": "detected",
+      "year": 2024,
+      "method": [
+        "GPR",
+        "ERT"
+      ],
+      "depth": [
+        0,
+        2
+      ],
+      "datum": "local survey surface; approximate bounds",
+      "geometry": "schematic",
+      "metrics": "Within approximately 2 m of surface",
+      "sources": [
+        "west"
+      ],
+      "note": "Possible backfilled feature; shape interpretation is not an excavation result."
+    },
+    {
+      "id": "west-deep",
+      "site": "giza",
+      "zone": "Western Cemetery",
+      "name": "Deeper resistive anomaly",
+      "evidence": "detected",
+      "year": 2024,
+      "method": [
+        "ERT"
+      ],
+      "depth": [
+        3.5,
+        10
+      ],
+      "datum": "local survey surface",
+      "geometry": "schematic",
+      "metrics": "3.5–10 m deep; about 10 × 10 m horizontal extent",
+      "sources": [
+        "west"
+      ],
+      "note": "Highly resistive material or void; function and composition unresolved."
+    },
+    {
+      "id": "menkaure-a",
+      "site": "giza",
+      "zone": "Menkaure",
+      "name": "Eastern facade anomaly A",
+      "evidence": "detected",
+      "year": 2025,
+      "method": [
+        "GPR",
+        "UST",
+        "ERT"
+      ],
+      "depth": null,
+      "datum": "distance behind facade, not vertical depth",
+      "geometry": "unlocated",
+      "metrics": "1.4 m behind facade; 1 × 1.5 m",
+      "sources": [
+        "menkaure",
+        "menkaure-tum"
+      ],
+      "note": "Air-filled interpretation; an entrance remains a hypothesis."
+    },
+    {
+      "id": "menkaure-b",
+      "site": "giza",
+      "zone": "Menkaure",
+      "name": "Eastern facade anomaly B",
+      "evidence": "detected",
+      "year": 2025,
+      "method": [
+        "GPR",
+        "UST",
+        "ERT"
+      ],
+      "depth": null,
+      "datum": "distance behind facade, not vertical depth",
+      "geometry": "unlocated",
+      "metrics": "1.13 m behind facade; 0.9 × 0.7 m",
+      "sources": [
+        "menkaure",
+        "menkaure-tum"
+      ],
+      "note": "No direct entry documented in cited study."
+    },
+    {
+      "id": "sar-khufu",
+      "site": "giza",
+      "zone": "Khufu",
+      "name": "2022 SAR Doppler interpretation",
+      "evidence": "disputed",
+      "year": 2022,
+      "method": [
+        "SAR Doppler (proposed)"
+      ],
+      "depth": null,
+      "datum": "no independently established registration",
+      "geometry": "unlocated",
+      "metrics": "Method claim; not an independently verified subsurface measurement",
+      "sources": [
+        "sar",
+        "retraction"
+      ],
+      "note": "Paper retracted 10 August 2026 for methodological and statistical problems. Retraction does not apply to independent muon studies."
+    },
+    {
+      "id": "khafre-shafts",
+      "site": "giza",
+      "zone": "Khafre",
+      "name": "Eight claimed shafts and spiral paths",
+      "evidence": "disputed",
+      "year": 2025,
+      "method": [
+        "SAR Doppler (proposed)"
+      ],
+      "depth": [
+        0,
+        648
+      ],
+      "datum": "claimed depth below pyramid; not surveyed",
+      "geometry": "hypothesis",
+      "metrics": "Eight shafts; claimed 648 m depth",
+      "sources": [
+        "khafre",
+        "afp",
+        "sar",
+        "retraction"
+      ],
+      "note": "Press-reported claim; geometry, diameter, spiral pitch and horizontal placement not independently established. Illustration encodes count and claimed depth only."
+    },
+    {
+      "id": "khafre-cubes",
+      "site": "giza",
+      "zone": "Khafre",
+      "name": "Two claimed cubic structures",
+      "evidence": "disputed",
+      "year": 2025,
+      "method": [
+        "SAR Doppler (proposed)"
+      ],
+      "depth": null,
+      "datum": "relationship to shaft terminus claimed; exact vertical bounds unknown",
+      "geometry": "hypothesis",
+      "metrics": "Two cubes, reported ~80 m per side; accounts vary",
+      "sources": [
+        "khafre",
+        "afp"
+      ],
+      "note": "Shown in a separate size-comparison inset, not placed at a fabricated depth."
+    },
+    {
+      "id": "hawara",
+      "site": "hawara",
+      "zone": "Cult precinct",
+      "name": "Labyrinth footprint",
+      "evidence": "explored",
+      "year": 2000,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "no complete measured underground floor plan",
+      "geometry": "unlocated",
+      "metrics": "Archaeological site and historical accounts",
+      "sources": [
+        "hawara"
+      ],
+      "note": "Catalogue pilot only. 2000 is a reference-era navigation marker, not the discovery date; no underground geometry is invented."
+    }
+  ]
+}
