@@ -31,4 +31,13 @@ engine=(ROOT/"source/subsurface/orbit_engine.js").read_text()
 assert page==template.replace("__CATALOGUE__",payload).replace("__ORBIT_ENGINE__",engine)
 assert "__ORBIT_ENGINE__" not in page
 assert 'id="view"' in page and 'id="near"' in page and 'id="far"' in page
-print("Subsurface catalogue contract passed")
+assert data["spatial"]["verticalDatum"] is None
+assert data["spatial"]["unit"]=="m"
+assert all(i in sources for i in data["spatial"]["sourceIds"]+data["geology"]["sourceIds"])
+assert len(data["spatial"]["monuments"])==3
+for m in data["spatial"]["monuments"]:
+    assert len(m["corners"])==4
+    assert max(abs(sum(p[i] for p in m["corners"])/4-m["center"][i]) for i in (0,1))<0.2
+assert sum(s["count"] for s in data["geology"]["surveys"])==55
+assert all(f["depth"] is None for f in data["features"] if f["site"]=="teotihuacan")
+print("Subsurface catalogue and surface registration contract passed")

@@ -55,6 +55,21 @@ with sync_playwright() as p:
         assert "No local-depth geometry" in page.locator("#section").text_content()
         assert not page.locator("#warning").is_visible()
         assert not errors,(width,errors)
+        page.select_option("#site","giza")
+        page.select_option("#view","map")
+        assert page.locator("#section [data-zone]").count()==3
+        page.select_option("#view","geology")
+        assert page.locator("#geologyPanel").is_visible()
+        assert page.locator("#geologyPanel .geo-bar").count()==3
+        slider("year",2017)
+        assert "published in 2019" in page.locator("#geologyPanel").inner_text()
+        slider("year",2026)
+        page.select_option("#site","teotihuacan")
+        page.select_option("#view","matrix")
+        assert page.locator("#matrix tbody tr").count()==2
+        page.select_option("#view","map")
+        assert page.locator("#section [data-zone]").count()==0
+        assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")
     browser.close()

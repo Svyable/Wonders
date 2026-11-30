@@ -68,3 +68,5 @@ Rebuild: `python source/build.py`. Extra checks: `python tests/discovery_contrac
 Open [`beneath/index.html`](beneath/index.html) for the independent offline Giza depth explorer and Hawara catalogue pilot. See [research provenance and limitations](docs/BENEATH.md). Rebuild with `python source/subsurface/build.py`; validate with `python tests/subsurface_contract.py`. The existing root atlas is unchanged.
 
 BENEATH Round 02 adds an offline comparative 3D orbit, depth clipping and descent animation, and a survey-method matrix. Display lanes are schematic, not registered scan geometry. See [BENEATH methodology](docs/BENEATH.md).
+
+BENEATH Round 03 adds a surveyed local-grid surface plan, Giza hydrogeology research panel and Teotihuacan research records. Underground coordinates remain unregistered. See [BENEATH methodology](docs/BENEATH.md).
