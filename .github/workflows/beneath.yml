@@ -7,6 +7,10 @@ on:
       - 'tests/subsurface_contract.py'
       - 'tests/subsurface_orbit.test.js'
       - 'tests/subsurface_browser.py'
+      - 'tests/beneath_root_browser.py'
+      - 'source/template.html'
+      - 'source/build.py'
+      - 'index.html'
       - '.github/workflows/beneath.yml'
   push:
     paths:
@@ -15,6 +19,10 @@ on:
       - 'tests/subsurface_contract.py'
       - 'tests/subsurface_orbit.test.js'
       - 'tests/subsurface_browser.py'
+      - 'tests/beneath_root_browser.py'
+      - 'source/template.html'
+      - 'source/build.py'
+      - 'index.html'
       - '.github/workflows/beneath.yml'
 permissions:
   contents: read
@@ -42,3 +50,4 @@ jobs:
           python -m pip install playwright
           python -m playwright install --with-deps chromium
       - run: python tests/subsurface_browser.py
+      - run: python tests/beneath_root_browser.py

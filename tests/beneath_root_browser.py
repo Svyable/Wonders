@@ -1,0 +1,32 @@
+"""Exercise the embedded BENEATH application from WonderTime, offline."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+ROOT=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True)
+    for width,height in [(1440,900),(390,844)]:
+        page=browser.new_page(viewport={"width":width,"height":height})
+        errors=[]
+        page.on("pageerror",lambda error:errors.append(str(error)))
+        page.route("https://*",lambda route:route.abort())
+        page.goto((ROOT/"index.html").as_uri())
+        # Search is the mobile-friendly entry point.
+        page.locator("#query").fill("underground Hawara")
+        page.locator("#query").press("Enter")
+        expect(page.locator("#beneathArchive")).to_be_visible()
+        frame=page.frame_locator("#beneathFrame")
+        expect(frame.locator("#site")).to_have_value("hawara")
+        assert not frame.locator("#disputed").is_checked()
+        page.locator("#closeBeneath").click()
+        expect(page.locator("#beneathArchive")).not_to_be_visible()
+        page.locator("#query").fill("beneath Giza")
+        page.locator("#query").press("Enter")
+        expect(frame.locator("#site")).to_have_value("giza")
+        frame.locator("#view").select_option("map")
+        expect(frame.locator("#section [data-zone]")).to_have_count(3)
+        page.locator("#closeBeneath").click()
+        expect(page.locator("#beneathArchive")).not_to_be_visible()
+        assert not errors,errors
+        page.close()
+        print(width,"WonderTime / BENEATH integration PASS")
+    browser.close()

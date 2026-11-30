@@ -70,3 +70,5 @@ Open [`beneath/index.html`](beneath/index.html) for the independent offline Giza
 BENEATH Round 02 adds an offline comparative 3D orbit, depth clipping and descent animation, and a survey-method matrix. Display lanes are schematic, not registered scan geometry. See [BENEATH methodology](docs/BENEATH.md).
 
 BENEATH Round 03 adds a surveyed local-grid surface plan, Giza hydrogeology research panel and Teotihuacan research records. Underground coordinates remain unregistered. See [BENEATH methodology](docs/BENEATH.md).
+
+Open **Beneath** from the main navigation or search `underground Giza`, `underground Hawara`, or `underground Teotihuacan`. The embedded explorer works without network access. Rebuild both bundles with `python source/subsurface/build.py` followed by `python source/build.py`.
