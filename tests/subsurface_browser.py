@@ -104,6 +104,10 @@ with sync_playwright() as p:
         page.select_option("#site","qin")
         assert page.locator("#architecturePanel [data-model]").count()==0
         assert page.locator("#records button").count()==3
+        slider("year",1985)
+        assert page.locator("#records button").count()==1
+        assert "Soil mercury" in page.locator("#records").inner_text()
+        slider("year",2026)
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")
