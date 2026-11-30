@@ -76,3 +76,5 @@ Open **Beneath** from the main navigation or search `underground Giza`, `undergr
 BENEATH Round 04 adds a North Face Corridor measurement lab (two independent muon analyses, seven fitted parameters) and explicit data-access registry. No raw scans or geographic transform are claimed.
 
 BENEATH Round 05 expands the catalogue to 12 sites and 31 records, with a global site index and source-backed additional archaeological features.
+
+Try `underground Djoser`, `underground Cappadocia`, `beneath Chichén Itzá`, or `underground Durrington`. Select **Global site index** in BENEATH to compare all 12 locations. Saqqara and Derinkuyu are BENEATH-only entries for now.

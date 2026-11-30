@@ -41,3 +41,5 @@ The North Face Corridor lab transcribes Procureur et al. (2023), Table 1, includ
 ## Round 05 — global expansion
 
 Nine additional sites and 18 feature records. Existing WonderTime site anchors are reused; Saqqara (GeoNames Djoser anchor) and Derinkuyu (UNESCO component coordinates) are BENEATH-only locations. The Herculaneum record is explicitly regional, not positioned at Pompeii. Undated institutional references use 2026 access snapshots rather than invented discovery dates. Depth ranges for Djoser, Southern Tomb and Derinkuyu are approximate documented extents, not georeferenced shafts or measured cross-sections. Other features stay unlocated where vertical bounds are unavailable. The global index compares records and local depth ranges, not common elevations.
+
+Root navigation now derives supported BENEATH sites and normalized query aliases from the embedded catalogue rather than a hard-coded list. BENEATH-only entries are accessible by query and global site index, not new globe markers. Browser regression covers Djoser, Cappadocia, accented Chichén Itzá and Durrington aliases.
