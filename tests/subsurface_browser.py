@@ -81,7 +81,7 @@ with sync_playwright() as p:
         page.select_option("#view","map")
         assert page.locator("#section [data-zone]").count()==0
         page.select_option("#view","world")
-        assert page.locator("#worldPanel [data-site-jump]").count()==21
+        assert page.locator("#worldPanel [data-site-jump]").count()==29
         page.locator("[data-site-jump='saqqara']").click()
         assert page.locator("#site").input_value()=="saqqara"
         assert page.locator("#records button").count()==3
@@ -108,6 +108,20 @@ with sync_playwright() as p:
         assert page.locator("#records button").count()==1
         assert "Soil mercury" in page.locator("#records").inner_text()
         slider("year",2026)
+        page.select_option("#site","wieliczka")
+        page.select_option("#view","architecture")
+        assert page.locator("#architecturePanel [data-node]").count()==9
+        page.select_option("#view","compare")
+        assert page.locator("#comparisonPanel [data-metric='wieliczka-levels']").count()==2
+        assert page.locator("#comparisonPanel [data-metric='khafre-shafts']").count()==0
+        page.check("#disputed")
+        assert page.locator("#comparisonPanel [data-metric='khafre-shafts']").count()==1
+        page.uncheck("#disputed")
+        page.locator("#comparisonPanel [data-metric='newgrange-passage'] button").click()
+        assert page.locator("#site").input_value()=="newgrange"
+        page.select_option("#site","abusir")
+        page.select_option("#view","datasets")
+        assert page.locator("#datasetPanel .geo-row").count()==1
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")

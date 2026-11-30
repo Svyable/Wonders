@@ -50,15 +50,15 @@ for p in m["parameters"]:
 assert len({v["id"] for v in data["datasets"]})==len(data["datasets"])
 assert all(v["source"] in sources and v["site"] in sites for v in data["datasets"])
 assert [v["id"] for v in data["datasets"] if v["availability"]=="embedded"]==["nfc-params"]
-assert len(sites)==21
-assert len(data["features"])==50
-assert len(sources)==53
+assert len(sites)==29
+assert len(data["features"])==65
+assert len(sources)==68
 for s in sites.values():
     assert s["country"] and s["aliases"] and s["anchorSource"].startswith("https://")
     assert -90<=s["lat"]<=90 and -180<=s["lon"]<=180
 assert all(f["yearBasis"] for f in data["features"] if f["site"] not in ("giza","hawara","teotihuacan"))
 features={f["id"]:f for f in data["features"]}
-assert len(data["architecture"])==7
+assert len(data["architecture"])==12
 for m in data["architecture"]:
     assert m["site"]==features[m["feature"]]["site"] and m["source"] in sources
     assert m["source"] in features[m["feature"]]["sources"]
@@ -66,4 +66,9 @@ for m in data["architecture"]:
     assert m["nodes"] and all(0<=i<len(m["nodes"]) for link in m["links"] for i in link)
     assert features[m["feature"]]["evidence"]=="explored"
     assert "note" in m
-print("Global catalogue and architecture diagram contract passed")
+for m in data["comparisons"]:
+    assert m["feature"] in features and m["source"] in features[m["feature"]]["sources"]
+    assert m["kind"] in ("depth","route-length","levels") and m["value"]>0
+    assert m["unit"]==("levels" if m["kind"]=="levels" else "m")
+    assert m["qualifier"]
+print("Global catalogue, architecture and dimensions contract passed")
