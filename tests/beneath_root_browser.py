@@ -26,6 +26,13 @@ with sync_playwright() as p:
         expect(frame.locator("#section [data-zone]")).to_have_count(3)
         page.locator("#closeBeneath").click()
         expect(page.locator("#beneathArchive")).not_to_be_visible()
+        for query,site,records in [("underground Djoser","saqqara",3),("underground Cappadocia","derinkuyu",2),("beneath Chichén Itzá","chichen",3),("underground Durrington","stonehenge",2)]:
+            page.locator("#query").fill(query)
+            page.locator("#query").press("Enter")
+            expect(frame.locator("#site")).to_have_value(site)
+            expect(frame.locator("#records button")).to_have_count(records)
+            page.locator("#closeBeneath").click()
+            expect(page.locator("#beneathArchive")).not_to_be_visible()
         assert not errors,errors
         page.close()
         print(width,"WonderTime / BENEATH integration PASS")

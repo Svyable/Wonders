@@ -37,3 +37,9 @@ Round 03 embeds BENEATH in the root offline WonderTime bundle, reachable via the
 ## Round 04 — measurement lab and data access registry
 
 The North Face Corridor lab transcribes Procureur et al. (2023), Table 1, including seven fitted parameters and their reported asymmetric or symmetric uncertainties for Nagoya and CEA. The two original nominal cuboids are projected in the Chevron coordinate frame; slope is reported but not applied. The boxes are not a joint uncertainty envelope, measured mesh, or raw tomogram. No transform to GPMP is available. The registry records acquisition barriers: ScanPyramids raw data need author contact and Egyptian Ministry approval; the Western Cemetery and hydrogeological datasets are author-request only. The ScIDEP 2025 report is a separate Khafre muography project, not an independent confirmation of the deep-shaft claim. Western Cemetery shallow anomaly bounds corrected to 0.5–2 m per the paper conclusion.
+
+## Round 05 — global expansion
+
+Nine additional sites and 18 feature records. Existing WonderTime site anchors are reused; Saqqara (GeoNames Djoser anchor) and Derinkuyu (UNESCO component coordinates) are BENEATH-only locations. The Herculaneum record is explicitly regional, not positioned at Pompeii. Undated institutional references use 2026 access snapshots rather than invented discovery dates. Depth ranges for Djoser, Southern Tomb and Derinkuyu are approximate documented extents, not georeferenced shafts or measured cross-sections. Other features stay unlocated where vertical bounds are unavailable. The global index compares records and local depth ranges, not common elevations.
+
+Root navigation now derives supported BENEATH sites and normalized query aliases from the embedded catalogue rather than a hard-coded list. BENEATH-only entries are accessible by query and global site index, not new globe markers. Browser regression covers Djoser, Cappadocia, accented Chichén Itzá and Durrington aliases.
