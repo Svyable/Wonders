@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "asOf": "2026-11-29",
   "sites": [
     {
@@ -168,6 +168,13 @@
       "url": "https://doi.org/10.1016/j.asr.2016.03.004",
       "status": "peer-reviewed",
       "year": 2016
+    },
+    {
+      "id": "scidep",
+      "title": "Gamal et al. — The ScIDEP muon radiography project at the Egyptian Pyramid of Khafre",
+      "url": "https://doi.org/10.1063/5.0273135",
+      "status": "peer-reviewed project report",
+      "year": 2025
     }
   ],
   "features": [
@@ -236,7 +243,7 @@
         "fusion",
         "ert"
       ],
-      "note": "Confirmed by complementary surveys and inspected by endoscope; no public point cloud included."
+      "note": "Endoscopically inspected corridor; Table 1 fitted parameters from two independent muon analyses are available in Measurement Lab. No raw point cloud or plateau transform."
     },
     {
       "id": "west-shallow",
@@ -250,12 +257,12 @@
         "ERT"
       ],
       "depth": [
-        0,
+        0.5,
         2
       ],
       "datum": "local survey surface; approximate bounds",
       "geometry": "schematic",
-      "metrics": "Within approximately 2 m of surface",
+      "metrics": "Conclusion: approximately 10 × 15 m; depth 0.5–2 m",
       "sources": [
         "west"
       ],
@@ -643,5 +650,189 @@
         "url": "https://gi.copernicus.org/articles/8/29/2019/#section4"
       }
     ]
-  }
+  },
+  "measurements": {
+    "id": "nfc-table1",
+    "site": "giza",
+    "feature": "nfc",
+    "source": "nfc",
+    "year": 2023,
+    "kind": "published fitted parameters",
+    "frame": {
+      "id": "khufu-chevron-local",
+      "axes": "X positive south, Y positive west, Z up",
+      "origin": "North face of Chevron (X), Chevron center (Y), lower intersection of gabled beams (Z)",
+      "globalTransform": null
+    },
+    "parameters": [
+      {
+        "id": "W",
+        "name": "Width",
+        "unit": "m",
+        "nagoya": [
+          2.02,
+          0.06,
+          0.06
+        ],
+        "cea": [
+          1.87,
+          0.11,
+          0.11
+        ]
+      },
+      {
+        "id": "H",
+        "name": "Height",
+        "unit": "m",
+        "nagoya": [
+          2.18,
+          0.17,
+          0.17
+        ],
+        "cea": [
+          1.86,
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "id": "L",
+        "name": "Length",
+        "unit": "m",
+        "nagoya": [
+          9.06,
+          0.07,
+          0.07
+        ],
+        "cea": [
+          9.23,
+          0.48,
+          0.48
+        ]
+      },
+      {
+        "id": "X",
+        "name": "North–south start",
+        "unit": "m",
+        "nagoya": [
+          0.84,
+          0.05,
+          0.05
+        ],
+        "cea": [
+          0.45,
+          0.22,
+          0.22
+        ]
+      },
+      {
+        "id": "Y",
+        "name": "East–west center",
+        "unit": "m",
+        "nagoya": [
+          0.03,
+          0.04,
+          0.04
+        ],
+        "cea": [
+          -0.07,
+          0.11,
+          0.11
+        ]
+      },
+      {
+        "id": "Z",
+        "name": "Bottom altitude",
+        "unit": "m",
+        "nagoya": [
+          0.72,
+          0.13,
+          0.13
+        ],
+        "cea": [
+          1.34,
+          0.53,
+          0.53
+        ]
+      },
+      {
+        "id": "slope",
+        "name": "Slope",
+        "unit": "°",
+        "nagoya": [
+          -0.3,
+          1.5,
+          1.5
+        ],
+        "cea": [
+          -1.9,
+          4.7,
+          7.2
+        ]
+      }
+    ],
+    "note": "Table 1 values transcribed; displayed boxes are horizontal nominal cuboids, not meshes or scan voxels. Slope is reported separately. Error bars are reported parameter uncertainties, not a joint confidence volume."
+  },
+  "datasets": [
+    {
+      "id": "nfc-params",
+      "site": "giza",
+      "source": "nfc",
+      "year": 2023,
+      "kind": "published parameters",
+      "availability": "embedded",
+      "license": "Factual values transcribed from Table 1; article attribution retained",
+      "note": "Independent Nagoya and CEA fitted parameters, in the Chevron local frame."
+    },
+    {
+      "id": "nfc-raw",
+      "site": "giza",
+      "source": "nfc",
+      "year": 2023,
+      "kind": "raw muon observations",
+      "availability": "permission required",
+      "license": null,
+      "note": "Contact corresponding authors; Egyptian Ministry of Antiquities approval required. No data or analysis code acquired."
+    },
+    {
+      "id": "west-raw",
+      "site": "giza",
+      "source": "west",
+      "year": 2024,
+      "kind": "GPR and ERT observations",
+      "availability": "request required",
+      "license": null,
+      "note": "Corresponding author on reasonable request; no data acquired."
+    },
+    {
+      "id": "groundwater-raw",
+      "site": "giza",
+      "source": "groundwater",
+      "year": 2019,
+      "kind": "geophysical profiles",
+      "availability": "request required",
+      "license": null,
+      "note": "Corresponding author on request. Article figures are distinct from raw profiles."
+    },
+    {
+      "id": "scidep-project",
+      "site": "giza",
+      "source": "scidep",
+      "year": 2025,
+      "kind": "Khafre scintillator muography project report",
+      "availability": "publication only",
+      "license": null,
+      "note": "Detector development, simulation and first detector studies. Not a confirmed underground structure or test of the deep shaft hypothesis."
+    },
+    {
+      "id": "sar-claim",
+      "site": "giza",
+      "source": "sar",
+      "year": 2022,
+      "kind": "retracted SAR interpretation",
+      "availability": "publication only",
+      "license": null,
+      "note": "Retracted in 2026. No verified scan volume acquired."
+    }
+  ]
 }
