@@ -52,7 +52,7 @@ with sync_playwright() as p:
         page.select_option("#site","hawara")
         assert page.locator("#matrix tbody tr").count()==1
         page.select_option("#view","orbit")
-        assert "No local-depth geometry" in page.locator("#section").inner_text()
+        assert "No local-depth geometry" in page.locator("#section").text_content()
         assert not page.locator("#warning").is_visible()
         assert not errors,(width,errors)
         page.close()
