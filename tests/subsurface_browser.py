@@ -64,6 +64,17 @@ with sync_playwright() as p:
         slider("year",2017)
         assert "published in 2019" in page.locator("#geologyPanel").inner_text()
         slider("year",2026)
+        page.select_option("#view","measurements")
+        assert page.locator("#section [data-team]").count()==2
+        page.uncheck("#cea")
+        assert page.locator("#section [data-team]").count()==1
+        slider("year",2017)
+        assert page.locator("#section [data-team]").count()==0
+        slider("year",2026)
+        page.select_option("#view","datasets")
+        assert page.locator("#datasetPanel .geo-row").count()==6
+        page.uncheck("#disputed")
+        assert page.locator("#datasetPanel .geo-row").count()==5
         page.select_option("#site","teotihuacan")
         page.select_option("#view","matrix")
         assert page.locator("#matrix tbody tr").count()==2

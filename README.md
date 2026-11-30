@@ -72,3 +72,5 @@ BENEATH Round 02 adds an offline comparative 3D orbit, depth clipping and descen
 BENEATH Round 03 adds a surveyed local-grid surface plan, Giza hydrogeology research panel and Teotihuacan research records. Underground coordinates remain unregistered. See [BENEATH methodology](docs/BENEATH.md).
 
 Open **Beneath** from the main navigation or search `underground Giza`, `underground Hawara`, or `underground Teotihuacan`. The embedded explorer works without network access. Rebuild both bundles with `python source/subsurface/build.py` followed by `python source/build.py`.
+
+BENEATH Round 04 adds a North Face Corridor measurement lab (two independent muon analyses, seven fitted parameters) and explicit data-access registry. No raw scans or geographic transform are claimed.

@@ -40,4 +40,14 @@ for m in data["spatial"]["monuments"]:
     assert max(abs(sum(p[i] for p in m["corners"])/4-m["center"][i]) for i in (0,1))<0.2
 assert sum(s["count"] for s in data["geology"]["surveys"])==55
 assert all(f["depth"] is None for f in data["features"] if f["site"]=="teotihuacan")
-print("Subsurface catalogue and surface registration contract passed")
+m=data["measurements"]
+assert m["source"] in sources and m["feature"] in {f["id"] for f in data["features"]}
+assert m["frame"]["globalTransform"] is None
+assert {p["id"] for p in m["parameters"]}=={"W","H","L","X","Y","Z","slope"}
+for p in m["parameters"]:
+    for k in ("nagoya","cea"):
+        assert len(p[k])==3 and p[k][1]>=0 and p[k][2]>=0
+assert len({v["id"] for v in data["datasets"]})==len(data["datasets"])
+assert all(v["source"] in sources and v["site"] in sites for v in data["datasets"])
+assert [v["id"] for v in data["datasets"] if v["availability"]=="embedded"]==["nfc-params"]
+print("Subsurface catalogue, measurement and data-access contract passed")
