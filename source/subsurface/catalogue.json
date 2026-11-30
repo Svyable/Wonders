@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "asOf": "2026-11-29",
   "sites": [
     {
@@ -152,6 +152,125 @@
       "aliases": [
         "derinkuyu",
         "cappadocia"
+      ]
+    },
+    {
+      "id": "dahshur",
+      "name": "Dahshur",
+      "country": "Egypt",
+      "lat": 29.790300369263,
+      "lon": 31.209100723267,
+      "anchorSource": "https://intchron.org/record/Egypt",
+      "aliases": [
+        "dahshur",
+        "bent pyramid",
+        "red pyramid",
+        "sneferu"
+      ]
+    },
+    {
+      "id": "valley-kings",
+      "name": "Valley of the Kings",
+      "country": "Egypt",
+      "lat": 25.740200042725,
+      "lon": 32.601501464844,
+      "anchorSource": "https://intchron.org/record/Egypt",
+      "aliases": [
+        "valley of the kings",
+        "valley of kings",
+        "seti i",
+        "sety i",
+        "kv17",
+        "kv9"
+      ]
+    },
+    {
+      "id": "kaymakli",
+      "name": "Kaymaklı",
+      "country": "Türkiye",
+      "lat": 38.469166666666666,
+      "lon": 34.78008333333333,
+      "anchorSource": "https://whc.unesco.org/en/list/0357/maps/",
+      "aliases": [
+        "kaymakli",
+        "kaymaklı"
+      ]
+    },
+    {
+      "id": "hypogeum",
+      "name": "Ħal Saflieni Hypogeum",
+      "country": "Malta",
+      "lat": 35.86959,
+      "lon": 14.506883333333333,
+      "anchorSource": "https://whc.unesco.org/en/list/130/maps/",
+      "aliases": [
+        "hal saflieni",
+        "ħal saflieni",
+        "malta",
+        "hypogeum"
+      ]
+    },
+    {
+      "id": "naples",
+      "name": "Naples Underground",
+      "country": "Italy",
+      "lat": 40.85108,
+      "lon": 14.25685,
+      "anchorSource": "https://mapcarta.com/36022802",
+      "aliases": [
+        "naples",
+        "napoli",
+        "napoli sotterranea"
+      ]
+    },
+    {
+      "id": "longyou",
+      "name": "Longyou Caves",
+      "country": "China",
+      "lat": 29.06201,
+      "lon": 119.18436,
+      "anchorSource": "https://mapcarta.com/W893716464",
+      "aliases": [
+        "longyou",
+        "xiaonanhai"
+      ]
+    },
+    {
+      "id": "qin",
+      "name": "Qin Shi Huang Mausoleum",
+      "country": "China",
+      "lat": 34.38141666666667,
+      "lon": 109.25366666666666,
+      "anchorSource": "https://whc.unesco.org/en/list/441/maps/",
+      "aliases": [
+        "qin shi huang",
+        "qin shihuang",
+        "qin mausoleum",
+        "terracotta army"
+      ]
+    },
+    {
+      "id": "ajanta",
+      "name": "Ajanta Caves",
+      "country": "India",
+      "lat": 20.55311111111111,
+      "lon": 75.70025,
+      "anchorSource": "https://whc.unesco.org/en/list/242/maps/",
+      "aliases": [
+        "ajanta"
+      ]
+    },
+    {
+      "id": "ellora",
+      "name": "Ellora Caves",
+      "country": "India",
+      "lat": 20.02639,
+      "lon": 75.17917,
+      "anchorSource": "https://whc.unesco.org/en/list/243/maps/",
+      "aliases": [
+        "ellora",
+        "kailasa",
+        "kailash temple"
       ]
     }
   ],
@@ -428,6 +547,111 @@
       "url": "https://whc.unesco.org/en/list/0357/maps/",
       "year": 2012,
       "status": "institutional map reference"
+    },
+    {
+      "id": "bent",
+      "title": "Egyptian Ministry — Bent Pyramid",
+      "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "red",
+      "title": "Egyptian Ministry — Red Pyramid",
+      "url": "https://egymonuments.gov.eg/monuments/the-red-pyramid/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "kv17",
+      "title": "Egyptian Ministry — Tomb of Sety I (KV17)",
+      "url": "https://egymonuments.gov.eg/en/monuments/tomb-of-sety-i-kv17/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "kv9",
+      "title": "Egyptian Ministry — Tomb of Ramesses VI (KV9)",
+      "url": "https://egymonuments.gov.eg/en/monuments/tomb-of-ramesses-vi-kv9/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "kaymakli-museum",
+      "title": "Turkish Museums — Kaymaklı Underground City",
+      "url": "https://turkishmuseums.com/museum/detail/2207-nevsehir-kaymakli-underground-city/2207/4",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "malta-heritage",
+      "title": "Heritage Malta — Ħal Saflieni Hypogeum",
+      "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "malta-unesco",
+      "title": "UNESCO — Ħal Saflieni Hypogeum",
+      "url": "https://whc.unesco.org/en/list/130/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "naples-route",
+      "title": "Napoli Sotterranea — authorized route FAQ",
+      "url": "https://www.napolisotterranea.org/en/faq/",
+      "year": 2026,
+      "status": "site operator reference snapshot"
+    },
+    {
+      "id": "longyou-roof",
+      "title": "Li et al. — Engineering geological characteristics, failure modes and protective measures of Longyou rock caverns",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0886779808000783",
+      "year": 2009,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "longyou-mechanics",
+      "title": "Design, construction and mechanical behavior of relics of complete large Longyou rock caverns",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1674775515300950",
+      "year": 2011,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "qin-soil",
+      "title": "Application of mercury survey technique over the mausoleum of emperor Qin Shi Huang",
+      "url": "https://www.sciencedirect.com/science/article/pii/0375674285900160",
+      "year": 1985,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "qin-lidar",
+      "title": "Mercury as a Geophysical Tracer Gas — Emissions from the Emperor Qin Tomb Studied by Laser Radar",
+      "url": "https://doi.org/10.1038/s41598-020-67305-x",
+      "year": 2020,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "qin-unesco",
+      "title": "UNESCO — Mausoleum of the First Qin Emperor",
+      "url": "https://whc.unesco.org/en/list/441/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "ajanta-unesco",
+      "title": "UNESCO — Ajanta Caves",
+      "url": "https://whc.unesco.org/en/list/242/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "ellora-unesco",
+      "title": "UNESCO — Ellora Caves",
+      "url": "https://whc.unesco.org/en/list/243/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
     }
   ],
   "features": [
@@ -1094,6 +1318,391 @@
       ],
       "note": "Separate feature extent; no surveyed shaft alignment.",
       "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "bent-north",
+      "site": "dahshur",
+      "zone": "Bent Pyramid",
+      "name": "Northern chamber and entrance",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Chamber below local ground; bounds unavailable",
+      "geometry": "unlocated",
+      "metrics": "Corbelled chamber below ground level",
+      "sources": [
+        "bent"
+      ],
+      "note": "Distinct from upper western chamber; no surveyed vertical extent included.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "bent-west",
+      "site": "dahshur",
+      "zone": "Bent Pyramid",
+      "name": "Western chamber and entrance",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Chamber inside pyramid body",
+      "geometry": "unlocated",
+      "metrics": "Higher chamber, western entrance",
+      "sources": [
+        "bent"
+      ],
+      "note": "Not a below-ground depth measurement.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "red-chambers",
+      "site": "dahshur",
+      "zone": "Red Pyramid",
+      "name": "Three-chamber sequence",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Interior passages; no ground-depth registration",
+      "geometry": "unlocated",
+      "metrics": "Entrance passage approximately 1 × 1 m",
+      "sources": [
+        "red"
+      ],
+      "note": "Three linked corbelled-chamber spaces described by the ministry; no measured 3D mesh.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "kv17-tomb",
+      "site": "valley-kings",
+      "zone": "KV17",
+      "name": "Sety I joggled-axis tomb",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Tomb plan changes axis; no depth bounds digitized",
+      "geometry": "unlocated",
+      "metrics": "Descending passages, pillared hall, vaulted burial chamber",
+      "sources": [
+        "kv17"
+      ],
+      "note": "A further descending passage is documented from the burial chamber.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "kv9-tomb",
+      "site": "valley-kings",
+      "zone": "KV9",
+      "name": "Ramesses V–VI straight-axis tomb",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "No common depth datum",
+      "geometry": "unlocated",
+      "metrics": "Straight sequence of descending corridors to burial chamber",
+      "sources": [
+        "kv9"
+      ],
+      "note": "Different plan type from KV17; no surveyed path length or depth claimed.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "kaymakli-city",
+      "site": "kaymakli",
+      "zone": "Underground city",
+      "name": "Eight-level underground settlement",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Level count, not metric depth",
+      "geometry": "unlocated",
+      "metrics": "8 levels reported, 4 visitor-accessible",
+      "sources": [
+        "kaymakli-museum"
+      ],
+      "note": "Floor heights and precise connectivity not supplied.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "kaymakli-services",
+      "site": "kaymakli",
+      "zone": "Underground city",
+      "name": "Storage, wells and ventilation",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Multiple underground services without registered elevations",
+      "geometry": "unlocated",
+      "metrics": "Wells, ventilation shafts, stores, church and stone doors",
+      "sources": [
+        "kaymakli-museum"
+      ],
+      "note": "No inferred shaft alignment or metric positions.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "malta-levels",
+      "site": "hypogeum",
+      "zone": "Burial complex",
+      "name": "Three-level burial complex",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": [
+        0,
+        10.6
+      ],
+      "datum": "Road level to deepest room; overall extent only",
+      "geometry": "schematic",
+      "metrics": "3 levels; deepest room 10.6 m beneath road; roughly 500 m²",
+      "sources": [
+        "malta-heritage",
+        "malta-unesco"
+      ],
+      "note": "Overall depth extent; no intermediate floor elevations supplied.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "malta-middle",
+      "site": "hypogeum",
+      "zone": "Middle level",
+      "name": "Carved imitation of megalithic architecture",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Middle level; no surveyed depth interval",
+      "geometry": "unlocated",
+      "metrics": "Rock-cut halls imitate built megalithic interiors",
+      "sources": [
+        "malta-heritage"
+      ],
+      "note": "No exact chamber plan supplied.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "naples-cisterns",
+      "site": "naples",
+      "zone": "Authorized route",
+      "name": "Greek quarry cavities and Roman water storage",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Route depth, not bounds of individual cisterns",
+      "geometry": "unlocated",
+      "metrics": "Operator reports approximately 40 m below street at visited cavities",
+      "sources": [
+        "naples-route"
+      ],
+      "note": "40 m is the route's reported depth, not the entire network's vertical extent.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "naples-shelters",
+      "site": "naples",
+      "zone": "Authorized route",
+      "name": "Reused underground air-raid shelters",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "No separate registered geometry",
+      "geometry": "unlocated",
+      "metrics": "Earlier cavities reused during WWII",
+      "sources": [
+        "naples-route"
+      ],
+      "note": "Historical reuse, not a separate inferred tunnel mesh.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "longyou-cover",
+      "site": "longyou",
+      "zone": "Fenghuang Hill",
+      "name": "Cavern roof cover range",
+      "evidence": "explored",
+      "year": 2009,
+      "method": [
+        "Engineering geology"
+      ],
+      "depth": null,
+      "datum": "Ground to cavern roof; not cavern height",
+      "geometry": "unlocated",
+      "metrics": "Roof cover varies from 0.6 to 20 m",
+      "sources": [
+        "longyou-roof"
+      ],
+      "note": "A range across varying roof positions, not the bounds of a cavity.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "longyou-caverns",
+      "site": "longyou",
+      "zone": "Rock caverns",
+      "name": "Engineered shallow rock caverns",
+      "evidence": "explored",
+      "year": 2011,
+      "method": [
+        "Engineering geology",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Multiple caverns; no digitized floor plan",
+      "geometry": "unlocated",
+      "metrics": "Argillaceous siltstone caverns studied for stability",
+      "sources": [
+        "longyou-mechanics"
+      ],
+      "note": "Dating estimates are not a precise construction chronology; original geometry not reconstructed.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "qin-mercury-soil",
+      "site": "qin",
+      "zone": "Central mound",
+      "name": "Soil mercury survey",
+      "evidence": "detected",
+      "year": 1985,
+      "method": [
+        "Geochemistry"
+      ],
+      "depth": null,
+      "datum": "Surface sampling; no chamber depth",
+      "geometry": "unlocated",
+      "metrics": "Published mercury anomaly survey",
+      "sources": [
+        "qin-soil"
+      ],
+      "note": "Chemical signal is not a direct image of the unopened burial chamber.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "qin-mercury-lidar",
+      "site": "qin",
+      "zone": "Central mound",
+      "name": "Atmospheric mercury lidar observations",
+      "evidence": "detected",
+      "year": 2020,
+      "method": [
+        "Differential absorption lidar"
+      ],
+      "depth": null,
+      "datum": "Atmospheric measurements, not underground scan",
+      "geometry": "unlocated",
+      "metrics": "Laser radar measurements of mercury emissions",
+      "sources": [
+        "qin-lidar"
+      ],
+      "note": "Evidence consistent with a source of mercury; not confirmation of liquid rivers or chamber geometry.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "qin-burial-pits",
+      "site": "qin",
+      "zone": "Terracotta Army pits",
+      "name": "Excavated funerary pits",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Separate heritage component; no central mound placement",
+      "geometry": "unlocated",
+      "metrics": "Known burial pits containing terracotta figures",
+      "sources": [
+        "qin-unesco"
+      ],
+      "note": "Separate archaeological component; not the unopened central tomb.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "ajanta-caves",
+      "site": "ajanta",
+      "zone": "Rock-cut complex",
+      "name": "Buddhist prayer halls and monasteries",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Cliff-face excavation; not a common below-ground depth",
+      "geometry": "unlocated",
+      "metrics": "Two major historical phases of Buddhist rock-cut architecture",
+      "sources": [
+        "ajanta-unesco"
+      ],
+      "note": "Cliff-cut architecture, not a vertical underground network.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "ellora-caves",
+      "site": "ellora",
+      "zone": "Rock-cut complex",
+      "name": "34 multi-faith caves",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Cliff-face excavation; no common vertical datum",
+      "geometry": "unlocated",
+      "metrics": "34 Buddhist, Brahmanical and Jain caves",
+      "sources": [
+        "ellora-unesco"
+      ],
+      "note": "Cave inventory is not a subsurface scan.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "ellora-kailasa",
+      "site": "ellora",
+      "zone": "Cave 16",
+      "name": "Kailasa monolithic temple",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Rock-cut open excavation; not ground depth",
+      "geometry": "unlocated",
+      "metrics": "Monolithic temple excavated from bedrock",
+      "sources": [
+        "ellora-unesco"
+      ],
+      "note": "Not a sealed subterranean chamber.",
+      "yearBasis": "reference snapshot, not discovery"
     }
   ],
   "spatial": {
@@ -1469,6 +2078,200 @@
       "availability": "publication only",
       "license": null,
       "note": "Retracted in 2026. No verified scan volume acquired."
+    }
+  ],
+  "architecture": [
+    {
+      "site": "dahshur",
+      "feature": "bent-north",
+      "title": "Bent Pyramid — separate entrance systems",
+      "kind": "branches",
+      "nodes": [
+        "North entrance",
+        "Below-ground chamber",
+        "West entrance",
+        "Higher chamber"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "source": "bent",
+      "note": "Two documented entrance-to-chamber paths. No connection inferred in this diagram."
+    },
+    {
+      "site": "dahshur",
+      "feature": "red-chambers",
+      "title": "Red Pyramid — chamber sequence",
+      "kind": "sequence",
+      "nodes": [
+        "North entrance",
+        "Descending passage",
+        "First chamber",
+        "Second chamber",
+        "Third chamber"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source": "red",
+      "note": "Simplified order, not a surveyed floor plan. Passage 1 × 1 m reported separately."
+    },
+    {
+      "site": "valley-kings",
+      "feature": "kv17-tomb",
+      "title": "KV17 — joggled axis",
+      "kind": "sequence",
+      "nodes": [
+        "Entrance passages",
+        "Pillared hall",
+        "Offset descent",
+        "Vaulted burial room",
+        "Further descent"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source": "kv17",
+      "note": "Logical sequence only; not surveyed positions or measured passage lengths."
+    },
+    {
+      "site": "valley-kings",
+      "feature": "kv9-tomb",
+      "title": "KV9 — straight axis",
+      "kind": "sequence",
+      "nodes": [
+        "Entrance",
+        "Descending corridors",
+        "Burial chamber"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "kv9",
+      "note": "Corridors summarized into a single node. No dimension or slope inferred."
+    },
+    {
+      "site": "kaymakli",
+      "feature": "kaymakli-city",
+      "title": "Kaymaklı — eight reported levels",
+      "kind": "levels",
+      "nodes": [
+        "Level 1",
+        "Level 2",
+        "Level 3",
+        "Level 4",
+        "Level 5",
+        "Level 6",
+        "Level 7",
+        "Level 8"
+      ],
+      "links": [],
+      "publicLevels": 4,
+      "source": "kaymakli-museum",
+      "note": "Ordinal levels only; equal spacing is graphical, not measured floor height. First four levels are described as open to visitors."
+    },
+    {
+      "site": "hypogeum",
+      "feature": "malta-levels",
+      "title": "Ħal Saflieni — three documented levels",
+      "kind": "levels",
+      "nodes": [
+        "Upper",
+        "Middle",
+        "Lower"
+      ],
+      "links": [],
+      "source": "malta-heritage",
+      "note": "Equal spacing does not indicate depths. The deepest room is reported 10.6 m below road level."
+    },
+    {
+      "site": "ellora",
+      "feature": "ellora-caves",
+      "title": "Ellora — cave inventory",
+      "kind": "inventory",
+      "nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "links": [],
+      "source": "ellora-unesco",
+      "note": "Numbered cave inventory, not their physical spacing or depth; Cave 16 is the Kailasa temple."
     }
   ]
 }

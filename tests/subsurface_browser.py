@@ -81,7 +81,7 @@ with sync_playwright() as p:
         page.select_option("#view","map")
         assert page.locator("#section [data-zone]").count()==0
         page.select_option("#view","world")
-        assert page.locator("#worldPanel [data-site-jump]").count()==12
+        assert page.locator("#worldPanel [data-site-jump]").count()==21
         page.locator("[data-site-jump='saqqara']").click()
         assert page.locator("#site").input_value()=="saqqara"
         assert page.locator("#records button").count()==3
@@ -91,6 +91,18 @@ with sync_playwright() as p:
         assert "° E" in page.locator("#anchor").inner_text()
         page.select_option("#site","chichen")
         assert "° W" in page.locator("#anchor").inner_text()
+        assert page.locator("#records button").count()==3
+        page.select_option("#site","kaymakli")
+        page.select_option("#view","architecture")
+        assert page.locator("#architecturePanel [data-node]").count()==8
+        page.select_option("#site","hypogeum")
+        assert page.locator("#architecturePanel [data-node]").count()==3
+        page.select_option("#site","dahshur")
+        assert page.locator("#architecturePanel [data-model]").count()==2
+        page.select_option("#site","ellora")
+        assert page.locator("#architecturePanel [data-node]").count()==34
+        page.select_option("#site","qin")
+        assert page.locator("#architecturePanel [data-model]").count()==0
         assert page.locator("#records button").count()==3
         assert not errors,(width,errors)
         page.close()
