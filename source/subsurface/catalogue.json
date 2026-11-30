@@ -1,28 +1,162 @@
 {
-  "version": 3,
+  "version": 4,
   "asOf": "2026-11-29",
   "sites": [
     {
       "id": "giza",
       "name": "Giza Plateau",
       "lat": 29.9792,
-      "lon": 31.1342
+      "lon": 31.1342,
+      "country": "Egypt",
+      "aliases": [
+        "khufu",
+        "khafre",
+        "menkaure",
+        "sphinx",
+        "giza"
+      ],
+      "anchorSource": "https://whc.unesco.org/en/list/86/"
     },
     {
       "id": "hawara",
       "name": "Hawara",
       "lat": 29.2742,
-      "lon": 30.8992
+      "lon": 30.8992,
+      "country": "Egypt",
+      "aliases": [
+        "hawara",
+        "labyrinth"
+      ],
+      "anchorSource": "https://www.ucl.ac.uk/museums-static/digitalegypt/hawara1/index.html"
     },
     {
       "id": "teotihuacan",
       "name": "Teotihuacan",
       "lat": 19.6925,
-      "lon": -98.8438
+      "lon": -98.8438,
+      "country": "Mexico",
+      "aliases": [
+        "teotihuacan",
+        "feathered serpent"
+      ],
+      "anchorSource": "https://whc.unesco.org/en/list/414/"
+    },
+    {
+      "id": "stonehenge",
+      "name": "Durrington Walls and Stonehenge",
+      "lat": 51.1789,
+      "lon": -1.8262,
+      "country": "United Kingdom",
+      "anchorSource": "https://whc.unesco.org/en/list/373/",
+      "aliases": [
+        "stonehenge",
+        "durrington",
+        "woodhenge"
+      ]
+    },
+    {
+      "id": "chichen",
+      "name": "Chichén Itzá",
+      "lat": 20.6843,
+      "lon": -88.5678,
+      "country": "Mexico",
+      "anchorSource": "https://whc.unesco.org/en/list/483/",
+      "aliases": [
+        "chichen",
+        "kukulkan",
+        "el castillo",
+        "el osario"
+      ]
+    },
+    {
+      "id": "gobekli",
+      "name": "Göbekli Tepe",
+      "lat": 37.2231,
+      "lon": 38.9226,
+      "country": "Türkiye",
+      "anchorSource": "https://whc.unesco.org/en/list/1572/",
+      "aliases": [
+        "gobekli",
+        "potbelly hill"
+      ]
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "lat": 30.3285,
+      "lon": 35.4444,
+      "country": "Jordan",
+      "anchorSource": "https://whc.unesco.org/en/list/326/",
+      "aliases": [
+        "petra",
+        "nabataean"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Colosseum & Rome",
+      "lat": 41.8902,
+      "lon": 12.4922,
+      "country": "Italy",
+      "anchorSource": "https://whc.unesco.org/en/list/91/",
+      "aliases": [
+        "rome",
+        "colosseum",
+        "coliseum"
+      ]
+    },
+    {
+      "id": "lalibela",
+      "name": "Lalibela",
+      "lat": 12.0317,
+      "lon": 39.0467,
+      "country": "Ethiopia",
+      "anchorSource": "https://whc.unesco.org/en/list/18/",
+      "aliases": [
+        "lalibela"
+      ]
+    },
+    {
+      "id": "pompeii",
+      "name": "Pompeii & Herculaneum",
+      "lat": 40.746,
+      "lon": 14.4989,
+      "country": "Italy",
+      "anchorSource": "https://whc.unesco.org/en/list/829/",
+      "aliases": [
+        "pompeii",
+        "herculaneum"
+      ]
+    },
+    {
+      "id": "saqqara",
+      "name": "Saqqara",
+      "lat": 29.87126,
+      "lon": 31.21641,
+      "country": "Egypt",
+      "anchorSource": "https://www.geonames.org/352051",
+      "aliases": [
+        "saqqara",
+        "sakkara",
+        "djoser",
+        "serapeum"
+      ]
+    },
+    {
+      "id": "derinkuyu",
+      "name": "Derinkuyu",
+      "lat": 38.4056666667,
+      "lon": 34.7576388889,
+      "country": "Türkiye",
+      "anchorSource": "https://whc.unesco.org/en/list/0357/maps/",
+      "aliases": [
+        "derinkuyu",
+        "cappadocia"
+      ]
     }
   ],
   "registration": {
-    "horizontal": "WGS84 site anchors; Giza surface pyramid footprints in separate historical Giza Plateau Mapping Project grid (GPMP). No WGS84 feature transformation or surveyed underground coordinates.",
+    "horizontal": "WGS84 site anchors (not feature coordinates); separate GPMP surface grid for three Giza pyramids. No common vertical datum or geographic underground transform.",
     "vertical": "Positive depth below each feature's local reference surface; not a common elevation datum",
     "featureCoordinates": null,
     "rawScans": false,
@@ -175,6 +309,125 @@
       "url": "https://doi.org/10.1063/5.0273135",
       "status": "peer-reviewed project report",
       "year": 2025
+    },
+    {
+      "id": "durrington20",
+      "title": "Gaffney et al. — A Massive, Late Neolithic Pit Structure",
+      "url": "https://doi.org/10.11141/ia.55.4",
+      "year": 2020,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "durrington25",
+      "title": "Gaffney et al. — The Perils of Pits: further research (2021–2025)",
+      "url": "https://doi.org/10.11141/ia.69.19",
+      "year": 2025,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "chichen-ert",
+      "title": "Chávez et al. — Karst Detection Beneath the Pyramid of El Castillo",
+      "url": "https://doi.org/10.1038/s41598-018-33888-9",
+      "year": 2018,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "chichen-interior",
+      "title": "Illuminating the interior of Kukulkan's Pyramid by non-conventional ERT",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440317301863",
+      "year": 2018,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "gobekli-dai",
+      "title": "German Archaeological Institute — Looking beneath the surface",
+      "url": "https://www.dainst.org/blogs/looking-beneath-the-surface-geophysical-surveys-at-goebekli-tepe/564",
+      "year": 2018,
+      "status": "institutional research"
+    },
+    {
+      "id": "petra-water",
+      "title": "Ortloff — Water supply and distribution system of Petra",
+      "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/water-supply-and-distribution-system-of-the-nabataean-city-of-petra-jordan-300-bc-ad-300/96C92EBE64E36A3DEB7574786AEB36FE",
+      "year": 2005,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "petra-hydraulics",
+      "title": "Ortloff — Hydraulic Engineering at Nabataean Petra",
+      "url": "https://doi.org/10.3390/w12123498",
+      "year": 2020,
+      "status": "peer-reviewed"
+    },
+    {
+      "id": "rome-hypogeum",
+      "title": "Colosseum Archaeological Park — Underground levels",
+      "url": "https://colosseo.it/en/marvels/the-underground-levels-of-the-colosseum/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "rome-lifts",
+      "title": "Colosseum Archaeological Park — Elevators and platforms",
+      "url": "https://colosseo.it/en/opere/elevators-and-platforms-or-the-machinery-behind-the-show/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "lalibela-unesco",
+      "title": "UNESCO — Rock-Hewn Churches, Lalibela",
+      "url": "https://whc.unesco.org/en/list/18",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "lalibela-wmf",
+      "title": "World Monuments Fund — Rock-Hewn Churches",
+      "url": "https://www.wmf.org/projects/rock-hewn-churches",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "herculaneum-unesco",
+      "title": "UNESCO — Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "url": "https://whc.unesco.org/en/list/829/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "djoser-ministry",
+      "title": "Egyptian Ministry — Virtual Tour of Djoser complex",
+      "url": "https://egymonuments.gov.eg/news/a-virtual-tour-through-the-step-pyramid-complex-of-djoser/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "south-tomb",
+      "title": "Egyptian Ministry — The Southern Tomb",
+      "url": "https://egymonuments.gov.eg/en/monuments/the-southern-tomb",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "serapeum-ministry",
+      "title": "Egyptian Ministry — Saqqara and Serapeum",
+      "url": "https://egymonuments.gov.eg/archaeological-sites/saqqara",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "derinkuyu-ministry",
+      "title": "Turkish Museums — Derinkuyu Underground City",
+      "url": "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "derinkuyu-unesco",
+      "title": "UNESCO — Cappadocia component coordinates",
+      "url": "https://whc.unesco.org/en/list/0357/maps/",
+      "year": 2012,
+      "status": "institutional map reference"
     }
   ],
   "features": [
@@ -458,6 +711,389 @@
         "serpent"
       ],
       "note": "The publication year is the survey knowledge marker, not the original tunnel discovery year."
+    },
+    {
+      "id": "durrington-pits",
+      "site": "stonehenge",
+      "zone": "Durrington Walls",
+      "name": "Neolithic pit circuit",
+      "evidence": "detected",
+      "year": 2020,
+      "method": [
+        "Magnetometry",
+        "Coring",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Individual pit bounds vary; no common datum",
+      "geometry": "unlocated",
+      "metrics": "Selected pits at least 5 m deep; kilometre-scale circuit",
+      "sources": [
+        "durrington20"
+      ],
+      "note": "Geophysical targets and sampled pits; not an underground passage system.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "durrington-revision",
+      "site": "stonehenge",
+      "zone": "Durrington Walls",
+      "name": "Pit circuit follow-up",
+      "evidence": "detected",
+      "year": 2025,
+      "method": [
+        "Magnetometry",
+        "Coring",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "No single depth interval for the group",
+      "geometry": "unlocated",
+      "metrics": "16 pits or probable pits in revised series",
+      "sources": [
+        "durrington25"
+      ],
+      "note": "Follow-up research revised the inventory; count includes probable pits, not all excavated.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "castillo-karst",
+      "site": "chichen",
+      "zone": "El Castillo",
+      "name": "Karst cavity interpretation",
+      "evidence": "detected",
+      "year": 2018,
+      "method": [
+        "ERT"
+      ],
+      "depth": null,
+      "datum": "Pyramid base; vertical resolution inadequate",
+      "geometry": "unlocated",
+      "metrics": "Inverted model extends approximately 20 m below base",
+      "sources": [
+        "chichen-ert"
+      ],
+      "note": "Low-resistivity body interpreted as partly water-filled karst. Authors report poor vertical resolution; no exact top/bottom boundaries.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "osario-cave",
+      "site": "chichen",
+      "zone": "El Osario",
+      "name": "Natural cave and burial shaft",
+      "evidence": "explored",
+      "year": 2018,
+      "method": [
+        "ERT",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Shaft and cave references differ",
+      "geometry": "unlocated",
+      "metrics": "Historical excavation and modern ERT comparison",
+      "sources": [
+        "chichen-ert"
+      ],
+      "note": "Natural cave discovered in 1897; 2018 is the cited survey year.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "castillo-interior",
+      "site": "chichen",
+      "zone": "El Castillo",
+      "name": "Nested pyramid ERT interpretation",
+      "evidence": "detected",
+      "year": 2018,
+      "method": [
+        "ERT"
+      ],
+      "depth": null,
+      "datum": "Inside pyramid, not ground depth",
+      "geometry": "unlocated",
+      "metrics": "Non-invasive interior resistivity survey",
+      "sources": [
+        "chichen-interior"
+      ],
+      "note": "Interpretation of interior construction phases, no registered voxel data.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "gobekli-enclosures",
+      "site": "gobekli",
+      "zone": "Mound",
+      "name": "Buried monumental enclosures",
+      "evidence": "detected",
+      "year": 2018,
+      "method": [
+        "GPR",
+        "Geophysical survey"
+      ],
+      "depth": null,
+      "datum": "Site-wide survey; no feature-level depth bounds",
+      "geometry": "unlocated",
+      "metrics": "Geophysical surveys in 2003, 2006, 2007 and 2012",
+      "sources": [
+        "gobekli-dai"
+      ],
+      "note": "Unexcavated targets indicate further enclosures; inferred pillars are not a surveyed inventory.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "petra-cisterns",
+      "site": "petra",
+      "zone": "Water infrastructure",
+      "name": "Rock-cut cisterns and reservoirs",
+      "evidence": "explored",
+      "year": 2005,
+      "method": [
+        "Archaeology",
+        "Hydraulic analysis"
+      ],
+      "depth": null,
+      "datum": "Multiple installations; no common depth datum",
+      "geometry": "unlocated",
+      "metrics": "Documented storage infrastructure",
+      "sources": [
+        "petra-water",
+        "petra-hydraulics"
+      ],
+      "note": "Water storage and distribution system, not one continuous subterranean network.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "petra-bypass",
+      "site": "petra",
+      "zone": "Siq",
+      "name": "Flood diversion tunnel",
+      "evidence": "explored",
+      "year": 2005,
+      "method": [
+        "Archaeology",
+        "Hydraulic analysis"
+      ],
+      "depth": null,
+      "datum": "No surveyed vertical interval supplied",
+      "geometry": "unlocated",
+      "metrics": "Bypass to divert floodwater from Siq",
+      "sources": [
+        "petra-water"
+      ],
+      "note": "Known hydraulic structure; tunnel length and positions not digitized.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "rome-hypogeum",
+      "site": "rome",
+      "zone": "Colosseum",
+      "name": "Arena hypogeum corridors",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Below arena floor; no registered depth interval",
+      "geometry": "unlocated",
+      "metrics": "Documented backstage corridors and staging spaces",
+      "sources": [
+        "rome-hypogeum"
+      ],
+      "note": "Reference snapshot of known architecture; not a 2026 discovery.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "rome-lifts",
+      "site": "rome",
+      "zone": "Colosseum",
+      "name": "Sub-arena lift systems",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Mechanisms below arena, no coordinate data",
+      "geometry": "unlocated",
+      "metrics": "Later Severan installation described as 60 small lifts",
+      "sources": [
+        "rome-lifts"
+      ],
+      "note": "Historical machinery reconstruction, not extant intact lifts.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "lalibela-passages",
+      "site": "lalibela",
+      "zone": "Rock-hewn churches",
+      "name": "Interconnected tunnels and trenches",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Conservation survey"
+      ],
+      "depth": null,
+      "datum": "Variable local surface elevations",
+      "geometry": "unlocated",
+      "metrics": "Rock-cut circulation and drainage",
+      "sources": [
+        "lalibela-unesco",
+        "lalibela-wmf"
+      ],
+      "note": "No common depth or surveyed passage mesh.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "lalibela-caves",
+      "site": "lalibela",
+      "zone": "Rock-hewn churches",
+      "name": "Hermit caves and catacombs",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "No registered vertical interval",
+      "geometry": "unlocated",
+      "metrics": "Documented openings from passages",
+      "sources": [
+        "lalibela-unesco"
+      ],
+      "note": "Reference snapshot; individual caves not geolocated.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "herculaneum-tunnels",
+      "site": "pompeii",
+      "zone": "Herculaneum (regional site)",
+      "name": "Historic exploration tunnels",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Herculaneum, not Pompeii site anchor",
+      "geometry": "unlocated",
+      "metrics": "18th-century tunnels used for exploration beneath the modern town",
+      "sources": [
+        "herculaneum-unesco"
+      ],
+      "note": "Regional heritage record. Not an underground network beneath Pompeii itself.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "djoser-shaft",
+      "site": "saqqara",
+      "zone": "Step Pyramid",
+      "name": "Central burial shaft",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": [
+        0,
+        28
+      ],
+      "datum": "Approximate local shaft depth",
+      "geometry": "schematic",
+      "metrics": "Burial chamber approximately 28 m down",
+      "sources": [
+        "djoser-ministry"
+      ],
+      "note": "Depth extent only; not a measured shaft cross-section.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "djoser-south",
+      "site": "saqqara",
+      "zone": "Southern Tomb",
+      "name": "Southern Tomb burial shaft",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": [
+        0,
+        31
+      ],
+      "datum": "Approximate local shaft depth",
+      "geometry": "schematic",
+      "metrics": "Approximately 31 m deep; shaft 7.5 × 7.5 m",
+      "sources": [
+        "south-tomb"
+      ],
+      "note": "Separate local datum from Step Pyramid; not an inferred connection.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "saqqara-serapeum",
+      "site": "saqqara",
+      "zone": "Serapeum",
+      "name": "Apis bull burial galleries",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "No registered vertical interval",
+      "geometry": "unlocated",
+      "metrics": "Documented underground galleries",
+      "sources": [
+        "serapeum-ministry"
+      ],
+      "note": "No measured network supplied.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "derinkuyu-city",
+      "site": "derinkuyu",
+      "zone": "Underground city",
+      "name": "Rock-cut multilevel settlement",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": [
+        0,
+        85
+      ],
+      "datum": "Approximate reported total city depth",
+      "geometry": "schematic",
+      "metrics": "Ministry reports approximately 85 m",
+      "sources": [
+        "derinkuyu-ministry"
+      ],
+      "note": "Overall reported depth, not surveyed floor elevations or visitor-access depth.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "derinkuyu-vent",
+      "site": "derinkuyu",
+      "zone": "Underground city",
+      "name": "Ventilation and water shaft",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": [
+        0,
+        55
+      ],
+      "datum": "Reported shaft depth, local reference",
+      "geometry": "schematic",
+      "metrics": "Approximately 55 m shaft also used as a well",
+      "sources": [
+        "derinkuyu-ministry"
+      ],
+      "note": "Separate feature extent; no surveyed shaft alignment.",
+      "yearBasis": "reference snapshot, not discovery"
     }
   ],
   "spatial": {

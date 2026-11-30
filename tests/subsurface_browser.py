@@ -80,6 +80,18 @@ with sync_playwright() as p:
         assert page.locator("#matrix tbody tr").count()==2
         page.select_option("#view","map")
         assert page.locator("#section [data-zone]").count()==0
+        page.select_option("#view","world")
+        assert page.locator("#worldPanel [data-site-jump]").count()==12
+        page.locator("[data-site-jump='saqqara']").click()
+        assert page.locator("#site").input_value()=="saqqara"
+        assert page.locator("#records button").count()==3
+        page.select_option("#site","derinkuyu")
+        page.select_option("#depth","100")
+        assert page.locator("#section [data-id='derinkuyu-city']").count()==1
+        assert "° E" in page.locator("#anchor").inner_text()
+        page.select_option("#site","chichen")
+        assert "° W" in page.locator("#anchor").inner_text()
+        assert page.locator("#records button").count()==3
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")

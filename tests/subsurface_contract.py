@@ -50,4 +50,11 @@ for p in m["parameters"]:
 assert len({v["id"] for v in data["datasets"]})==len(data["datasets"])
 assert all(v["source"] in sources and v["site"] in sites for v in data["datasets"])
 assert [v["id"] for v in data["datasets"] if v["availability"]=="embedded"]==["nfc-params"]
-print("Subsurface catalogue, measurement and data-access contract passed")
+assert len(sites)==12
+assert len(data["features"])==31
+assert len(sources)==38
+for s in sites.values():
+    assert s["country"] and s["aliases"] and s["anchorSource"].startswith("https://")
+    assert -90<=s["lat"]<=90 and -180<=s["lon"]<=180
+assert all(f["yearBasis"] for f in data["features"] if f["site"] not in ("giza","hawara","teotihuacan"))
+print("Global subsurface catalogue contract passed")
