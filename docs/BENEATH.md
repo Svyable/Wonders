@@ -25,3 +25,11 @@ The new orthographic view projects local-depth intervals into categorical displa
 Survey comparison is a method-by-feature matrix derived from the catalogue. A check is a listed association, not independent validation. Both views share evidence, date, method and site filters. SVG export is available for depth and orbit views only. Current evidence warnings remain visible. Run `node tests/subsurface_orbit.test.js` for deterministic projection, clipping and lane checks. Browser testing and root-shell integration remain separate steps.
 
 The BENEATH CI workflow now includes desktop and mobile Chromium interaction checks via Playwright. Run `python -m pip install playwright`, `python -m playwright install chromium`, then `python tests/subsurface_browser.py` locally. The test covers default hypothesis isolation, clipping, rotation, SVG downloads, animation, filters, and site switching.
+
+## Round 03 — first spatial registration and survey context
+
+The Giza surface plan transcribes the three pyramid corner and center estimates from Glen Dash (2017 revision, Table 1). Coordinates are in the historical GPMP local metre grid, not WGS84. Only surface footprints are registered; all underground features remain unregistered. Marker associations are categorical. Source figures are linked, not redistributed.
+
+The geology panel summarizes the reported ranges from Sharafeldin et al. (2019), including 55 profile surveys and variable shallow stratigraphy. Velocity bars show published ranges on a common axis; they do not represent thickness or a subsurface image. Raw data require author access; no uniform deep geology is extrapolated. The Teotihuacan pilot adds two research records without fabricating registered geometry. The standalone application supports `?site=teotihuacan` and an embedded site selection attribute.
+
+Round 03 embeds BENEATH in the root offline WonderTime bundle, reachable via the Beneath navigation item, supported site detail actions, or queries such as `underground Hawara`. The iframe is recreated for each launch and cleared on close. Rebuild both bundles with `python source/subsurface/build.py` followed by `python source/build.py`. Root integration is exercised in desktop/mobile Chromium CI.

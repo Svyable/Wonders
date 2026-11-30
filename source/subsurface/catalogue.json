@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "asOf": "2026-11-29",
   "sites": [
     {
@@ -13,10 +13,16 @@
       "name": "Hawara",
       "lat": 29.2742,
       "lon": 30.8992
+    },
+    {
+      "id": "teotihuacan",
+      "name": "Teotihuacan",
+      "lat": 19.6925,
+      "lon": -98.8438
     }
   ],
   "registration": {
-    "horizontal": "WGS84 site anchors copied from source/sites.json; not surveyed feature coordinates",
+    "horizontal": "WGS84 site anchors; Giza surface pyramid footprints in separate historical Giza Plateau Mapping Project grid (GPMP). No WGS84 feature transformation or surveyed underground coordinates.",
     "vertical": "Positive depth below each feature's local reference surface; not a common elevation datum",
     "featureCoordinates": null,
     "rawScans": false,
@@ -120,6 +126,48 @@
       "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/hawara1/index.html",
       "status": "archaeological reference",
       "year": 2000
+    },
+    {
+      "id": "dash-grid",
+      "title": "Glen Dash — Where, Precisely, are the Three Pyramids of Giza? (2017 revision, Table 1)",
+      "url": "https://www.academia.edu/32879091/Where_Precisely_are_the_Three_Pyramids_of_Giza",
+      "status": "survey working paper",
+      "year": 2017
+    },
+    {
+      "id": "dash-surveys",
+      "title": "Glen Dash Foundation — Giza surveys and working papers",
+      "url": "https://www.dashfoundation.com/archaeology/survey.html",
+      "status": "survey archive",
+      "year": 2018
+    },
+    {
+      "id": "groundwater",
+      "title": "Sharafeldin et al. — Shallow geophysical techniques to investigate the groundwater table at the Great Pyramids of Giza, Egypt",
+      "url": "https://doi.org/10.5194/gi-8-29-2019",
+      "status": "peer-reviewed; CC BY 4.0 article",
+      "year": 2019
+    },
+    {
+      "id": "moon",
+      "title": "Designing the underworld in Teotihuacan: Cave detection beneath the Moon Pyramid by ERT and ANT surveys",
+      "url": "https://doi.org/10.1016/j.jas.2020.105141",
+      "status": "peer-reviewed",
+      "year": 2020
+    },
+    {
+      "id": "moon-inah",
+      "title": "Mexico Secretaría de Cultura — Moon Pyramid survey interpretation",
+      "url": "https://www.gob.mx/cultura/prensa/piramide-de-la-luna-podria-ser-el-punto-de-partida-del-diseno-urbano-de-teotihuacan?idiom=es-MX",
+      "status": "institutional report",
+      "year": 2020
+    },
+    {
+      "id": "serpent",
+      "title": "Analysis of GPR data from the tunnel beneath the Temple of the Feathered Serpent",
+      "url": "https://doi.org/10.1016/j.asr.2016.03.004",
+      "status": "peer-reviewed",
+      "year": 2016
     }
   ],
   "features": [
@@ -362,6 +410,238 @@
         "hawara"
       ],
       "note": "Catalogue pilot only. 2000 is a reference-era navigation marker, not the discovery date; no underground geometry is invented."
+    },
+    {
+      "id": "moon-cavity",
+      "site": "teotihuacan",
+      "zone": "Moon Pyramid",
+      "name": "Moon Pyramid cavity interpretation",
+      "evidence": "detected",
+      "year": 2020,
+      "method": [
+        "ERT",
+        "Ambient noise tomography"
+      ],
+      "depth": null,
+      "datum": "reported approximately 15 m depth; top/bottom bounds and shared datum unavailable",
+      "geometry": "unlocated",
+      "metrics": "Approximately 20 m wide; reported at approximately 15 m depth",
+      "sources": [
+        "moon",
+        "moon-inah"
+      ],
+      "note": "Combined resistivity and ambient-noise interpretation. Exact geometry and access are not established by these records; no cavity mesh is supplied."
+    },
+    {
+      "id": "serpent-tunnel",
+      "site": "teotihuacan",
+      "zone": "Temple of the Feathered Serpent",
+      "name": "Feathered Serpent tunnel GPR analysis",
+      "evidence": "explored",
+      "year": 2016,
+      "method": [
+        "GPR",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "tunnel survey; no registered depth interval supplied",
+      "geometry": "unlocated",
+      "metrics": "Published GPR analysis of tunnel and chamber fill",
+      "sources": [
+        "serpent"
+      ],
+      "note": "The publication year is the survey knowledge marker, not the original tunnel discovery year."
     }
-  ]
+  ],
+  "spatial": {
+    "site": "giza",
+    "grid": "GPMP historical local survey grid",
+    "unit": "m",
+    "origin": {
+      "e": 500000,
+      "n": 100000
+    },
+    "verticalDatum": null,
+    "sourceIds": [
+      "dash-grid",
+      "dash-surveys"
+    ],
+    "note": "Base-center and corner estimates from Dash 2017 Table 1; Khufu based on GDFS 2015, Khafre and Menkaure on transformed Petrie survey. No underground positions inferred; no global transformation applied.",
+    "monuments": [
+      {
+        "id": "khufu",
+        "name": "Khufu",
+        "zone": "Khufu",
+        "center": [
+          500000,
+          100000
+        ],
+        "corners": [
+          [
+            500115,
+            100115.3
+          ],
+          [
+            500115.3,
+            99884.9
+          ],
+          [
+            499884.9,
+            99884.7
+          ],
+          [
+            499884.6,
+            100115.1
+          ]
+        ],
+        "basis": "GDFS 2015"
+      },
+      {
+        "id": "khafre",
+        "name": "Khafre",
+        "zone": "Khafre",
+        "center": [
+          499666,
+          99645.6
+        ],
+        "corners": [
+          [
+            499773.5,
+            99753.4
+          ],
+          [
+            499773.9,
+            99538.1
+          ],
+          [
+            499558.5,
+            99537.8
+          ],
+          [
+            499558.2,
+            99753.1
+          ]
+        ],
+        "basis": "Petrie via Dash"
+      },
+      {
+        "id": "menkaure",
+        "name": "Menkaure",
+        "zone": "Menkaure",
+        "center": [
+          499426.5,
+          99259.9
+        ],
+        "corners": [
+          [
+            499479.5,
+            99312.3
+          ],
+          [
+            499479.1,
+            99206.9
+          ],
+          [
+            499373.5,
+            99207.3
+          ],
+          [
+            499373.9,
+            99312.9
+          ]
+        ],
+        "basis": "Petrie via Dash"
+      }
+    ]
+  },
+  "geology": {
+    "site": "giza",
+    "year": 2019,
+    "sourceIds": [
+      "groundwater"
+    ],
+    "scope": "Near-surface survey profiles; ranges vary by location. Not a deep borehole or a plateau-wide uniform section.",
+    "surveys": [
+      {
+        "method": "Electrical resistivity imaging",
+        "count": 10
+      },
+      {
+        "method": "Shallow seismic refraction",
+        "count": 26
+      },
+      {
+        "method": "Ground-penetrating radar",
+        "count": 19
+      }
+    ],
+    "layers": [
+      {
+        "name": "Sand and gravel",
+        "thickness": "3–6 m",
+        "velocity": [
+          500,
+          1000
+        ],
+        "resistivity": [
+          50,
+          1200
+        ]
+      },
+      {
+        "name": "Sandy marly limestone",
+        "thickness": "8–30+ m",
+        "velocity": [
+          1200,
+          2500
+        ],
+        "resistivity": [
+          50,
+          200
+        ],
+        "aquiferResistivity": [
+          40,
+          80
+        ]
+      },
+      {
+        "name": "Limestone and dolomite",
+        "thickness": "Not bounded by survey",
+        "velocity": [
+          2800,
+          3800
+        ],
+        "resistivity": [
+          40,
+          100
+        ]
+      }
+    ],
+    "water": {
+      "sphinxDepth": [
+        4,
+        7
+      ],
+      "regionalElevation": [
+        14.5,
+        17
+      ],
+      "note": "Reported fractured carbonate groundwater depth range and interpreted regional elevation range are different quantities, not interchangeable. Perched groundwater varies."
+    },
+    "dataAvailability": "Raw data available from corresponding author on request; not acquired.",
+    "figures": [
+      {
+        "label": "Figure 4 — survey profile locations",
+        "url": "https://gi.copernicus.org/articles/8/29/2019/#fig4"
+      },
+      {
+        "label": "Figures 5–10 — published ERI, SSR and GPR profiles",
+        "url": "https://gi.copernicus.org/articles/8/29/2019/#section3"
+      },
+      {
+        "label": "Figures 11–12 — groundwater section and elevation map",
+        "url": "https://gi.copernicus.org/articles/8/29/2019/#section4"
+      }
+    ]
+  }
 }
