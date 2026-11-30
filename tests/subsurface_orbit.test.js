@@ -1,0 +1,18 @@
+const assert=require("node:assert/strict"), E=require("../source/subsurface/orbit_engine.js");
+assert.deepEqual(E.clipRange([0,648],20,80),[20,80]);
+assert.equal(E.clipRange([3.5,10],20,80),null);
+assert.equal(E.clipRange(null,0,800),null);
+assert.equal(E.clipRange([0,30],50,40),null);
+assert.deepEqual(E.clipSegment([0,0,0],[10,100,20],20,80),[[2,20,4],[8,80,16]]);
+assert.deepEqual(E.clipSegment([10,100,20],[0,0,0],20,80),[[8,80,16],[2,20,4]]);
+assert.equal(E.clipSegment([0,0,0],[1,0,1],20,80),null);
+const helix=E.helix(0,0,1,648),segments=E.segments(helix,100,200);
+assert.equal(helix.length,241);
+assert(segments.length>0&&segments.every(s=>s.every(p=>p[1]>=100-1e-8&&p[1]<=200+1e-8)));
+assert(Math.abs(segments[0][0][1]-100)<1e-8);
+assert(Math.abs(segments.at(-1)[1][1]-200)<1e-8);
+const p=E.projection(0,0,0,100);assert.equal(p([0,100,0])[1]-p([0,0,0])[1],330);
+const f=[{id:"a",site:"giza",depth:[0,2]},{id:"b",site:"giza",depth:null},{id:"c",site:"giza",depth:[0,648]}];
+assert.deepEqual(E.lanes(f,"giza",100),{a:-25,c:25});
+assert.deepEqual(E.lanes(f,"hawara",100),{});
+console.log("BENEATH orbit math passed");

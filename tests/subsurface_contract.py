@@ -27,5 +27,8 @@ assert "__CATALOGUE__" not in page
 assert 'id="disputed" type="checkbox">' in page
 template=(ROOT/"source/subsurface/template.html").read_text()
 payload=json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
-assert page==template.replace("__CATALOGUE__",payload)
+engine=(ROOT/"source/subsurface/orbit_engine.js").read_text()
+assert page==template.replace("__CATALOGUE__",payload).replace("__ORBIT_ENGINE__",engine)
+assert "__ORBIT_ENGINE__" not in page
+assert 'id="view"' in page and 'id="near"' in page and 'id="far"' in page
 print("Subsurface catalogue contract passed")
