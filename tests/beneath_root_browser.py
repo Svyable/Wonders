@@ -26,7 +26,7 @@ with sync_playwright() as p:
         expect(frame.locator("#section [data-zone]")).to_have_count(3)
         page.locator("#closeBeneath").click()
         expect(page.locator("#beneathArchive")).not_to_be_visible()
-        for query,site,records in [("underground Djoser","saqqara",3),("underground Cappadocia","derinkuyu",2),("beneath Chichén Itzá","chichen",3),("underground Durrington","stonehenge",2)]:
+        for query,site,records in [("underground Djoser","saqqara",3),("underground Cappadocia","derinkuyu",2),("beneath Chichén Itzá","chichen",3),("underground Durrington","stonehenge",2),("underground Kaymaklı","kaymakli",2),("underground Hal Saflieni","hypogeum",2),("beneath Qin Shi Huang","qin",3),("underground Ellora","ellora",2)]:
             page.locator("#query").fill(query)
             page.locator("#query").press("Enter")
             expect(frame.locator("#site")).to_have_value(site)

@@ -78,3 +78,5 @@ BENEATH Round 04 adds a North Face Corridor measurement lab (two independent muo
 BENEATH Round 05 expands the catalogue to 12 sites and 31 records, with a global site index and source-backed additional archaeological features.
 
 Try `underground Djoser`, `underground Cappadocia`, `beneath Chichén Itzá`, or `underground Durrington`. Select **Global site index** in BENEATH to compare all 12 locations. Saqqara and Derinkuyu are BENEATH-only entries for now.
+
+Round 06 expands BENEATH to 21 sites, 50 feature records and 53 sources. Choose Architecture diagrams to inspect source-backed chamber sequences and ordinal level inventories. New site search examples: `underground Kaymaklı`, `underground Hal Saflieni`, `beneath Qin Shi Huang`, `underground Ellora`.
