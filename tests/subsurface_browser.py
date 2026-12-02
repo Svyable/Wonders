@@ -122,6 +122,33 @@ with sync_playwright() as p:
         page.select_option("#site","abusir")
         page.select_option("#view","datasets")
         assert page.locator("#datasetPanel .geo-row").count()==1
+        page.select_option("#view","library")
+        assert page.locator("#libraryResults [data-library-record]").count()==62
+        page.locator("#librarySearch").fill("Wieliczka")
+        assert page.locator("#libraryResults [data-library-record]").count()==2
+        with page.expect_download() as download:
+            page.click("#libraryJson")
+        import json
+        payload=json.loads(download.value.path().read_text())
+        assert len(payload["features"])==2 and len(payload["sites"])==1
+        assert payload["sites"][0]["id"]=="wieliczka"
+        with page.expect_download() as download:
+            page.click("#libraryCsv")
+        import csv
+        with download.value.path().open(encoding="utf-8-sig",newline="") as f:
+            assert len(list(csv.DictReader(f)))==2
+        page.locator("#librarySearch").fill("Khafre shaft")
+        assert page.locator("#libraryResults [data-library-record='khafre-shafts']").count()==0
+        page.check("#disputed")
+        assert page.locator("#warning").is_visible()
+        assert page.locator("#libraryResults [data-library-record='khafre-shafts']").count()==1
+        page.uncheck("#disputed")
+        page.locator("#librarySearch").fill("nonexistent-query-zzz")
+        assert page.locator("#libraryJson").is_disabled()
+        page.locator("#librarySearch").fill("Newgrange passage")
+        page.locator("#libraryResults [data-library-record='newgrange-passage'] button").click()
+        assert page.locator("#site").input_value()=="newgrange"
+        assert page.locator("#view").input_value()=="section"
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")

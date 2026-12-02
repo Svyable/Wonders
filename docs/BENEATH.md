@@ -51,3 +51,7 @@ Adds 19 features at Dahshur, Valley of the Kings, Kaymaklı, Ħal Saflieni, Napl
 ## Round 07 — passage tombs, mines, water infrastructure and comparative dimensions
 
 Adds eight site anchors, fifteen feature records, fifteen references and five categorical architecture models. The global dimensions view groups reported depth, route length and ordinal level count separately, follows evidence and knowledge filters, and links each value to a source. Depths use different local references; they do not share a vertical datum. Sahure and Osireion documentation is tracked in the data-access registry; no raw scan assets or reuse rights acquired. East Jerusalem is a geographic label, not a sovereignty determination. Modern quarry reuse and historical mining are explicitly distinguished from ancient tombs.
+
+### Round 07 research library
+
+The global Research library indexes feature names, sites, aliases, research methods, evidence notes and linked source metadata. Text search is case- and accent-insensitive. Exports contain only the matching evidence-filtered records: CSV includes explicit depth reference and source URLs; JSON preserves catalogue version, filters, sites and source objects. CSV cells with spreadsheet-formula prefixes are neutralized. Global comparisons, site index and library display the hypothesis warning when disputed evidence is enabled, even outside Giza. No external network requests or raw scan downloads are needed.
