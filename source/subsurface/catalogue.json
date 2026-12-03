@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "asOf": "2026-11-29",
   "sites": [
     {
@@ -271,6 +271,107 @@
         "ellora",
         "kailasa",
         "kailash temple"
+      ]
+    },
+    {
+      "id": "newgrange",
+      "name": "Newgrange",
+      "country": "Ireland",
+      "lat": 53.69471,
+      "lon": -6.47554,
+      "anchorSource": "https://mapcarta.com/18270222",
+      "aliases": [
+        "newgrange",
+        "bru na boinne",
+        "brú na bóinne"
+      ]
+    },
+    {
+      "id": "maeshowe",
+      "name": "Maeshowe",
+      "country": "United Kingdom",
+      "lat": 58.996612,
+      "lon": -3.188264,
+      "anchorSource": "https://sobt.co.uk/maeshowe/",
+      "aliases": [
+        "maeshowe",
+        "maes howe"
+      ]
+    },
+    {
+      "id": "wieliczka",
+      "name": "Wieliczka Salt Mine",
+      "country": "Poland",
+      "lat": 49.97916666666667,
+      "lon": 20.06388888888889,
+      "anchorSource": "https://whc.unesco.org/en/list/32/maps/",
+      "aliases": [
+        "wieliczka",
+        "wieliczka salt mine"
+      ]
+    },
+    {
+      "id": "paris-catacombs",
+      "name": "Paris Catacombs",
+      "country": "France",
+      "lat": 48.83374,
+      "lon": 2.33229,
+      "anchorSource": "https://mapcarta.com/N493870538",
+      "aliases": [
+        "paris catacombs",
+        "catacombes de paris",
+        "paris"
+      ]
+    },
+    {
+      "id": "naours",
+      "name": "Naours",
+      "country": "France",
+      "lat": 50.034244,
+      "lon": 2.281111,
+      "anchorSource": "https://www.megalithic.co.uk/article.php?map=1&sid=31979",
+      "aliases": [
+        "naours"
+      ]
+    },
+    {
+      "id": "abusir",
+      "name": "Abusir",
+      "country": "Egypt",
+      "lat": 29.89760017395,
+      "lon": 31.203300476074,
+      "anchorSource": "https://intchron.org/record/egyptdb/Egypt",
+      "aliases": [
+        "abusir",
+        "sahure",
+        "sahura"
+      ]
+    },
+    {
+      "id": "abydos",
+      "name": "Abydos / Osireion",
+      "country": "Egypt",
+      "lat": 26.1841,
+      "lon": 31.9185,
+      "anchorSource": "https://mapcarta.com/W90456113",
+      "aliases": [
+        "abydos",
+        "osireion",
+        "osirion"
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "name": "Siloam Tunnel / Gihon Spring",
+      "country": "East Jerusalem",
+      "lat": 31.7724,
+      "lon": 35.2357,
+      "anchorSource": "https://latitude.to/map/ps/palestine/regions/a-affah-al-gharbiyah/cities/abu-dis/articles/23300/siloam-tunnel",
+      "aliases": [
+        "jerusalem",
+        "siloam",
+        "hezekiah",
+        "gihon"
       ]
     }
   ],
@@ -650,6 +751,111 @@
       "id": "ellora-unesco",
       "title": "UNESCO — Ellora Caves",
       "url": "https://whc.unesco.org/en/list/243/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "newgrange-opw",
+      "title": "Heritage Ireland — Brú na Bóinne",
+      "url": "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "maeshowe-hes",
+      "title": "Historic Environment Scotland — Maeshowe history and stories",
+      "url": "https://www.historicenvironment.scot/visit/all/maeshowe-chambered-cairn/history-and-stories/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "maeshowe-light",
+      "title": "Historic Environment Scotland — Maeshowe",
+      "url": "https://www.historicenvironment.scot/visit/all/maeshowe-chambered-cairn/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "wieliczka-museum",
+      "title": "Cracow Saltworks Museum — Wieliczka Salt Mine",
+      "url": "https://muzeum.wieliczka.pl/en/wieliczka-salt-mine",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "wieliczka-unesco",
+      "title": "UNESCO — Wieliczka Salt Mine documentation",
+      "url": "https://whc.unesco.org/en/documents/104130/",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "paris-history",
+      "title": "Paris Catacombs — site history",
+      "url": "https://www.catacombes.paris.fr/en/history/site-history",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "paris-depth",
+      "title": "City of Paris — renovated Catacombs route",
+      "url": "https://prod-v3.paris.fr/en/pages/the-catacombs-of-paris-reopen-to-the-public-on-april-8-34816",
+      "year": 2026,
+      "status": "municipal report"
+    },
+    {
+      "id": "paris-geology",
+      "title": "Paris Catacombs — geology and quarries",
+      "url": "https://catacombes.paris.fr/en/history/geology-and-quarries",
+      "year": 2026,
+      "status": "institutional reference snapshot"
+    },
+    {
+      "id": "naours-awm",
+      "title": "Australian War Memorial — The silent soldiers of Naours",
+      "url": "https://www.awm.gov.au/articles/blog/thomas-charters-forbes-and-the-subterranean-city-of-naours",
+      "year": 2024,
+      "status": "institutional historical account"
+    },
+    {
+      "id": "naours-tourism",
+      "title": "Territoire Nord Picardie — Cité souterraine de Naours",
+      "url": "https://www.tourisme-territoirenordpicardie.com/visiter/cit%C3%A9-souterraine-de-naours/",
+      "year": 2026,
+      "status": "regional heritage reference snapshot"
+    },
+    {
+      "id": "sahure-sis",
+      "title": "Egypt State Information Service — eight storerooms discovered inside Sahure's pyramid",
+      "url": "https://sis.gov.eg/en/media-center/news/joint-egyptian-german-mission-discovered-8-storerooms-inside-sahure-s-pyramid-in-abusir-necropolis/",
+      "year": 2023,
+      "status": "official excavation report"
+    },
+    {
+      "id": "sahure-wurzburg",
+      "title": "University of Würzburg — New rooms discovered in Sahura's pyramid",
+      "url": "https://www.uni-wuerzburg.de/aktuelles/pressemitteilungen/single/news/neue-raeume-in-der-pyramide-von-sahura-entdeckt/",
+      "year": 2023,
+      "status": "university excavation report"
+    },
+    {
+      "id": "abydos-arce",
+      "title": "ARCE — Rediscovering Abydos with World Monuments Fund",
+      "url": "https://arce.org/project/rediscovering-abydos-with-the-world-monuments-fund/",
+      "year": 2026,
+      "status": "conservation project reference snapshot"
+    },
+    {
+      "id": "abydos-scan",
+      "title": "Osireion documentation — ARCE reconstruction",
+      "url": "https://www.osireion.info/reconstruction/arce/",
+      "year": 2026,
+      "status": "project documentation reference snapshot"
+    },
+    {
+      "id": "jerusalem-parks",
+      "title": "Israel Nature and Parks Authority — Jerusalem Walls National Park",
+      "url": "https://en.parks.org.il/reserve-park/jerusalem-walls-city-of-david-national-park/",
       "year": 2026,
       "status": "institutional reference snapshot"
     }
@@ -1703,6 +1909,323 @@
       ],
       "note": "Not a sealed subterranean chamber.",
       "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "newgrange-passage",
+      "site": "newgrange",
+      "zone": "Passage tomb",
+      "name": "Stone-lined passage",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Passage length, not depth",
+      "geometry": "unlocated",
+      "metrics": "Approximately 19 m along passage",
+      "sources": [
+        "newgrange-opw"
+      ],
+      "note": "Mound interior; no common vertical datum.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "newgrange-roofbox",
+      "site": "newgrange",
+      "zone": "Entrance",
+      "name": "Solstice roof-box alignment",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Archaeoastronomy"
+      ],
+      "depth": null,
+      "datum": "Optical path, not depth",
+      "geometry": "unlocated",
+      "metrics": "Winter-solstice sunrise illuminates inner chamber",
+      "sources": [
+        "newgrange-opw"
+      ],
+      "note": "Documented illumination; no precise ray geometry simulated.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "maeshowe-passage",
+      "site": "maeshowe",
+      "zone": "Chambered cairn",
+      "name": "Sandstone entrance passage",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Passage length, not depth",
+      "geometry": "unlocated",
+      "metrics": "10 m entrance passage",
+      "sources": [
+        "maeshowe-hes"
+      ],
+      "note": "No metric plan reproduced.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "maeshowe-light",
+      "site": "maeshowe",
+      "zone": "Chambered cairn",
+      "name": "Winter sunset illumination",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Archaeoastronomy"
+      ],
+      "depth": null,
+      "datum": "Optical alignment, not depth",
+      "geometry": "unlocated",
+      "metrics": "Setting sun illuminates central chamber around winter solstice",
+      "sources": [
+        "maeshowe-light"
+      ],
+      "note": "Observed alignment, not an ephemeris simulation.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "wieliczka-levels",
+      "site": "wieliczka",
+      "zone": "Mine",
+      "name": "Nine mining levels",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Mining history"
+      ],
+      "depth": [
+        57,
+        327
+      ],
+      "datum": "First and ninth mining levels below ground; intermediate depths not supplied",
+      "geometry": "schematic",
+      "metrics": "Level I 57 m; level IX 327 m",
+      "sources": [
+        "wieliczka-museum",
+        "wieliczka-unesco"
+      ],
+      "note": "Extent between reported level depths, not a continuous shaft or accessible visitor route.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "wieliczka-galleries",
+      "site": "wieliczka",
+      "zone": "Mine",
+      "name": "Salt galleries and chambers",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Mining history"
+      ],
+      "depth": null,
+      "datum": "Aggregate drift length, not depth",
+      "geometry": "unlocated",
+      "metrics": "Museum reports over 240 km of drifts and 2,350 chambers",
+      "sources": [
+        "wieliczka-museum"
+      ],
+      "note": "UNESCO summary uses a different gallery length; retain museum definition and avoid combining figures.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "paris-ossuary",
+      "site": "paris-catacombs",
+      "zone": "Municipal ossuary",
+      "name": "Reused quarry galleries",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Historical records"
+      ],
+      "depth": null,
+      "datum": "Reported visitor-route depth, not full extent",
+      "geometry": "unlocated",
+      "metrics": "Approximately 20 m below street; ossuary established 1786",
+      "sources": [
+        "paris-history",
+        "paris-depth"
+      ],
+      "note": "Ossuary is a subset of former Paris quarries; no hidden network geometry.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "paris-quarries",
+      "site": "paris-catacombs",
+      "zone": "Former quarries",
+      "name": "Limestone extraction levels",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Engineering geology",
+        "Historical records"
+      ],
+      "depth": null,
+      "datum": "Local stratigraphy; no registered depth bounds",
+      "geometry": "unlocated",
+      "metrics": "Upper and middle limestone quarry levels",
+      "sources": [
+        "paris-geology"
+      ],
+      "note": "Historic excavation and support techniques documented; no route map.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "naours-galleries",
+      "site": "naours",
+      "zone": "Underground refuge",
+      "name": "Hand-cut gallery and room complex",
+      "evidence": "explored",
+      "year": 2024,
+      "method": [
+        "Historical records"
+      ],
+      "depth": null,
+      "datum": "Reported approximate site depth, not floor bounds",
+      "geometry": "unlocated",
+      "metrics": "About 30 m underground; 28 galleries and roughly 300 rooms",
+      "sources": [
+        "naours-awm",
+        "naours-tourism"
+      ],
+      "note": "Aggregate reported counts, not a digitized floor plan.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "naours-inscriptions",
+      "site": "naours",
+      "zone": "Underground refuge",
+      "name": "First World War inscriptions",
+      "evidence": "explored",
+      "year": 2024,
+      "method": [
+        "Historical records",
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Wall inscriptions not positioned",
+      "geometry": "unlocated",
+      "metrics": "Documented soldiers' inscriptions",
+      "sources": [
+        "naours-awm"
+      ],
+      "note": "Historic visitation evidence; not a separate network.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "sahure-stores",
+      "site": "abusir",
+      "zone": "Sahure pyramid",
+      "name": "Eight newly documented storerooms",
+      "evidence": "explored",
+      "year": 2023,
+      "method": [
+        "Archaeology",
+        "LiDAR"
+      ],
+      "depth": null,
+      "datum": "Interior compartments; no registered ground depth",
+      "geometry": "unlocated",
+      "metrics": "Eight storage rooms reported in 2023",
+      "sources": [
+        "sahure-sis",
+        "sahure-wurzburg"
+      ],
+      "note": "Conservation work and laser documentation; no scan file acquired.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "sahure-burial",
+      "site": "abusir",
+      "zone": "Sahure pyramid",
+      "name": "Burial chamber conservation",
+      "evidence": "explored",
+      "year": 2023,
+      "method": [
+        "Archaeology",
+        "LiDAR"
+      ],
+      "depth": null,
+      "datum": "Pyramid interior; no measured vertical interval",
+      "geometry": "unlocated",
+      "metrics": "Conservation and internal survey",
+      "sources": [
+        "sahure-wurzburg"
+      ],
+      "note": "No inferred connection to other pyramids.",
+      "yearBasis": "publication year, not necessarily discovery"
+    },
+    {
+      "id": "osireion-complex",
+      "site": "abydos",
+      "zone": "Osireion",
+      "name": "Subterranean monument conservation",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Conservation survey"
+      ],
+      "depth": null,
+      "datum": "Monument behind Seti I temple; vertical datum unavailable",
+      "geometry": "unlocated",
+      "metrics": "ARCE and WMF conservation and site management",
+      "sources": [
+        "abydos-arce",
+        "abydos-scan"
+      ],
+      "note": "No claim of a lost civilization or hydraulic purpose inferred from the scans.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "siloam-water",
+      "site": "jerusalem",
+      "zone": "Gihon to Siloam",
+      "name": "Rock-cut water conveyance tunnel",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology",
+        "Hydraulic analysis"
+      ],
+      "depth": null,
+      "datum": "Route length and endpoint separation, not depth",
+      "geometry": "unlocated",
+      "metrics": "533 m route; approximately 320 m straight-line separation",
+      "sources": [
+        "jerusalem-parks"
+      ],
+      "note": "Known tunnel conveys water from Gihon Spring toward Siloam; not a mapped 3D route.",
+      "yearBasis": "reference snapshot, not discovery"
+    },
+    {
+      "id": "gihon-fortification",
+      "site": "jerusalem",
+      "zone": "Gihon Spring",
+      "name": "Spring protection infrastructure",
+      "evidence": "explored",
+      "year": 2026,
+      "method": [
+        "Archaeology"
+      ],
+      "depth": null,
+      "datum": "Excavated structures; no registered depth bounds",
+      "geometry": "unlocated",
+      "metrics": "Documented fortifications surrounding spring",
+      "sources": [
+        "jerusalem-parks"
+      ],
+      "note": "No claim of additional tunnels.",
+      "yearBasis": "reference snapshot, not discovery"
     }
   ],
   "spatial": {
@@ -2078,6 +2601,26 @@
       "availability": "publication only",
       "license": null,
       "note": "Retracted in 2026. No verified scan volume acquired."
+    },
+    {
+      "id": "sahure-lidar",
+      "site": "abusir",
+      "source": "sahure-wurzburg",
+      "year": 2023,
+      "kind": "Portable LiDAR documentation",
+      "availability": "publication only",
+      "license": null,
+      "note": "University report documents scanning; files and redistribution permission not obtained."
+    },
+    {
+      "id": "osireion-3d",
+      "site": "abydos",
+      "source": "abydos-scan",
+      "year": 2026,
+      "kind": "Conservation 3D documentation",
+      "availability": "publication only",
+      "license": null,
+      "note": "Project documentation describes scanning; raw assets and reuse terms not acquired."
     }
   ],
   "architecture": [
@@ -2272,6 +2815,242 @@
       "links": [],
       "source": "ellora-unesco",
       "note": "Numbered cave inventory, not their physical spacing or depth; Cave 16 is the Kailasa temple."
+    },
+    {
+      "site": "newgrange",
+      "feature": "newgrange-passage",
+      "title": "Newgrange — passage and chamber",
+      "kind": "sequence",
+      "nodes": [
+        "Entrance / roof-box",
+        "Stone-lined passage",
+        "Inner chamber"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "newgrange-opw",
+      "note": "Logical sequence only. Reported passage length about 19 m; diagram spacing not metric."
+    },
+    {
+      "site": "maeshowe",
+      "feature": "maeshowe-passage",
+      "title": "Maeshowe — passage and chamber",
+      "kind": "sequence",
+      "nodes": [
+        "Entrance",
+        "10 m passage",
+        "Central chamber"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "maeshowe-hes",
+      "note": "Order only; no surveyed floor plan or inclination."
+    },
+    {
+      "site": "wieliczka",
+      "feature": "wieliczka-levels",
+      "title": "Wieliczka — nine mining levels",
+      "kind": "levels",
+      "nodes": [
+        "Level 1 · 57 m",
+        "Level 2",
+        "Level 3",
+        "Level 4",
+        "Level 5",
+        "Level 6",
+        "Level 7",
+        "Level 8",
+        "Level 9 · 327 m"
+      ],
+      "links": [],
+      "source": "wieliczka-museum",
+      "note": "Ordinal spacing only; intermediate depths not supplied. Not a visitor-access diagram."
+    },
+    {
+      "site": "abusir",
+      "feature": "sahure-stores",
+      "title": "Sahure — eight reported storage rooms",
+      "kind": "inventory",
+      "nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "links": [],
+      "source": "sahure-sis",
+      "note": "Count, not room numbering, adjacency, or plan geometry."
+    },
+    {
+      "site": "jerusalem",
+      "feature": "siloam-water",
+      "title": "Gihon Spring to Siloam",
+      "kind": "sequence",
+      "nodes": [
+        "Gihon Spring",
+        "Water tunnel",
+        "Pool of Siloam"
+      ],
+      "links": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "jerusalem-parks",
+      "note": "Hydraulic sequence only; actual winding path is not reproduced."
+    }
+  ],
+  "comparisons": [
+    {
+      "feature": "newgrange-passage",
+      "source": "newgrange-opw",
+      "kind": "route-length",
+      "value": 19,
+      "unit": "m",
+      "label": "Newgrange passage",
+      "qualifier": "approximate"
+    },
+    {
+      "feature": "maeshowe-passage",
+      "source": "maeshowe-hes",
+      "kind": "route-length",
+      "value": 10,
+      "unit": "m",
+      "label": "Maeshowe passage",
+      "qualifier": "reported"
+    },
+    {
+      "feature": "siloam-water",
+      "source": "jerusalem-parks",
+      "kind": "route-length",
+      "value": 533,
+      "unit": "m",
+      "label": "Siloam water tunnel",
+      "qualifier": "reported"
+    },
+    {
+      "feature": "malta-levels",
+      "source": "malta-heritage",
+      "kind": "depth",
+      "value": 10.6,
+      "unit": "m",
+      "label": "Ħal Saflieni deepest room",
+      "qualifier": "below road"
+    },
+    {
+      "feature": "djoser-shaft",
+      "source": "djoser-ministry",
+      "kind": "depth",
+      "value": 28,
+      "unit": "m",
+      "label": "Djoser shaft",
+      "qualifier": "approximate"
+    },
+    {
+      "feature": "djoser-south",
+      "source": "south-tomb",
+      "kind": "depth",
+      "value": 31,
+      "unit": "m",
+      "label": "Southern Tomb shaft",
+      "qualifier": "approximate"
+    },
+    {
+      "feature": "derinkuyu-city",
+      "source": "derinkuyu-ministry",
+      "kind": "depth",
+      "value": 85,
+      "unit": "m",
+      "label": "Derinkuyu overall extent",
+      "qualifier": "reported"
+    },
+    {
+      "feature": "wieliczka-levels",
+      "source": "wieliczka-museum",
+      "kind": "depth",
+      "value": 327,
+      "unit": "m",
+      "label": "Wieliczka ninth level",
+      "qualifier": "below ground"
+    },
+    {
+      "feature": "paris-ossuary",
+      "source": "paris-depth",
+      "kind": "depth",
+      "value": 20,
+      "unit": "m",
+      "label": "Paris visitor route",
+      "qualifier": "approximate route depth"
+    },
+    {
+      "feature": "naours-galleries",
+      "source": "naours-awm",
+      "kind": "depth",
+      "value": 30,
+      "unit": "m",
+      "label": "Naours refuge",
+      "qualifier": "approximate site depth"
+    },
+    {
+      "feature": "khafre-shafts",
+      "source": "khafre",
+      "kind": "depth",
+      "value": 648,
+      "unit": "m",
+      "label": "Khafre shaft claim",
+      "qualifier": "disputed, unverified"
+    },
+    {
+      "feature": "kaymakli-city",
+      "source": "kaymakli-museum",
+      "kind": "levels",
+      "value": 8,
+      "unit": "levels",
+      "label": "Kaymaklı",
+      "qualifier": "reported"
+    },
+    {
+      "feature": "malta-levels",
+      "source": "malta-heritage",
+      "kind": "levels",
+      "value": 3,
+      "unit": "levels",
+      "label": "Ħal Saflieni",
+      "qualifier": "documented"
+    },
+    {
+      "feature": "wieliczka-levels",
+      "source": "wieliczka-museum",
+      "kind": "levels",
+      "value": 9,
+      "unit": "levels",
+      "label": "Wieliczka",
+      "qualifier": "documented"
     }
   ]
 }

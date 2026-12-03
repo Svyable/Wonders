@@ -80,3 +80,7 @@ BENEATH Round 05 expands the catalogue to 12 sites and 31 records, with a global
 Try `underground Djoser`, `underground Cappadocia`, `beneath Chichén Itzá`, or `underground Durrington`. Select **Global site index** in BENEATH to compare all 12 locations. Saqqara and Derinkuyu are BENEATH-only entries for now.
 
 Round 06 expands BENEATH to 21 sites, 50 feature records and 53 sources. Choose Architecture diagrams to inspect source-backed chamber sequences and ordinal level inventories. New site search examples: `underground Kaymaklı`, `underground Hal Saflieni`, `beneath Qin Shi Huang`, `underground Ellora`.
+
+Round 07 expands BENEATH to 29 sites, 65 records and 68 sources, with 12 categorical architecture models and a global dimensions comparison. Try `underground Newgrange`, `underground Wieliczka`, `underground Sahure` or `underground Siloam`.
+
+Use the Research library to search across all sites and export filtered catalogue records as CSV or JSON. Disputed evidence stays opt-in, with warnings in global views.
