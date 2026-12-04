@@ -28,7 +28,9 @@ assert 'id="disputed" type="checkbox">' in page
 template=(ROOT/"source/subsurface/template.html").read_text()
 payload=json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
 engine=(ROOT/"source/subsurface/orbit_engine.js").read_text()
-assert page==template.replace("__CATALOGUE__",payload).replace("__ORBIT_ENGINE__",engine)
+grid=(ROOT/"source/subsurface/grid_engine.js").read_text()
+assert page==template.replace("__CATALOGUE__",payload).replace("__ORBIT_ENGINE__",engine).replace("__GRID_ENGINE__",grid)
+assert "__GRID_ENGINE__" not in page
 assert "__ORBIT_ENGINE__" not in page
 assert 'id="view"' in page and 'id="near"' in page and 'id="far"' in page
 assert data["spatial"]["verticalDatum"] is None

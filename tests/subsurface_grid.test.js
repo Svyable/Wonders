@@ -1,0 +1,12 @@
+const assert=require("node:assert/strict"),G=require("../source/subsurface/grid_engine.js");
+const sample={...G.demo(),axes:[{label:"X",count:2,origin:10,step:2},{label:"Y",count:3,origin:20,step:3},{label:"Z",count:2,origin:30,step:4}],values:[0,1,2,3,4,5,6,7,8,9,10,null]};
+const g=G.validate(sample);assert.equal(g.min,0);assert.equal(g.max,10);assert.equal(g.missing,1);
+assert.deepEqual(G.slice(g,2,1).values,[6,7,8,9,10,null]);
+assert.deepEqual(G.slice(g,0,1).values,[1,3,5,7,9,null]);
+assert.deepEqual(G.slice(g,1,2).values,[4,5,10,null]);
+assert.equal(G.slice(g,2,1).coordinate,34);
+for(const d of [{...sample,values:[1]},{...sample,kind:"raw"},{...sample,kind:"measured"},{...sample,license:""},{...sample,values:sample.values.map(()=>null)},{...sample,values:sample.values.map(()=>Infinity)},{...sample,axes:sample.axes.map(x=>({...x,count:256}))}])assert.throws(()=>G.validate(d));
+assert.throws(()=>G.slice(g,3,0));assert.throws(()=>G.slice(g,0,2));
+assert.deepEqual(G.color(null,0,10),[35,43,52]);assert.notDeepEqual(G.color(0,0,10),G.color(10,0,10));
+assert.equal(G.validate(G.demo()).data.kind,"synthetic");
+console.log("Grid validation, indexing and palette contract passed");
