@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "asOf": "2026-11-29",
   "sites": [
     {
@@ -3051,6 +3051,411 @@
       "unit": "levels",
       "label": "Wieliczka",
       "qualifier": "documented"
+    }
+  ],
+  "surveyArchives": [
+    {
+      "id": "arma-veirana",
+      "title": "Arma Veirana cave — 3D ERT field survey",
+      "site": "Arma Veirana cave, Northern Italy",
+      "doi": "10.5281/zenodo.4544550",
+      "url": "https://zenodo.org/records/4544550",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authors": "Patrizio Torrese, Francesco Zucca, Sergio Martini, Stefano Benazzi, Danylo Drohobytsky, Claudine Gravel-Miguel, Jamie Hodgkins, Dominique Meyer, Christopher Miller, Marco Peresani, Caley Orr, Julien Riel-Salvatore, David Strait and Fabio Negrino",
+      "year": 2021,
+      "collected": "2018-06-27",
+      "status": "coordinate table transcribed from archive preview; original bytes not verified",
+      "method": "3D ERT",
+      "note": "48 electrode positions in the authors’ local coordinate frame, metres; no global transformation. Reported 432 quadrupole observations (202 DD, 96 W, 134 WS), nominal survey area 10.5 × 7.5 m and approximately 2 m investigation depth. Electrode positions are survey geometry, not inverted resistivity voxels.",
+      "files": [
+        {
+          "name": "Electrode coordinates.txt",
+          "url": "https://zenodo.org/records/4544550/files/Electrode%20coordinates.txt?download=1",
+          "md5": "5c379b26dc6651a0baffc0964e21157f",
+          "sizeLabel": "3.1 kB",
+          "state": "preview transcribed",
+          "maxBytes": 10000
+        },
+        {
+          "name": "3D-D+W+WS.txt",
+          "url": "https://zenodo.org/records/4544550/files/3D-D%2BW%2BWS.txt?download=1",
+          "md5": "2d409d9fa33c13789af7a05e42e60380",
+          "sizeLabel": "146.2 kB",
+          "state": "not acquired",
+          "maxBytes": 200000
+        }
+      ],
+      "coordinatePreview": "https://zenodo.org/records/4544550/preview/Electrode%20coordinates.txt?include_deleted=0",
+      "coordinates": [
+        [
+          1,
+          -4.366994,
+          1.87499,
+          -0.398361
+        ],
+        [
+          2,
+          -3.293992,
+          0.806968,
+          -0.177228
+        ],
+        [
+          3,
+          -2.562985,
+          -0.653058,
+          0.076467
+        ],
+        [
+          4,
+          -1.903946,
+          -1.913213,
+          0.204556
+        ],
+        [
+          5,
+          -1.084948,
+          -3.213207,
+          0.525288
+        ],
+        [
+          6,
+          -0.398919,
+          -4.486162,
+          0.771491
+        ],
+        [
+          7,
+          0.299044,
+          -5.728177,
+          0.945022
+        ],
+        [
+          8,
+          1.069015,
+          -7.108058,
+          1.095968
+        ],
+        [
+          9,
+          1.528023,
+          -6.867045,
+          1.129169
+        ],
+        [
+          10,
+          1.084075,
+          -5.3443,
+          0.893488
+        ],
+        [
+          11,
+          0.405054,
+          -3.985215,
+          0.628362
+        ],
+        [
+          12,
+          -0.210026,
+          -2.65105,
+          0.451459
+        ],
+        [
+          13,
+          -0.626019,
+          -1.086074,
+          0.192046
+        ],
+        [
+          14,
+          -1.487949,
+          -0.152202,
+          0.062205
+        ],
+        [
+          15,
+          -2.53498,
+          1.275919,
+          -0.285254
+        ],
+        [
+          16,
+          -2.933046,
+          2.478819,
+          -0.76976
+        ],
+        [
+          17,
+          -2.028977,
+          3.437908,
+          -0.826207
+        ],
+        [
+          18,
+          -0.824996,
+          2.213985,
+          -0.385251
+        ],
+        [
+          19,
+          -0.144984,
+          1.020936,
+          -0.207128
+        ],
+        [
+          20,
+          0.519961,
+          -0.607155,
+          -0.057579
+        ],
+        [
+          21,
+          1.170971,
+          -1.98117,
+          0.270822
+        ],
+        [
+          22,
+          1.721011,
+          -3.353068,
+          0.659999
+        ],
+        [
+          23,
+          2.099083,
+          -4.497498,
+          0.843277
+        ],
+        [
+          24,
+          2.928097,
+          -5.872583,
+          1.221431
+        ],
+        [
+          25,
+          4.081029,
+          -5.445116,
+          1.149963
+        ],
+        [
+          26,
+          3.435043,
+          -3.937057,
+          0.910756
+        ],
+        [
+          27,
+          3.221038,
+          -2.389224,
+          0.486403
+        ],
+        [
+          28,
+          2.30795,
+          -1.328198,
+          0.1765
+        ],
+        [
+          29,
+          1.670036,
+          -0.005141,
+          -0.019369
+        ],
+        [
+          30,
+          1.008015,
+          1.34091,
+          -0.157345
+        ],
+        [
+          31,
+          0.210016,
+          2.924906,
+          -0.371472
+        ],
+        [
+          32,
+          -0.512,
+          4,
+          -0.8
+        ],
+        [
+          33,
+          0.806957,
+          4.733741,
+          -0.673802
+        ],
+        [
+          34,
+          1.484018,
+          3.393928,
+          -0.190508
+        ],
+        [
+          35,
+          2.454063,
+          1.810622,
+          0.144927
+        ],
+        [
+          36,
+          2.924044,
+          0.792825,
+          0.246112
+        ],
+        [
+          37,
+          3.774041,
+          -0.485165,
+          0.326918
+        ],
+        [
+          38,
+          4.385179,
+          -2.000714,
+          0.423772
+        ],
+        [
+          39,
+          4.857088,
+          -3.295531,
+          0.836165
+        ],
+        [
+          40,
+          5.28705,
+          -4.6472,
+          1.061199
+        ],
+        [
+          41,
+          6.783271,
+          -3.823362,
+          0.925023
+        ],
+        [
+          42,
+          6.122975,
+          -2.438099,
+          0.839627
+        ],
+        [
+          43,
+          5.918,
+          -0.836,
+          0.5
+        ],
+        [
+          44,
+          5.256357,
+          0.370524,
+          0.44807
+        ],
+        [
+          45,
+          4.335038,
+          1.483847,
+          0.47977
+        ],
+        [
+          46,
+          3.746978,
+          3.279956,
+          0.000139
+        ],
+        [
+          47,
+          3.201036,
+          4.369,
+          -0.296704
+        ],
+        [
+          48,
+          2.465,
+          5.69,
+          -0.5
+        ]
+      ],
+      "frame": "Author-local XYZ (m), no global transformation"
+    },
+    {
+      "id": "pompeii-palestra",
+      "title": "Pompeii — Palestra Grande integrated survey",
+      "site": "Pompeii, Italy",
+      "doi": "10.5281/zenodo.20817026",
+      "url": "https://zenodo.org/records/20817026",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authors": "Valentina Santoro and colleagues",
+      "year": 2026,
+      "collected": "Geophysics 2021; geomatics 2023",
+      "status": "archive identified; files not acquired",
+      "method": "ERT, GPR, photogrammetry",
+      "note": "Raw and processed surveys; geomatics CRS WGS 84 / UTM zone 33N. Geophysical file formats and coordinate registration require inspection; archive sizes are publisher-reported.",
+      "files": [
+        {
+          "name": "ERT.zip",
+          "url": "https://zenodo.org/records/20817026/files/ERT.zip?download=1",
+          "md5": "f29e760b49820e4e31260a102118a939",
+          "sizeLabel": "9.1 MB",
+          "state": "not acquired",
+          "maxBytes": 12000000
+        },
+        {
+          "name": "Geomatics.zip",
+          "url": "https://zenodo.org/records/20817026/files/Geomatics.zip?download=1",
+          "md5": "5cf411b7526f5978214bfb671e3ceabb",
+          "sizeLabel": "1.8 GB",
+          "state": "not acquired"
+        },
+        {
+          "name": "GPR.zip",
+          "url": "https://zenodo.org/records/20817026/files/GPR.zip?download=1",
+          "md5": "4c4acaf3769a34e276462e7d0c9235fc",
+          "sizeLabel": "15.8 GB",
+          "state": "not acquired"
+        }
+      ]
+    },
+    {
+      "id": "verdonck-test",
+      "title": "Archaeological geophysics segmentation test collections",
+      "site": "Boviolles, Interamna Lirenas, Vieil-Évreux",
+      "doi": "10.5281/zenodo.15422270",
+      "url": "https://zenodo.org/records/15422270",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authors": "Lieven Verdonck (dataset); Verdonck, Dabas and Bui (paper)",
+      "year": 2025,
+      "collected": "See supporting paper and archive",
+      "status": "archive identified; files not acquired",
+      "method": "Archaeological geophysics; segmentation examples",
+      "note": "Separate geophysical data from derived classification labels. Do not treat classification masks as raw observations. Vieil-Évreux archive preview lists ARP_Vieil-Evreux.tif plus derived files.",
+      "files": [
+        {
+          "name": "Data_Vieil-Evreux.zip",
+          "url": "https://zenodo.org/records/15422270/files/Data_Vieil-Evreux.zip?download=1",
+          "md5": "4fe9b11f10a457d8a6744fcce74a0519",
+          "sizeLabel": "5.6 MB",
+          "state": "not acquired",
+          "maxBytes": 8000000
+        },
+        {
+          "name": "Data_Boviolles.zip",
+          "url": "https://zenodo.org/records/15422270/files/Data_Boviolles.zip?download=1",
+          "md5": "61dd3ff404f7a48e9a0e507ce4e8fe29",
+          "sizeLabel": "107.7 MB",
+          "state": "not acquired"
+        },
+        {
+          "name": "Data_Interamna_Lirenas.zip",
+          "url": "https://zenodo.org/records/15422270/files/Data_Interamna_Lirenas.zip?download=1",
+          "md5": "6756da21e0b44543d454f90b785cf124",
+          "sizeLabel": "4.7 GB",
+          "state": "not acquired"
+        }
+      ]
     }
   ]
 }

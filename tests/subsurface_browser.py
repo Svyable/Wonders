@@ -149,6 +149,16 @@ with sync_playwright() as p:
         page.locator("#libraryResults [data-library-record='newgrange-passage'] button").click()
         assert page.locator("#site").input_value()=="newgrange"
         assert page.locator("#view").input_value()=="section"
+        page.select_option("#view","archives")
+        assert page.locator("#archivePanel [data-archive]").count()==3
+        assert page.locator("#archivePanel [data-electrode]").count()==144
+        with page.expect_download() as download:
+            page.click("#electrodeCsv")
+        with download.value.path().open() as f:
+            assert len(list(csv.DictReader(f)))==48
+        slider("year",2017)
+        assert page.locator("#archivePanel [data-archive]").count()==0
+        slider("year",2026)
         page.select_option("#view","grid")
         assert not page.locator("#gridCanvas").is_visible()
         page.click("#gridDemo")
