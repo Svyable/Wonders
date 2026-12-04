@@ -11,4 +11,13 @@ assert.throws(()=>G.validate({...sample,axes:sample.axes.map(x=>({...x,step:1e30
 assert.throws(()=>G.slice(g,3,0));assert.throws(()=>G.slice(g,0,2));
 assert.deepEqual(G.color(null,0,10),[35,43,52]);assert.notDeepEqual(G.color(0,0,10),G.color(10,0,10));
 assert.equal(G.validate(G.demo()).data.kind,"synthetic");
+assert.deepEqual(G.point(g,[1,2,1]),{indices:[1,2,1],coordinates:[12,26,34],value:null});
+assert.equal(G.point(g,[0,1,1]).value,8);
+assert.deepEqual(G.profile(g,0,[0,1,1]).values,[8,9]);
+assert.deepEqual(G.profile(g,2,[1,2,0]).values,[5,null]);
+assert.deepEqual(G.histogram(g,2).counts,[5,6]);
+assert.equal(G.histogram(g,2).missing,1);
+assert.equal(G.cursorCell(1,3),2);assert.equal(G.cursorCell(-.1,3),0);assert.equal(G.cursorCell(.5,4),2);
+assert.throws(()=>G.point(g,[0,3,0]));assert.throws(()=>G.profile(g,3,[0,0,0]));
+assert.deepEqual(G.histogram(G.validate({...sample,values:Array(12).fill(4)}),2).counts,[12,0]);
 console.log("Grid validation, indexing and palette contract passed");

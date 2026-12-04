@@ -172,8 +172,27 @@ with sync_playwright() as p:
         sample["title"]="Browser test fixture"
         page.locator("#gridFile").set_input_files({"name":"sample.json","mimeType":"application/json","buffer":json.dumps(sample).encode()})
         expect(page.locator("#gridMeta")).to_contain_text("Browser test fixture")
+        page.select_option("#gridLayout","linked")
+        assert page.locator("#linkedVolume").is_visible()
+        assert not page.locator("#gridCanvas").is_visible()
+        assert page.locator("#volumeSliders input").count()==3
+        before=page.locator("#volumeZ").evaluate("(c)=>c.toDataURL()")
+        slider("volumeCursor2",0)
+        assert page.locator("#volumeZ").evaluate("(c)=>c.toDataURL()")!=before
+        assert "Z depth 0.00000 m" in page.locator("#volumeProbe").inner_text()
+        page.select_option("#volumeProfileAxis","0")
+        with page.expect_download() as download:
+            page.click("#volumeProfileCsv")
+        with download.value.path().open() as f:
+            assert len(list(csv.DictReader(f)))==32
+        with page.expect_download() as download:
+            page.click("#volumeExport")
+        assert download.value.suggested_filename=="beneath-linked-synthetic.png"
+        page.click("#volumeReset")
+        assert page.locator("#volumeCursor2").input_value()=="7"
         page.click("#gridClear")
         assert not page.locator("#gridCanvas").is_visible()
+        assert not page.locator("#linkedVolume").is_visible()
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")
