@@ -6,6 +6,7 @@ on:
       - 'beneath/**'
       - 'tests/subsurface_contract.py'
       - 'tests/subsurface_orbit.test.js'
+      - 'tests/subsurface_grid.test.js'
       - 'tests/subsurface_browser.py'
       - 'tests/beneath_root_browser.py'
       - 'source/template.html'
@@ -18,6 +19,7 @@ on:
       - 'beneath/**'
       - 'tests/subsurface_contract.py'
       - 'tests/subsurface_orbit.test.js'
+      - 'tests/subsurface_grid.test.js'
       - 'tests/subsurface_browser.py'
       - 'tests/beneath_root_browser.py'
       - 'source/template.html'
@@ -39,6 +41,7 @@ jobs:
           node-version: '22'
       - run: python tests/subsurface_contract.py
       - run: node tests/subsurface_orbit.test.js
+      - run: node tests/subsurface_grid.test.js
       - run: python source/subsurface/build.py
       - run: git diff --exit-code -- beneath/index.html
       - name: Check embedded JavaScript syntax

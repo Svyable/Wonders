@@ -149,6 +149,31 @@ with sync_playwright() as p:
         page.locator("#libraryResults [data-library-record='newgrange-passage'] button").click()
         assert page.locator("#site").input_value()=="newgrange"
         assert page.locator("#view").input_value()=="section"
+        page.select_option("#view","grid")
+        assert not page.locator("#gridCanvas").is_visible()
+        page.click("#gridDemo")
+        assert page.locator("#gridCanvas").is_visible()
+        assert "SYNTHETIC" in page.locator("#gridMeta").inner_text()
+        before=page.locator("#gridCanvas").evaluate("(c)=>c.toDataURL()")
+        page.select_option("#gridAxis","0")
+        slider("gridIndex",2)
+        assert page.locator("#gridCanvas").evaluate("(c)=>c.toDataURL()")!=before
+        page.locator("#gridFile").set_input_files({"name":"bad.json","mimeType":"application/json","buffer":b"{}"})
+        from playwright.sync_api import expect
+        expect(page.locator("#gridStatus")).to_contain_text("Rejected")
+        assert page.locator("#gridCanvas").is_visible()
+        with page.expect_download() as download:
+            page.click("#gridPng")
+        assert download.value.suggested_filename.endswith(".png")
+        with page.expect_download() as download:
+            page.click("#gridExample")
+        sample=json.loads(download.value.path().read_text())
+        assert sample["kind"]=="synthetic"
+        sample["title"]="Browser test fixture"
+        page.locator("#gridFile").set_input_files({"name":"sample.json","mimeType":"application/json","buffer":json.dumps(sample).encode()})
+        expect(page.locator("#gridMeta")).to_contain_text("Browser test fixture")
+        page.click("#gridClear")
+        assert not page.locator("#gridCanvas").is_visible()
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")

@@ -84,3 +84,5 @@ Round 06 expands BENEATH to 21 sites, 50 feature records and 53 sources. Choose 
 Round 07 expands BENEATH to 29 sites, 65 records and 68 sources, with 12 categorical architecture models and a global dimensions comparison. Try `underground Newgrange`, `underground Wieliczka`, `underground Sahure` or `underground Siloam`.
 
 Use the Research library to search across all sites and export filtered catalogue records as CSV or JSON. Disputed evidence stays opt-in, with warnings in global views.
+
+Round 08 adds an offline **Local scan-grid lab** for documented numerical scalar volumes, with orthogonal slice inspection, fixed range, missing-data masks and PNG exports. No real scan assets are bundled; the optional mathematical demo is explicitly synthetic.
