@@ -377,7 +377,7 @@ function drawThreshold(){
  if(!importedGrid||!thresholdResult)return;
  const g=importedGrid,d=g.data,r=thresholdResult,c=$("thresholdCanvas"),ctx=c.getContext("2d"),dims=d.axes.map(a=>a.count),steps=d.axes.map(a=>a.step),extent=dims.map((n,i)=>n*steps[i]),max=Math.max(...extent);
  const az=Number($("thresholdAz").value)*Math.PI/180,el=Number($("thresholdEl").value)*Math.PI/180,ca=Math.cos(az),sa=Math.sin(az),ce=Math.cos(el),se=Math.sin(el),opacity=Number($("thresholdOpacity").value)/100;
- const scale=285/max,project=p=>{const [x,y,z]=p.map((v,i)=>(v+.5-dims[i]/2)*steps[i]*scale),u=x*ca-y*sa,v=x*sa+y*ca;return [380+u,265-(z*ce-v*se),v*ce+z*se]};
+ const scale=212/max,project=p=>{const [x,y,z]=p.map((v,i)=>(v+.5-dims[i]/2)*steps[i]*scale),u=x*ca-y*sa,v=x*sa+y*ca;return [380+u,265-(z*ce-v*se),v*ce+z*se]};
  const path=(pts,stroke,fill,alpha=1)=>{ctx.globalAlpha=alpha;ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));if(fill){ctx.closePath();ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}ctx.globalAlpha=1};
  const bg=ctx.createRadialGradient(380,245,20,380,245,420);bg.addColorStop(0,"#172b3a");bg.addColorStop(1,"#060e17");ctx.fillStyle=bg;ctx.fillRect(0,0,c.width,c.height);
  function box(z0,z1,stroke,dash){

@@ -196,6 +196,9 @@ with sync_playwright() as p:
         before=page.locator("#thresholdCanvas").evaluate("(c)=>c.toDataURL()")
         slider("thresholdAz",-70)
         assert page.locator("#thresholdCanvas").evaluate("(c)=>c.toDataURL()")!=before
+        slider("thresholdValue",0)
+        expect(page.locator("#thresholdStats")).to_contain_text("deterministic display subset")
+        slider("thresholdValue",500)
         page.select_option("#thresholdMode","faces")
         slider("thresholdLo",3)
         slider("thresholdHi",7)

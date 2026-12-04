@@ -54,7 +54,7 @@ const BeneathGrid=(()=>{
  // Enumerate only known-sample contrasts. Missing neighbors, dataset edges and
  // clipping planes are not interpreted as threshold boundaries.
  function thresholdView(g,{threshold,relation="gte",lo=0,hi=g.data.axes[2].count-1,mode="points",limit=5000}={}){
-  const [nx,ny,nz]=g.data.axes.map(a=>a.count),stride=nx*ny,v=g.data.values;
+  const [nx,ny,nz]=g.data.axes.map(a=>a.count),stride=nx*ny,v=g.data.values,offsets=[-1,1,-nx,nx,-stride,stride];
   if(!Number.isFinite(threshold)||!["gte","lte"].includes(relation)||!["points","faces"].includes(mode)||!Number.isInteger(lo)||!Number.isInteger(hi)||lo<0||hi>=nz||lo>hi||!Number.isInteger(limit)||limit<1||limit>10000)fail("Invalid threshold view");
   const match=x=>relation==="gte"?x>=threshold:x<=threshold;
   let matched=0,valid=0,masked=0,faces=0,maskedSides=0,edgeSides=0;
@@ -63,10 +63,10 @@ const BeneathGrid=(()=>{
     const idx=x+nx*y+stride*z,n=v[idx];
     if(n===null){if(stats)masked++;continue}
     if(stats)valid++;if(!match(n))continue;if(stats)matched++;
-    if(mode==="points")visit(x,y,z,n,-1);
+    if(mode==="points"){visit(x,y,z,n,-1);if(!stats)continue}
     // Visit each contrast from the matching side only, even across the clip.
     for(let d=0;d<6;d++){
-     const off=[-1,1,-nx,nx,-stride,stride][d],atEdge=d===0?x===0:d===1?x===nx-1:d===2?y===0:d===3?y===ny-1:d===4?z===0:z===nz-1;
+     const off=offsets[d],atEdge=d===0?x===0:d===1?x===nx-1:d===2?y===0:d===3?y===ny-1:d===4?z===0:z===nz-1;
      if(atEdge){if(stats)edgeSides++;continue}
      const other=v[idx+off];if(other===null){if(stats)maskedSides++;continue}
      if(!match(other)){if(stats)faces++;if(mode==="faces")visit(x,y,z,n,d)}
