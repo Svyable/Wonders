@@ -6,6 +6,8 @@ assert.deepEqual(G.slice(g,0,1).values,[1,3,5,7,9,null]);
 assert.deepEqual(G.slice(g,1,2).values,[4,5,10,null]);
 assert.equal(G.slice(g,2,1).coordinate,34);
 for(const d of [{...sample,values:[1]},{...sample,kind:"raw"},{...sample,kind:"measured"},{...sample,license:""},{...sample,values:sample.values.map(()=>null)},{...sample,values:sample.values.map(()=>Infinity)},{...sample,axes:sample.axes.map(x=>({...x,count:256}))}])assert.throws(()=>G.validate(d));
+assert.throws(()=>G.validate({...sample,axes:sample.axes.map(x=>({...x,step:1e-100}))}));
+assert.throws(()=>G.validate({...sample,axes:sample.axes.map(x=>({...x,step:1e300}))}));
 assert.throws(()=>G.slice(g,3,0));assert.throws(()=>G.slice(g,0,2));
 assert.deepEqual(G.color(null,0,10),[35,43,52]);assert.notDeepEqual(G.color(0,0,10),G.color(10,0,10));
 assert.equal(G.validate(G.demo()).data.kind,"synthetic");

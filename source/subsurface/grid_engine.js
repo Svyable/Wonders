@@ -10,7 +10,7 @@ const BeneathGrid=(()=>{
   const a=d.axes;if(!Array.isArray(a)||a.length!==3)fail("Three axes required");
   const labels=new Set();
   for(const x of a){
-   if(!x||typeof x.label!=="string"||!x.label.trim()||x.label.length>80||labels.has(x.label)||!Number.isSafeInteger(x.count)||x.count<1||x.count>256||!Number.isFinite(x.origin)||!Number.isFinite(x.step)||x.step<=0||!Number.isFinite(x.origin+x.step*(x.count-1)))fail("Invalid axis");
+   if(!x||typeof x.label!=="string"||!x.label.trim()||x.label.length>80||labels.has(x.label)||!Number.isSafeInteger(x.count)||x.count<1||x.count>256||!Number.isFinite(x.origin)||!Number.isFinite(x.step)||x.step<1e-9||x.step*x.count>1e9||Math.abs(x.origin)>1e12||!Number.isFinite(x.origin+x.step*(x.count-1)))fail("Invalid axis");
    labels.add(x.label);
   }
   const n=a.reduce((v,x)=>v*x.count,1);

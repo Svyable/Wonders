@@ -165,6 +165,13 @@ with sync_playwright() as p:
         with page.expect_download() as download:
             page.click("#gridPng")
         assert download.value.suggested_filename.endswith(".png")
+        with page.expect_download() as download:
+            page.click("#gridExample")
+        sample=json.loads(download.value.path().read_text())
+        assert sample["kind"]=="synthetic"
+        sample["title"]="Browser test fixture"
+        page.locator("#gridFile").set_input_files({"name":"sample.json","mimeType":"application/json","buffer":json.dumps(sample).encode()})
+        expect(page.locator("#gridMeta")).to_contain_text("Browser test fixture")
         page.click("#gridClear")
         assert not page.locator("#gridCanvas").is_visible()
         assert not errors,(width,errors)
