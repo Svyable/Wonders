@@ -51,11 +51,44 @@ const BeneathGrid=(()=>{
   return {counts,min:g.min,max:g.max,missing:g.missing};
  }
  function cursorCell(fraction,count){if(!Number.isFinite(fraction)||!Number.isInteger(count)||count<1)fail("Invalid cursor fraction");return Math.max(0,Math.min(count-1,Math.floor(fraction*count)))}
+ // Enumerate only known-sample contrasts. Missing neighbors, dataset edges and
+ // clipping planes are not interpreted as threshold boundaries.
+ function thresholdView(g,{threshold,relation="gte",lo=0,hi=g.data.axes[2].count-1,mode="points",limit=5000}={}){
+  const [nx,ny,nz]=g.data.axes.map(a=>a.count),stride=nx*ny,v=g.data.values;
+  if(!Number.isFinite(threshold)||!["gte","lte"].includes(relation)||!["points","faces"].includes(mode)||!Number.isInteger(lo)||!Number.isInteger(hi)||lo<0||hi>=nz||lo>hi||!Number.isInteger(limit)||limit<1||limit>10000)fail("Invalid threshold view");
+  const match=x=>relation==="gte"?x>=threshold:x<=threshold;
+  let matched=0,valid=0,masked=0,faces=0,maskedSides=0,edgeSides=0;
+  const scan=(visit,stats)=>{
+   for(let z=lo;z<=hi;z++)for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){
+    const idx=x+nx*y+stride*z,n=v[idx];
+    if(n===null){if(stats)masked++;continue}
+    if(stats)valid++;if(!match(n))continue;if(stats)matched++;
+    if(mode==="points")visit(x,y,z,n,-1);
+    // Visit each contrast from the matching side only, even across the clip.
+    for(let d=0;d<6;d++){
+     const off=[-1,1,-nx,nx,-stride,stride][d],atEdge=d===0?x===0:d===1?x===nx-1:d===2?y===0:d===3?y===ny-1:d===4?z===0:z===nz-1;
+     if(atEdge){if(stats)edgeSides++;continue}
+     const other=v[idx+off];if(other===null){if(stats)maskedSides++;continue}
+     if(!match(other)){if(stats)faces++;if(mode==="faces")visit(x,y,z,n,d)}
+    }
+   }
+  };
+  scan(()=>{},true);
+  const total=mode==="points"?matched:faces,count=Math.min(total,limit),items=[];
+  let ordinal=0,next=0;
+  if(count)scan((x,y,z,value,face)=>{if(ordinal===Math.floor(next*total/count)&&next<count){items.push({x,y,z,value,face});next++}ordinal++},false);
+  return {threshold,relation,lo,hi,mode,valid,masked,matched,faces,maskedSides,edgeSides,total,rendered:items.length,items};
+ }
+ function thresholdFace(item){
+  if(!Number.isInteger(item.face)||item.face<0||item.face>5)fail("Invalid face");
+  const axis=Math.floor(item.face/2),sign=item.face%2?1:-1,[a,b]=[0,1,2].filter(i=>i!==axis),center=[item.x,item.y,item.z];
+  return [[-.5,-.5],[.5,-.5],[.5,.5],[-.5,.5]].map(([u,v])=>{const p=center.slice();p[axis]+=sign*.5;p[a]+=u;p[b]+=v;return p});
+ }
  function demo(){
   const axes=[{label:"X east",origin:0,step:1,count:32},{label:"Y north",origin:0,step:1,count:24},{label:"Z depth",origin:0,step:1,count:16}],values=[];
   for(let z=0;z<16;z++)for(let y=0;y<24;y++)for(let x=0;x<32;x++)values.push(x<2&&y<4?null:Math.round(100+900*Math.exp(-((x-15)**2/35+(y-12)**2/25+(z-8)**2/12))));
   return {schema:"wondertime-grid-v1",title:"Synthetic Gaussian test field",site:"No archaeological site",quantity:"Arbitrary scalar",unit:"a.u.",source:"Generated mathematical example",license:"Original demonstration; no external data",frame:"Synthetic local Cartesian coordinates; metres",kind:"synthetic",axes,values};
  }
- return {validate,slice,color,point,profile,histogram,cursorCell,demo,MAX_CELLS,MAX_BYTES};
+ return {validate,slice,color,point,profile,histogram,cursorCell,thresholdView,thresholdFace,demo,MAX_CELLS,MAX_BYTES};
 })();
 if(typeof module!=="undefined")module.exports=BeneathGrid;

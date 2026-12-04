@@ -88,3 +88,5 @@ Use the Research library to search across all sites and export filtered catalogu
 Round 08 adds an offline **Local scan-grid lab** for documented numerical scalar volumes, with orthogonal slice inspection, fixed range, missing-data masks and PNG exports. No real scan assets are bundled; the optional mathematical demo is explicitly synthetic.
 
 Round 09 adds linked orthogonal slices, shared sample probing, local plane overview, scalar profile, histogram and linked PNG/profile CSV export to the scan-grid lab.
+
+Round 10 adds a rotatable threshold sample field and known-neighbor contrast-face display, with slab clipping, exact sample counts and PNG/analysis JSON exports. No interpolated archaeological surfaces are claimed.
