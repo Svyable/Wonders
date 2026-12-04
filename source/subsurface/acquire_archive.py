@@ -15,17 +15,26 @@ def main():
     if not archive: parser.error("unknown archive")
     f=next((v for v in archive["files"] if v["name"]==args.filename),None)
     if not f or "maxBytes" not in f: parser.error("file not in bounded acquisition allowlist")
-    args.destination.mkdir(parents=True,exist_ok=True)
-    dst=args.destination/f["name"]
-    if dst.exists(): parser.error("destination already exists")
+    try:
+        print(json.dumps(acquire(archive,f,args.destination),indent=2))
+    except (OSError,ValueError) as exc:
+        parser.exit(1,f"Acquisition failed: {exc}\n")
+
+def acquire(archive,f,destination,opener=urlopen):
+    """Install a single explicitly allowlisted file only after checksum validation."""
+    if Path(f["name"]).name!=f["name"] or not f["url"].startswith("https://zenodo.org/records/"):
+        raise ValueError("invalid manifest file")
+    destination.mkdir(parents=True,exist_ok=True)
+    dst=destination/f["name"]
+    if dst.exists(): raise FileExistsError(dst)
     md5=hashlib.md5(usedforsecurity=False)
     sha256=hashlib.sha256()
     size=0
     tmp=None
     try:
-        with tempfile.NamedTemporaryFile(dir=args.destination,delete=False) as out:
+        with tempfile.NamedTemporaryFile(dir=destination,delete=False) as out:
             tmp=Path(out.name)
-            with urlopen(f["url"],timeout=30) as response:
+            with opener(f["url"],timeout=30) as response:
                 if not response.geturl().startswith("https://"): raise ValueError("non-HTTPS redirect")
                 while chunk:=response.read(65536):
                     size+=len(chunk)
@@ -34,8 +43,8 @@ def main():
                     sha256.update(chunk)
                     out.write(chunk)
         if md5.hexdigest()!=f["md5"]: raise ValueError("publisher MD5 mismatch")
-        os.link(tmp,dst) # fail closed if destination appeared during download
-        print(json.dumps({"file":str(dst),"bytes":size,"md5":md5.hexdigest(),"sha256":sha256.hexdigest(),"doi":archive["doi"],"license":archive["license"]},indent=2))
+        os.link(tmp,dst)
+        return {"file":str(dst),"bytes":size,"md5":md5.hexdigest(),"sha256":sha256.hexdigest(),"doi":archive["doi"],"license":archive["license"]}
     finally:
         if tmp is not None: tmp.unlink(missing_ok=True)
 if __name__=="__main__": main()

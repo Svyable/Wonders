@@ -83,3 +83,30 @@ assert all(len(p)==4 and all(isinstance(x,(int,float)) for x in p) for p in coor
 assert coords[0]==[1,-4.366994,1.87499,-0.398361] and coords[-1]==[48,2.465,5.69,-0.5]
 assert all("not acquired"==f["state"] for a in archives for f in a["files"] if f["name"]!="Electrode coordinates.txt")
 print("Global catalogue, architecture, dimensions and open archive contract passed")
+
+# Test the acquisition safety gate without touching the network or claiming a source download.
+import hashlib, importlib.util, io, tempfile
+spec=importlib.util.spec_from_file_location("acquire_archive",ROOT/"source/subsurface/acquire_archive.py")
+acq=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(acq)
+class FixtureResponse(io.BytesIO):
+    def geturl(self): return "https://zenodo.org/fixture"
+fixture=b"offline checksum test"
+def opener(url,timeout): return FixtureResponse(fixture)
+manifest={"name":"fixture.txt","url":"https://zenodo.org/records/fixture","md5":hashlib.md5(fixture,usedforsecurity=False).hexdigest(),"maxBytes":100}
+with tempfile.TemporaryDirectory() as tmp:
+    dest=Path(tmp)
+    for bad in [dict(manifest,md5="0"*32),dict(manifest,maxBytes=1),dict(manifest,name="../escape.txt")]:
+        try:
+            acq.acquire(archives[0],bad,dest,opener)
+            raise AssertionError("unsafe acquisition accepted")
+        except ValueError: pass
+        assert not list(dest.iterdir())
+    result=acq.acquire(archives[0],manifest,dest,opener)
+    assert (dest/"fixture.txt").read_bytes()==fixture
+    assert result["sha256"]==hashlib.sha256(fixture).hexdigest()
+    try:
+        acq.acquire(archives[0],manifest,dest,opener)
+        raise AssertionError("overwrite accepted")
+    except FileExistsError: pass
+print("Offline acquisition checksum and failure-cleanup tests passed")
