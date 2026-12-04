@@ -73,4 +73,13 @@ for m in data["comparisons"]:
     assert m["kind"] in ("depth","route-length","levels") and m["value"]>0
     assert m["unit"]==("levels" if m["kind"]=="levels" else "m")
     assert m["qualifier"]
-print("Global catalogue, architecture and dimensions contract passed")
+archives=data["surveyArchives"]
+assert len(archives)==3
+assert all(a["license"]=="CC BY 4.0" and a["url"].startswith("https://zenodo.org/records/") for a in archives)
+assert all(re.fullmatch(r"[0-9a-f]{32}",f["md5"]) and f["url"].startswith("https://zenodo.org/records/") for a in archives for f in a["files"])
+coords=archives[0]["coordinates"]
+assert [p[0] for p in coords]==list(range(1,49))
+assert all(len(p)==4 and all(isinstance(x,(int,float)) for x in p) for p in coords)
+assert coords[0]==[1,-4.366994,1.87499,-0.398361] and coords[-1]==[48,2.465,5.69,-0.5]
+assert all("not acquired"==f["state"] for a in archives for f in a["files"] if f["name"]!="Electrode coordinates.txt")
+print("Global catalogue, architecture, dimensions and open archive contract passed")
