@@ -190,7 +190,32 @@ with sync_playwright() as p:
         assert download.value.suggested_filename=="beneath-linked-synthetic.png"
         page.click("#volumeReset")
         assert page.locator("#volumeCursor2").input_value()=="7"
+        page.select_option("#gridLayout","threshold")
+        assert page.locator("#thresholdCanvas").is_visible()
+        assert not page.locator("#linkedVolume").is_visible()
+        before=page.locator("#thresholdCanvas").evaluate("(c)=>c.toDataURL()")
+        slider("thresholdAz",-70)
+        assert page.locator("#thresholdCanvas").evaluate("(c)=>c.toDataURL()")!=before
+        slider("thresholdValue",0)
+        expect(page.locator("#thresholdStats")).to_contain_text("deterministic display subset")
+        slider("thresholdValue",500)
+        page.select_option("#thresholdMode","faces")
+        slider("thresholdLo",3)
+        slider("thresholdHi",7)
+        with page.expect_download() as download:
+            page.click("#thresholdJson")
+        analysis=json.loads(download.value.path().read_text())
+        assert analysis["metadata"]["kind"]=="synthetic"
+        assert "values" not in analysis["metadata"]
+        assert analysis["analysis"]["lo"]==3 and analysis["analysis"]["hi"]==7
+        assert analysis["analysis"]["mode"]=="faces"
+        assert analysis["analysis"]["rendered"]<=5000
+        assert analysis["analysis"]["matched"]<=analysis["analysis"]["valid"]
+        with page.expect_download() as download:
+            page.click("#thresholdPng")
+        assert download.value.suggested_filename=="beneath-threshold-synthetic.png"
         page.click("#gridClear")
+        assert not page.locator("#thresholdPanel").is_visible()
         assert not page.locator("#gridCanvas").is_visible()
         assert not page.locator("#linkedVolume").is_visible()
         assert not errors,(width,errors)
