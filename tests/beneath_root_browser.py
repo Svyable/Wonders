@@ -37,6 +37,8 @@ with sync_playwright() as p:
         page.locator("#query").fill("beneath Giza")
         page.locator("#query").press("Enter")
         expect(frame.locator("#site")).to_have_value("giza")
+        frame.locator("#view").select_option("archives")
+        expect(frame.locator("#archivePanel [data-electrode]")).to_have_count(144)
         frame.locator("#view").select_option("grid")
         frame.locator("#gridDemo").click()
         expect(frame.locator("#gridCanvas")).to_be_visible()
