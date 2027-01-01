@@ -17,6 +17,12 @@ on:
       - 'giza/**'
       - 'source/template.html'
       - 'source/sites.json'
+      - 'source/materials.json'
+      - 'source/materials_layer.js'
+      - 'source/materials.css'
+      - 'source/validate_materials.py'
+      - 'tests/materials_contract.py'
+      - 'tests/materials_render.test.mjs'
       - 'source/portals.json'
       - 'source/civilization.json'
       - 'source/chronology.json'
@@ -47,6 +53,12 @@ on:
       - 'giza/**'
       - 'source/template.html'
       - 'source/sites.json'
+      - 'source/materials.json'
+      - 'source/materials_layer.js'
+      - 'source/materials.css'
+      - 'source/validate_materials.py'
+      - 'tests/materials_contract.py'
+      - 'tests/materials_render.test.mjs'
       - 'source/portals.json'
       - 'source/civilization.json'
       - 'source/chronology.json'
@@ -83,6 +95,9 @@ jobs:
           python -c 'import re,pathlib; p=pathlib.Path("beneath/index.html").read_text(); pathlib.Path("/tmp/beneath.js").write_text(re.search(r"<script>\n(.*?)</script>",p,re.S).group(1))'
           node --check /tmp/beneath.js
       - run: python tests/atlas_release_contract.py
+      - run: python source/validate_materials.py
+      - run: python tests/materials_contract.py
+      - run: node tests/materials_render.test.mjs
       - name: Replay all native scene phase geometries
         run: node tests/scene_contract.mjs
       - name: Install browser test dependencies

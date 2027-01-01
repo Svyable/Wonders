@@ -70,6 +70,7 @@ function openPortal(id,requestedYear=null){const p=PORTAL_MAP.get(id),s=siteMap.
  document.getElementById('tpSource').href=p.source;document.getElementById('tpSource').textContent='Primary site reference ↗';
  document.getElementById('tpStages').innerHTML=p.stages.map((e,i)=>`<button type="button" data-tp-stage="${i}" aria-label="Jump to ${escapeHtml(e.name)}"><span>${tpYear(e.year)}</span><strong>${escapeHtml(e.name)}</strong></button>`).join('');
  document.getElementById('tpStageFacts').textContent=s.fact;
+ document.getElementById('tpMaterials').innerHTML=materialDetails(id);
  document.getElementById('tpEvidenceClass').textContent=evidenceLabels[evidenceClass(s)]+' · interpretive model';
  focusSite(id,true);tpSyncLink();tpUpdateUI();tpResize();tpDraw();if(!tp.raf)tp.raf=requestAnimationFrame(tpLoop);document.getElementById('tpClose').focus({preventScroll:true});tpNode.querySelector('.tp-grid').scrollTop=0;
 }
