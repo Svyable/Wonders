@@ -10,7 +10,10 @@ SITES=json.loads((ROOT/'source/sites.json').read_text())
 PORTALS=json.loads((ROOT/'source/portals.json').read_text())
 HISTORY=json.loads((ROOT/'source/chronology.json').read_text())
 site_map={s['id']:s for s in SITES}
+MATERIALS=json.loads((ROOT/'source/materials.json').read_text())
+material_map={r['id']:r for r in MATERIALS['records']}
 RELEASE=json.loads((ROOT/'source/atlas_release.json').read_text())
+assert MATERIALS['coverageState']=='complete' and set(material_map)==set(site_map)
 assert len(SITES)==RELEASE['siteCount'] and len(PORTALS)==RELEASE['portalCount'] and len(HISTORY)==RELEASE['chronologyEntryCount']
 def root_page(browser,base,w,h):
     p=browser.new_page(viewport={'width':w,'height':h},reduced_motion='reduce' if w==320 else 'no-preference')
@@ -89,9 +92,50 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
             expect(page.locator('#tpDate')).to_have_text('c. 48,000 BCE')
             page.locator('#tpClose').click()
             expect(page.locator('#timeSlider')).to_have_value('-48000')
+            # Site sheet and portal share the same evidence drawer; native controls remain intact.
+            open_catalog(page)
+            test_id='stonehenge'
+            page.locator(f'.catalog-card[data-id="{test_id}"]').click()
+            sheet=page.locator('#sheetBody .materials-panel')
+            expect(sheet).to_be_visible()
+            assert not sheet.evaluate('node=>node.open')
+            sheet.locator('summary').focus()
+            page.keyboard.press('Space')
+            assert sheet.evaluate('node=>node.open')
+            record=material_map[test_id]
+            expect(sheet.locator('.material-claim')).to_have_count(4)
+            for locality in ['West Woods','Carn Goedog','Craig Rhos-y-felin','Orcadian Basin']:
+                expect(sheet).to_contain_text(locality)
+            expect(sheet).to_contain_text('exact quarry unresolved')
+            expect(sheet).to_contain_text('Proposed or inferred movement (not a verified route)')
+            assert sheet.locator('a[href^="https://"]').count()>=4
+            page.keyboard.press('Space')
+            assert not sheet.evaluate('node=>node.open')
+            page.locator(f'[data-action="portal"][data-id="{test_id}"]').click()
+            portal=page.locator('#tpMaterials .materials-panel')
+            expect(portal).to_be_visible()
+            assert not portal.evaluate('node=>node.open')
+            portal.locator('summary').click()
+            assert portal.evaluate('node=>node.open')
+            expect(portal.locator('.material-claim')).to_have_count(len(record['claims']))
+            expect(portal).to_contain_text('Orcadian Basin')
+            expect(portal).to_contain_text('Proposed or inferred movement (not a verified route)')
+            portal.locator('summary').click()
+            assert not portal.evaluate('node=>node.open')
+            expect(page.locator('#tpCanvas')).to_be_visible()
+            expect(page.locator('#tpRange')).to_be_visible()
+            page.locator('#tpClose').click()
+            for ident in ('giza','hawara'):
+                open_catalog(page)
+                page.locator(f'.catalog-card[data-id="{ident}"]').click()
+                deep=page.locator('#sheetBody .materials-panel')
+                assert not deep.evaluate('node=>node.open')
+                expect(deep.locator('.material-claim')).to_have_count(len(material_map[ident]['claims']))
+                page.locator('#closeSheet').click()
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),w
             assert not errors,errors
             page.close()
-            print(f'{w}px actual atlas catalog/clock/deep-link controls PASS',flush=True)
+            print(f'{w}px actual atlas catalog/clock/deep-link/material controls PASS',flush=True)
         page,errors=root_page(browser,base,1280,850)
         for portal in PORTALS:
             ident=portal['id']
@@ -100,6 +144,10 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
             page.locator(f'[data-action="portal"][data-id="{ident}"]').click()
             expect(page.locator('#tpTitle')).to_have_text(site_map[ident]['name'])
             expect(page.locator('#tpCanvas')).to_be_visible()
+            evidence=page.locator('#tpMaterials .materials-panel')
+            assert not evidence.evaluate('node=>node.open')
+            expect(evidence.locator('.material-claim')).to_have_count(len(material_map[ident]['claims']))
+            assert evidence.locator('a[href^="https://"]').count()>=1
             if 'scene' in portal:
                 hashes=[]
                 for i in range(3):

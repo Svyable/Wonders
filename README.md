@@ -42,6 +42,7 @@ Open `index.html` in an up-to-date browser. The globe, local natural-language de
 | `source/legacy_giza_hawara_v2.html` | Preserved deep Giza/Hawara atlas. |
 | `assets/earth.webp` | Locally generated globe art, not geospatial or satellite proof. |
 | `source/build.py` | Standard-library single HTML builder. |
+| `source/materials.json` | Reviewed material evidence for all 100 atlas sites; explicit stone, non-stone, in-situ and mixed contexts, sourced regional or likely origin, unresolved provenance, and separate documented/proposed/modern movement accounts. Not site survey data or precise quarry inventories. |
 | `source/atlas_release.json` | Exact 100-site cohort and entry-type counts, with zero imported measured survey geometry. |
 | `source/validate.py` | Geographic, source, evidence and portal data validation. |
 | `tests/` | Desktop, mobile, navigation and rendering smoke tests. |

@@ -37,6 +37,7 @@ main{height:calc(100dvh - 74px - 132px);min-height:375px;display:grid;grid-templ
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 __TIMEPORTAL_CSS__
+__MATERIALS_CSS__
 __SURFACE_CSS__
 __DISCOVERY_CSS__
 
@@ -89,6 +90,7 @@ const SITES=__SITES_JSON__;
 const HISTORY=__HISTORY_JSON__;
 const EARTH_TEXTURE='__EARTH_DATA__';
 const DISCOVERIES=__DISCOVERIES_JSON__;
+const MATERIALS=__MATERIALS_JSON__;
 const LEGACY_GZIP='__LEGACY_GZIP__';
 const BENEATH_HTML=__BENEATH_HTML__;
 </script>
@@ -143,7 +145,7 @@ function openSite(id){const s=siteMap.get(id);if(!s)return;app.selected=s.id;foc
  const list=events.length?`<h3 class="section-mini">Selected historical moments · ${events.length} sourced entries</h3><div class="event-list">${events.slice(0,9).map(e=>`<div class="event-row"><time>${formatYear(e.year)}</time><div><strong>${escapeHtml(e.title)}</strong><p>${escapeHtml(e.description||e.summary||'')}</p></div><button data-action="jump" data-id="${s.id}" data-year="${e.year}">Go ↗</button></div>`).join('')}</div>`:`<h3 class="section-mini">4D Timeportal available</h3><p>Explore an orbitable, three-phase historical diorama for this location. It is a deliberately illustrative visualization—not a surveyed archaeological 3D model. Use the source link for verification and the timeline to see how the representative architecture changes.</p>`;
  const sourceEvidence=s.evidence?`<div class="fact-box evidence-context"><b>${escapeHtml(evidenceLabels[evidenceClass(s)])} · source context</b><p>${escapeHtml(s.evidence.note)}</p><dl><dt>Source evidence class</dt><dd>${escapeHtml(s.evidence.observationClass)} · published or institutional context</dd><dt>Documented method or measurement context</dt><dd>${escapeHtml(s.evidence.method)}</dd><dt>Interpretation / limits</dt><dd>${escapeHtml(s.evidence.interpretation)}</dd><dt>Historical age versus modern report</dt><dd>${escapeHtml(s.evidence.historicalAge)}</dd><dt>Visual geometry</dt><dd>Original schematic, not a registered or imported survey. ${escapeHtml(s.evidence.coordinateScope)}</dd><dt>Rights and provenance</dt><dd>${escapeHtml(s.evidence.rights)}</dd></dl>${(s.evidence.sources||[]).map(x=>`<a class="event-source" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.label)} ↗</a>`).join('')}</div>`:'';
  const evidence=isDeep?`<p class="muted" style="font-size:11px">Historical scenes distinguish attested structures, scholarly reconstruction, ancient written accounts, and unverified claims. Where original evidence is incomplete, the visual model is interpretive.</p>`:'';
- openOverlay('WORLD ATLAS / '+(isDeep?'FULL EXPERIENCE':'4D TIMEPORTAL'),s.name,s.place+' · '+s.focus,factual+evidence+sourceEvidence+list)}
+ openOverlay('WORLD ATLAS / '+(isDeep?'FULL EXPERIENCE':'4D TIMEPORTAL'),s.name,s.place+' · '+s.focus,factual+evidence+materialDetails(s.id)+sourceEvidence+list)}
 function togglePin(id){const i=app.pinned.indexOf(id);if(i>=0)app.pinned.splice(i,1);else app.pinned.push(id);try{localStorage.setItem('wondertime-bookmarks',JSON.stringify(app.pinned))}catch{};openSite(id);toast(app.pinned.includes(id)?'Added to your local trail':'Removed from your trail')}
 function showLegacySite(id){try{const doc=$('#legacyFrame').contentDocument;if(!doc)return false;const view=doc.querySelector('#hawaraView');if(!view)return false;if(id==='hawara'){if(view.hidden)doc.querySelector('[data-open-site="hawara"]')?.click();return !view.hidden}if(!view.hidden)doc.querySelector('#hawaraExit')?.click();return view.hidden}catch(e){console.warn('Embedded site handoff unavailable',e);return false}}
 // Mobile presentation only: retain the frozen legacy source and native controls.
@@ -209,6 +211,7 @@ document.addEventListener('keydown',e=>{if(document.getElementById('timeportal')
 function stars(){const c=$('#stars'),ctx=c.getContext('2d');let w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,1.6);c.width=w*d;c.height=h*d;ctx.scale(d,d);let seed=42;const random=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};for(let i=0;i<185;i++){let x=random()*w,y=random()*h,r=random()*1.15+.2,a=random()*.55+.08;ctx.fillStyle=`rgba(213,236,230,${a})`;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()}}let starTimer;window.addEventListener('resize',()=>{clearTimeout(starTimer);starTimer=setTimeout(()=>{stars();render()},200)});
 const PORTALS=__PORTALS_JSON__;
 const CIVILIZATIONS=__CIVILIZATION_JSON__;
+__MATERIALS_ENGINE__
 __TIMEPORTAL_ENGINE__
 __SURFACE_ENGINE__
 __DISCOVERY_ENGINE__
