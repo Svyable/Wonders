@@ -1,0 +1,74 @@
+name: Publish Wonders Pages
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'giza/**', 'beneath/**', 'assets/**', 'space-weather/**', 'source/**', 'tests/share_cards.py', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: wonders-pages
+  cancel-in-progress: false
+jobs:
+  site:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and check the exact public site
+        run: |
+          set -euo pipefail
+          python source/validate.py
+          python tests/civilization_contract.py
+          python tests/subsurface_contract.py
+          python source/subsurface/build.py
+          python source/build.py
+          python source/build_share_routes.py
+          git diff --exit-code -- index.html beneath/index.html giza/index.html
+          # A capture review is not publication approval. No generated placeholder
+          # or rejected artwork: actual reviewed preview assets must be committed.
+          python tests/share_cards.py .
+          python source/publish_pages.py --out "$RUNNER_TEMP/wonders-site"
+          python source/publish_pages.py --check --out "$RUNNER_TEMP/wonders-site"
+          python tests/share_cards.py "$RUNNER_TEMP/wonders-site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/wonders-site
+  deploy:
+    needs: site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: false
+      - name: Deploy checked public artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Confirm live native-preview crawler metadata and bytes
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5; do
+            if python tests/share_cards.py . --live; then exit 0; fi
+            if [ "$attempt" -lt 5 ]; then sleep 12; fi
+          done
+          echo 'Production crawler bytes not confirmed' >&2
+          exit 1
