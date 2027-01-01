@@ -125,14 +125,16 @@ with ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,direct
         # Home card uses the real native Timeportal renderer for each
         # historical and present-day stage. No generated stock art.
         catalog={p["id"]:p for p in json.loads((ROOT/"source/portals.json").read_text())}
+        site_names={p["id"]:p["name"] for p in json.loads((ROOT/"source/sites.json").read_text())}
         home=browser.new_page(viewport={"width":1280,"height":850},device_scale_factor=1)
         home.route("https://**",lambda route:route.abort())
         home_tiles=[]
         home_receipt=[]
         for ident in ("stonehenge","petra","rome"):
             portal=catalog[ident]
-            home.goto(base+f"index.html#site={ident}&year={portal['stages'][1]['year']}&view=portal")
+            home.goto(base+f"index.html?capture_site={ident}#site={ident}&year={portal['stages'][1]['year']}&view=portal")
             expect(home.locator("#timeportal")).to_be_visible(timeout=15000)
+            expect(home.locator("#tpTitle")).to_have_text(site_names[ident])
             name=home.locator("#tpTitle").text_content()
             photos=[]
             for i in (1,2):
