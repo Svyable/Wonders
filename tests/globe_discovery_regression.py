@@ -1,5 +1,6 @@
 """Offline-safe globe/approach/discovery interactions. Run with Chromium and Playwright."""
 from pathlib import Path
+import json
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parent.parent
 html=(root/'index.html').read_text()
@@ -10,7 +11,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda err: errors.append(str(err)))
   page.route('https://*',lambda route: route.abort())  # deterministic offline fallback
   page.set_content(html);page.wait_for_timeout(450)
-  assert page.locator('.marker').count()==25
+  assert page.locator('.marker').count()==len(json.loads((root/'source/sites.json').read_text()))+1
   assert page.locator('#surfaceMode').get_attribute('class')=='surface-view'
   (root/f'preview_earth_{name}.png').write_bytes(page.screenshot())
   page.locator('#surfaceEnter').click(force=True)

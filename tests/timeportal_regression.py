@@ -13,7 +13,7 @@ with sync_playwright() as p:
         page.on('pageerror',lambda err: errors.append(str(err)))
         page.set_content(html)
         page.wait_for_timeout(200)
-        assert page.locator('.marker').count()==25
+        assert page.locator('.marker').count()==len(json.loads((root/'source/sites.json').read_text()))+1
         page.locator('button[data-site="petra"]').click()
         assert page.locator('#tpTitle').inner_text()=='Petra'
         checksums=[]
@@ -40,5 +40,5 @@ with sync_playwright() as p:
         assert colorCount>3,(portal['id'],colorCount)
         page.locator('#tpClose').click()
     assert not errors,errors
-    print('22 individual 3D scene paths PASS')
+    print(f'{len(portals)} individual 3D scene paths PASS')
     browser.close()

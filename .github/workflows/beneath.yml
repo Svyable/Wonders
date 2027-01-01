@@ -16,6 +16,17 @@ on:
       - 'source/publish_pages.py'
       - 'giza/**'
       - 'source/template.html'
+      - 'source/sites.json'
+      - 'source/portals.json'
+      - 'source/civilization.json'
+      - 'source/chronology.json'
+      - 'source/atlas_release.json'
+      - 'source/timeportal_engine.js'
+      - 'source/timeportal_markup.html'
+      - 'source/timeportal.css'
+      - 'tests/scale50_browser.py'
+      - 'tests/scene_contract.mjs'
+      - 'tests/atlas_release_contract.py'
       - 'source/build.py'
       - 'index.html'
       - '.github/workflows/beneath.yml'
@@ -35,6 +46,17 @@ on:
       - 'source/publish_pages.py'
       - 'giza/**'
       - 'source/template.html'
+      - 'source/sites.json'
+      - 'source/portals.json'
+      - 'source/civilization.json'
+      - 'source/chronology.json'
+      - 'source/atlas_release.json'
+      - 'source/timeportal_engine.js'
+      - 'source/timeportal_markup.html'
+      - 'source/timeportal.css'
+      - 'tests/scale50_browser.py'
+      - 'tests/scene_contract.mjs'
+      - 'tests/atlas_release_contract.py'
       - 'source/build.py'
       - 'index.html'
       - '.github/workflows/beneath.yml'
@@ -60,10 +82,15 @@ jobs:
         run: |
           python -c 'import re,pathlib; p=pathlib.Path("beneath/index.html").read_text(); pathlib.Path("/tmp/beneath.js").write_text(re.search(r"<script>\n(.*?)</script>",p,re.S).group(1))'
           node --check /tmp/beneath.js
+      - run: python tests/atlas_release_contract.py
+      - name: Replay all native scene phase geometries
+        run: node tests/scene_contract.mjs
       - name: Install browser test dependencies
         run: |
           python -m pip install playwright==1.56.0 Pillow==11.3.0
           python -m playwright install --with-deps chromium
+      - name: Verify actual 50-site atlas mobile and desktop interactions
+        run: python tests/scale50_browser.py
       - name: Capture genuine native Giza and BENEATH candidate media
         if: github.event_name == 'pull_request'
         run: |

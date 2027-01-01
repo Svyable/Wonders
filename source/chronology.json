@@ -1443,5 +1443,2525 @@
         "url": "https://doi.org/10.1177/030751330208800108"
       }
     ]
+  },
+  {
+    "site_id": "gobekli",
+    "year": -9600,
+    "title": "First enclosures",
+    "description": "Early monumental enclosures emerge in the pre-pottery Neolithic; exact sequences differ across buildings.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1572/"
+      }
+    ]
+  },
+  {
+    "site_id": "gobekli",
+    "year": -8700,
+    "title": "Carved pillars & gathering",
+    "description": "Large T-shaped pillars and circular or oval settings express elaborate communal building traditions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1572/"
+      }
+    ]
+  },
+  {
+    "site_id": "gobekli",
+    "year": 2026,
+    "title": "Excavated mound",
+    "description": "Excavations reveal portions of the enclosures; some remain covered or beneath later deposits.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1572/"
+      }
+    ]
+  },
+  {
+    "site_id": "stonehenge",
+    "year": -3000,
+    "title": "Bank, ditch & burials",
+    "description": "The earliest monument includes an earthwork enclosure and cremation cemetery.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/373/"
+      }
+    ]
+  },
+  {
+    "site_id": "stonehenge",
+    "year": -2500,
+    "title": "Standing stones rise",
+    "description": "Sarsen uprights, lintels and bluestones make Stonehenge a long-running building project.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/373/"
+      }
+    ]
+  },
+  {
+    "site_id": "stonehenge",
+    "year": 2026,
+    "title": "Surviving circle",
+    "description": "The standing monument is incomplete. Modern interpretation draws on archaeology and scientific dating.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/373/"
+      }
+    ]
+  },
+  {
+    "site_id": "petra",
+    "year": -300,
+    "title": "Caravan landscape",
+    "description": "Trade routes and settled communities predate the best-known monumental facades.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/326/"
+      }
+    ]
+  },
+  {
+    "site_id": "petra",
+    "year": -50,
+    "title": "Nabataean city",
+    "description": "Water management and monumental rock-cut buildings flourish under Nabataean rule.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/326/"
+      }
+    ]
+  },
+  {
+    "site_id": "petra",
+    "year": 2026,
+    "title": "Rock-cut remains",
+    "description": "Petra’s carved facades survive; the full ancient city was much larger than the famous Treasury.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/326/"
+      }
+    ]
+  },
+  {
+    "site_id": "machu",
+    "year": 1400,
+    "title": "Andean ridge",
+    "description": "The steep mountain landscape predates fifteenth-century building.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/274/"
+      }
+    ]
+  },
+  {
+    "site_id": "machu",
+    "year": 1470,
+    "title": "Inca royal estate",
+    "description": "Terraces, paths and masonry shape an Inca ceremonial and residential estate.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/274/"
+      }
+    ]
+  },
+  {
+    "site_id": "machu",
+    "year": 2026,
+    "title": "Protected sanctuary",
+    "description": "Stonework and terraces remain in a landscape that is still home to living communities.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/274/"
+      }
+    ]
+  },
+  {
+    "site_id": "angkor",
+    "year": 900,
+    "title": "Expanding Khmer capitals",
+    "description": "Capitals, reservoirs and temples spread across the Angkor region over centuries.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/668/"
+      }
+    ]
+  },
+  {
+    "site_id": "angkor",
+    "year": 1250,
+    "title": "Greater Angkor at its height",
+    "description": "The temples, reservoirs, fields and dispersed settlements formed a huge connected urban landscape. A research model estimates 700,000–900,000 people across Greater Angkor at its 13th-century peak, not inside Angkor Wat alone.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/668/"
+      }
+    ]
+  },
+  {
+    "site_id": "angkor",
+    "year": 2026,
+    "title": "Living heritage",
+    "description": "The temples endure through changing uses, continued cultural practice and conservation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/668/"
+      }
+    ]
+  },
+  {
+    "site_id": "chichen",
+    "year": 750,
+    "title": "Maya urban center",
+    "description": "Earlier phases of settlement and ceremonial building precede the famous surviving monuments.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/483/"
+      }
+    ]
+  },
+  {
+    "site_id": "chichen",
+    "year": 1050,
+    "title": "Monumental ceremonial core",
+    "description": "El Castillo and great civic spaces represent a complex cultural and political history.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/483/"
+      }
+    ]
+  },
+  {
+    "site_id": "chichen",
+    "year": 2026,
+    "title": "Conserved ruins",
+    "description": "Surviving stone architecture is conserved; colors and vanished buildings remain less certain.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/483/"
+      }
+    ]
+  },
+  {
+    "site_id": "teotihuacan",
+    "year": 100,
+    "title": "Urban expansion",
+    "description": "A planned urban system grows along the Avenue of the Dead.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/414/"
+      }
+    ]
+  },
+  {
+    "site_id": "teotihuacan",
+    "year": 400,
+    "title": "Sun & Moon pyramids",
+    "description": "Large pyramids and residential districts form an influential metropolis.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/414/"
+      }
+    ]
+  },
+  {
+    "site_id": "teotihuacan",
+    "year": 2026,
+    "title": "Excavated avenue",
+    "description": "Monuments survive within a much-altered, intensively studied archaeological city.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/414/"
+      }
+    ]
+  },
+  {
+    "site_id": "borobudur",
+    "year": 780,
+    "title": "Hill sanctuary",
+    "description": "Early builders begin monumental stonework in central Java.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/592/"
+      }
+    ]
+  },
+  {
+    "site_id": "borobudur",
+    "year": 830,
+    "title": "Stone mandala",
+    "description": "Terraced galleries and bell-shaped stupas create a complex Buddhist pilgrimage space.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/592/"
+      }
+    ]
+  },
+  {
+    "site_id": "borobudur",
+    "year": 2026,
+    "title": "Restored pilgrimage",
+    "description": "The monument has undergone extensive conservation and remains an active heritage site.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/592/"
+      }
+    ]
+  },
+  {
+    "site_id": "rapanui",
+    "year": 1100,
+    "title": "Ancestral platforms",
+    "description": "Communities establish ceremonial platforms and monumental carving traditions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/715/"
+      }
+    ]
+  },
+  {
+    "site_id": "rapanui",
+    "year": 1500,
+    "title": "Moai on the ahu",
+    "description": "Moai are erected and transformed within an evolving Rapa Nui society.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/715/"
+      }
+    ]
+  },
+  {
+    "site_id": "rapanui",
+    "year": 2026,
+    "title": "Island archaeology",
+    "description": "Standing and fallen figures, quarries and ceremonial sites carry distinct histories.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/715/"
+      }
+    ]
+  },
+  {
+    "site_id": "nanmadol",
+    "year": 1200,
+    "title": "Building islets",
+    "description": "Artificial islets take shape in the lagoon off Pohnpei.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1503/"
+      }
+    ]
+  },
+  {
+    "site_id": "nanmadol",
+    "year": 1450,
+    "title": "Ceremonial tidal city",
+    "description": "Basalt architecture and canals create a ceremonial and political center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1503/"
+      }
+    ]
+  },
+  {
+    "site_id": "nanmadol",
+    "year": 2026,
+    "title": "Conservation challenge",
+    "description": "Ruins remain on tidal islets, vulnerable to water and vegetation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/1503/"
+      }
+    ]
+  },
+  {
+    "site_id": "tikal",
+    "year": 250,
+    "title": "Royal center grows",
+    "description": "Maya rulers build and rebuild courts, plazas and monuments.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/64/"
+      }
+    ]
+  },
+  {
+    "site_id": "tikal",
+    "year": 750,
+    "title": "Classic Maya skyline",
+    "description": "Great temples rise above an extensive occupied city landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/64/"
+      }
+    ]
+  },
+  {
+    "site_id": "tikal",
+    "year": 2026,
+    "title": "Forest and excavation",
+    "description": "Standing temples share the forest with remains of causeways, reservoirs and homes.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/64/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatzimbabwe",
+    "year": 1100,
+    "title": "Hill settlement",
+    "description": "An emerging southern African center develops around hill and valley settlements.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/364/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatzimbabwe",
+    "year": 1350,
+    "title": "Great Enclosure",
+    "description": "Dry-stone enclosures and far-reaching trade shape the built landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/364/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatzimbabwe",
+    "year": 2026,
+    "title": "Stonework survives",
+    "description": "The impressive mortarless walls remain, although many earlier buildings were perishable.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/364/"
+      }
+    ]
+  },
+  {
+    "site_id": "pompeii",
+    "year": -100,
+    "title": "Roman street life",
+    "description": "Before the Roman colony, Pompeii was shaped by Samnite and wider Campanian cultures. The city’s streets and temples developed over generations.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/829/"
+      }
+    ]
+  },
+  {
+    "site_id": "pompeii",
+    "year": 70,
+    "title": "The inhabited town",
+    "description": "Around 70 CE: paved streets, shops, atrium houses, gardens, public baths, the forum and amphitheater made this a bustling Roman city.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/829/"
+      }
+    ]
+  },
+  {
+    "site_id": "pompeii",
+    "year": 79,
+    "title": "Eruption of 79 CE",
+    "description": "In 79 CE pumice and ash accumulated; roofs collapsed, then lethal pyroclastic currents reached the city. The eruption was not a lava flood. This view is an evocative cross-section, not an eyewitness reconstruction.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/829/"
+      }
+    ]
+  },
+  {
+    "site_id": "rome",
+    "year": 72,
+    "title": "Flavian building works",
+    "description": "The Flavian Amphitheatre is constructed during the reigns of Vespasian and Titus.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/91/"
+      }
+    ]
+  },
+  {
+    "site_id": "rome",
+    "year": 80,
+    "title": "Amphitheatre opens",
+    "description": "Its opening as an arena forms part of imperial spectacle and civic life.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/91/"
+      }
+    ]
+  },
+  {
+    "site_id": "rome",
+    "year": 2026,
+    "title": "Layered ruins",
+    "description": "Centuries of change leave a partially surviving amphitheatre in a living city.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/91/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatwall",
+    "year": 1400,
+    "title": "Earlier frontier works",
+    "description": "Centuries of frontier fortification precede many of the wall sectors seen today.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/438/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatwall",
+    "year": 1550,
+    "title": "Ming fortifications",
+    "description": "Ming-era walls and watchtowers redefine sections of the defensive network.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/438/"
+      }
+    ]
+  },
+  {
+    "site_id": "greatwall",
+    "year": 2026,
+    "title": "Surviving wall sectors",
+    "description": "Preserved, restored and eroded stretches vary greatly; no single wall condition represents all of China.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/438/"
+      }
+    ]
+  },
+  {
+    "site_id": "taj",
+    "year": 1632,
+    "title": "Foundation and craftspeople",
+    "description": "Craft workers begin the Mughal mausoleum commissioned by Shah Jahan.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/252/"
+      }
+    ]
+  },
+  {
+    "site_id": "taj",
+    "year": 1648,
+    "title": "Marble mausoleum",
+    "description": "The main white marble mausoleum is completed; other garden and gateway works continue.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/252/"
+      }
+    ]
+  },
+  {
+    "site_id": "taj",
+    "year": 2026,
+    "title": "Conserved masterpiece",
+    "description": "The Taj remains a carefully conserved monument within its riverside garden.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/252/"
+      }
+    ]
+  },
+  {
+    "site_id": "abusimbel",
+    "year": -1260,
+    "title": "Cutting into the cliff",
+    "description": "Rock-cut works are associated with the reign of Ramesses II; exact building years are approximate.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/88/"
+      }
+    ]
+  },
+  {
+    "site_id": "abusimbel",
+    "year": -1240,
+    "title": "Ramesside sanctuary",
+    "description": "A monumental temple facade is carved into sandstone beside the Nile landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/88/"
+      }
+    ]
+  },
+  {
+    "site_id": "abusimbel",
+    "year": 2026,
+    "title": "Relocated temple",
+    "description": "The monuments were relocated during the 1960s to protect them from rising Lake Nasser.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/88/"
+      }
+    ]
+  },
+  {
+    "site_id": "sigiriya",
+    "year": 470,
+    "title": "Rock landscape",
+    "description": "The massive rock outcrop has a longer religious and settlement history.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/202/"
+      }
+    ]
+  },
+  {
+    "site_id": "sigiriya",
+    "year": 495,
+    "title": "Palace & gardens",
+    "description": "A late fifth-century royal complex develops with gardens and architecture around the rock.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/202/"
+      }
+    ]
+  },
+  {
+    "site_id": "sigiriya",
+    "year": 2026,
+    "title": "Monastic and heritage site",
+    "description": "Rock, water gardens and surviving foundations remain; detailed palace rooflines are hypothetical.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/202/"
+      }
+    ]
+  },
+  {
+    "site_id": "mohenjo",
+    "year": -2600,
+    "title": "Early Indus settlement",
+    "description": "The urban center grows during the Mature Harappan period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/138/"
+      }
+    ]
+  },
+  {
+    "site_id": "mohenjo",
+    "year": -2200,
+    "title": "Planned urban blocks",
+    "description": "Brick-built blocks, drains and the Great Bath point to sophisticated city engineering.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/138/"
+      }
+    ]
+  },
+  {
+    "site_id": "mohenjo",
+    "year": 2026,
+    "title": "Excavated street grid",
+    "description": "Excavated remains show parts of a much larger settlement; its population is uncertain.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/138/"
+      }
+    ]
+  },
+  {
+    "site_id": "lalibela",
+    "year": 1150,
+    "title": "Highland rock landscape",
+    "description": "The highland religious landscape develops around the medieval Zagwe period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/18/"
+      }
+    ]
+  },
+  {
+    "site_id": "lalibela",
+    "year": 1250,
+    "title": "Rock-hewn churches",
+    "description": "Monolithic churches are cut down into rock and connected by trenches and passages.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/18/"
+      }
+    ]
+  },
+  {
+    "site_id": "lalibela",
+    "year": 2026,
+    "title": "Living pilgrimage",
+    "description": "The churches remain places of worship and ongoing conservation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/18/"
+      }
+    ]
+  },
+  {
+    "site_id": "persepolis",
+    "year": -518,
+    "title": "Darius begins a terrace",
+    "description": "Darius I begins a major terrace and royal construction project.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/114/"
+      }
+    ]
+  },
+  {
+    "site_id": "persepolis",
+    "year": -450,
+    "title": "Achaemenid palace complex",
+    "description": "Columns, stairways and halls express successive Achaemenid royal programs.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/114/"
+      }
+    ]
+  },
+  {
+    "site_id": "persepolis",
+    "year": 2026,
+    "title": "Ruined monumental terrace",
+    "description": "Column remains and stone reliefs survive after ancient destruction and later decay.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/114/"
+      }
+    ]
+  },
+  {
+    "site_id": "cusco",
+    "year": 1400,
+    "title": "Inca highland capital",
+    "description": "The Cusco region is shaped by earlier settlements and emerging Inca institutions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/273/"
+      }
+    ]
+  },
+  {
+    "site_id": "cusco",
+    "year": 1500,
+    "title": "Terraced fortress walls",
+    "description": "Massive zigzag walls at Saqsaywaman express extraordinary stone-cutting skill.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/273/"
+      }
+    ]
+  },
+  {
+    "site_id": "cusco",
+    "year": 2026,
+    "title": "Living city & stonework",
+    "description": "Stonework survives within a complex living Andean city and landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Existing site reference",
+        "url": "https://whc.unesco.org/en/list/273/"
+      }
+    ]
+  },
+  {
+    "site_id": "sahure",
+    "year": -2450,
+    "title": "Royal complex",
+    "description": "Sahure commissions a pyramid, temples and connecting causeway during the Fifth Dynasty.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/burial-chamber-discovered/"
+      }
+    ]
+  },
+  {
+    "site_id": "sahure",
+    "year": 2023,
+    "title": "Eight storage rooms",
+    "description": "Conservation and excavation reveal eight previously undocumented rooms via an eastern passage.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/burial-chamber-discovered/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://doi.org/10.1177/03075133261496303"
+      }
+    ]
+  },
+  {
+    "site_id": "sahure",
+    "year": 2026,
+    "title": "Burial chamber identified",
+    "description": "The team reports the western chamber with broken basalt sarcophagus remains and laser survey documentation.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/burial-chamber-discovered/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://doi.org/10.1177/03075133261496303"
+      }
+    ]
+  },
+  {
+    "site_id": "aksum",
+    "year": 100,
+    "title": "Kingdom emerges",
+    "description": "Aksum develops as a regional political and trading centre.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/15/"
+      }
+    ]
+  },
+  {
+    "site_id": "aksum",
+    "year": 600,
+    "title": "Royal monuments",
+    "description": "Tombs and monumental remains reflect the kingdom’s continuing architectural traditions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/15/"
+      }
+    ]
+  },
+  {
+    "site_id": "aksum",
+    "year": 2026,
+    "title": "Archaeological landscape",
+    "description": "Preserved stelae, buried structures and later urban occupation coexist.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/15/"
+      }
+    ]
+  },
+  {
+    "site_id": "meroe",
+    "year": -800,
+    "title": "Kushite power",
+    "description": "The kingdom expands across the Middle Nile region.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1336/"
+      }
+    ]
+  },
+  {
+    "site_id": "meroe",
+    "year": 100,
+    "title": "Royal landscape",
+    "description": "Pyramidal cemeteries and religious and settlement structures bear witness to Kushite institutions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1336/"
+      }
+    ]
+  },
+  {
+    "site_id": "meroe",
+    "year": 2026,
+    "title": "Protected remains",
+    "description": "The serial property preserves varied structures across several landscapes.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1336/"
+      }
+    ]
+  },
+  {
+    "site_id": "kilwa",
+    "year": 900,
+    "title": "Island settlements",
+    "description": "Settlement and maritime exchange develop along the coast.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/144/"
+      }
+    ]
+  },
+  {
+    "site_id": "kilwa",
+    "year": 1400,
+    "title": "Commercial height",
+    "description": "Coral-stone buildings and mosque complexes reflect prosperous trading towns.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/144/"
+      }
+    ]
+  },
+  {
+    "site_id": "kilwa",
+    "year": 2026,
+    "title": "Ruins and conservation",
+    "description": "Coastal erosion and preservation shape the surviving island fabric.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/144/"
+      }
+    ]
+  },
+  {
+    "site_id": "djenne",
+    "year": -250,
+    "title": "Ancient settlement",
+    "description": "Occupation begins in the archaeological landscape of Djenné-Djeno.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/116/"
+      }
+    ]
+  },
+  {
+    "site_id": "djenne",
+    "year": 1500,
+    "title": "Trade and scholarship",
+    "description": "The later town flourishes as a commercial and Islamic learning centre.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/116/"
+      }
+    ]
+  },
+  {
+    "site_id": "djenne",
+    "year": 2026,
+    "title": "Living earthen heritage",
+    "description": "Historic buildings remain in a lived-in landscape maintained through recurring repair.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/116/"
+      }
+    ]
+  },
+  {
+    "site_id": "bagan",
+    "year": 1050,
+    "title": "Sacred capital",
+    "description": "Monumental religious construction spreads across the regional capital.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1588/"
+      }
+    ]
+  },
+  {
+    "site_id": "bagan",
+    "year": 1250,
+    "title": "Temple landscape",
+    "description": "Stupas, temples and monasteries proliferate, with sculpture and painted interiors.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1588/"
+      }
+    ]
+  },
+  {
+    "site_id": "bagan",
+    "year": 2026,
+    "title": "Surviving landscape",
+    "description": "The monuments remain heritage and religious places, with repairs and archaeological evidence.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1588/"
+      }
+    ]
+  },
+  {
+    "site_id": "hampi",
+    "year": 1350,
+    "title": "Capital grows",
+    "description": "The Vijayanagara capital develops around the river landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/241/"
+      }
+    ]
+  },
+  {
+    "site_id": "hampi",
+    "year": 1500,
+    "title": "Monumental construction",
+    "description": "Temple corridors, palace structures and monumental stonework mark the capital’s prosperity.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/241/"
+      }
+    ]
+  },
+  {
+    "site_id": "hampi",
+    "year": 2026,
+    "title": "Ruins surveyed",
+    "description": "Archaeological remains survive after the capital’s destruction starting in 1565.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/241/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.kscst.org.in/kdh.html"
+      }
+    ]
+  },
+  {
+    "site_id": "sukhothai",
+    "year": 1250,
+    "title": "Royal capital",
+    "description": "Sukhothai rises as a major Siamese capital.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/574/"
+      }
+    ]
+  },
+  {
+    "site_id": "sukhothai",
+    "year": 1350,
+    "title": "Architectural synthesis",
+    "description": "Religious structures reflect a distinctive local architectural tradition.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/574/"
+      }
+    ]
+  },
+  {
+    "site_id": "sukhothai",
+    "year": 2026,
+    "title": "Historical park",
+    "description": "Ruined temples and landscape features draw visitors to a protected heritage area.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/574/"
+      }
+    ]
+  },
+  {
+    "site_id": "nara",
+    "year": 710,
+    "title": "Capital established",
+    "description": "The imperial capital is established at Nara.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/870/"
+      }
+    ]
+  },
+  {
+    "site_id": "nara",
+    "year": 750,
+    "title": "Monumental institutions",
+    "description": "Buddhist and Shinto institutions expand beside government and palace complexes.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/870/"
+      }
+    ]
+  },
+  {
+    "site_id": "nara",
+    "year": 2026,
+    "title": "Living heritage and excavation",
+    "description": "Surviving monuments and excavated palace remains illuminate the capital’s history.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/870/"
+      }
+    ]
+  },
+  {
+    "site_id": "taxila",
+    "year": -500,
+    "title": "Early centre",
+    "description": "Taxila develops as a centre of settlement and learning.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/139/"
+      }
+    ]
+  },
+  {
+    "site_id": "taxila",
+    "year": -200,
+    "title": "Fortified Sirkap",
+    "description": "A new urban phase is represented by the fortified Sirkap site.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/139/"
+      }
+    ]
+  },
+  {
+    "site_id": "taxila",
+    "year": 2026,
+    "title": "Multiple archaeological cities",
+    "description": "Sirsukh, monastic remains and earlier mounds preserve successive urban traditions.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/139/"
+      }
+    ]
+  },
+  {
+    "site_id": "samarkand",
+    "year": -700,
+    "title": "Ancient Afrasiab",
+    "description": "Early urban settlement develops at the site of Afrasiab.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/603/"
+      }
+    ]
+  },
+  {
+    "site_id": "samarkand",
+    "year": 1400,
+    "title": "Timurid transformation",
+    "description": "Monumental architecture and intellectual institutions flourish in later Samarkand.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/603/"
+      }
+    ]
+  },
+  {
+    "site_id": "samarkand",
+    "year": 2026,
+    "title": "Layered heritage",
+    "description": "Archaeological mounds, tile-clad monuments and observatory remains survive at distinct locations.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/603/"
+      }
+    ]
+  },
+  {
+    "site_id": "kuk",
+    "year": -8100,
+    "title": "Early plant use",
+    "description": "Evidence suggests wetland-margin plant exploitation; the exact agricultural interpretation remains debated.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/887/"
+      }
+    ]
+  },
+  {
+    "site_id": "kuk",
+    "year": -4700,
+    "title": "Mounded cultivation",
+    "description": "Stratigraphic and plant evidence documents established mound cultivation.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/887/"
+      }
+    ]
+  },
+  {
+    "site_id": "kuk",
+    "year": -2200,
+    "title": "Ditch systems",
+    "description": "Later wetland cultivation includes drainage channels.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/887/"
+      }
+    ]
+  },
+  {
+    "site_id": "roimata",
+    "year": 1600,
+    "title": "Chiefly landscape",
+    "description": "Sites associated with Roi Mata’s life and death develop their lasting cultural significance.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1280/"
+      }
+    ]
+  },
+  {
+    "site_id": "roimata",
+    "year": 2008,
+    "title": "Heritage recognition",
+    "description": "The linked cultural landscape is inscribed on the World Heritage List.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1280/"
+      }
+    ]
+  },
+  {
+    "site_id": "roimata",
+    "year": 2026,
+    "title": "Living traditions",
+    "description": "Customary restrictions and oral histories continue to shape relationships with these places.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1280/"
+      }
+    ]
+  },
+  {
+    "site_id": "cahokia",
+    "year": 900,
+    "title": "Settlement expands",
+    "description": "An increasingly settled landscape takes shape around earthworks.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/198/"
+      }
+    ]
+  },
+  {
+    "site_id": "cahokia",
+    "year": 1100,
+    "title": "Mound and plaza center",
+    "description": "A great earthen platform overlooks the gathering space.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/198/"
+      }
+    ]
+  },
+  {
+    "site_id": "cahokia",
+    "year": 1960,
+    "title": "Archaeological investigation",
+    "description": "Excavated postholes reveal a different layer of the landscape.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/198/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://cahokiamounds.org/explore/woodhenge/"
+      }
+    ]
+  },
+  {
+    "site_id": "mesaverde",
+    "year": 600,
+    "title": "Mesa settlement",
+    "description": "Early pit dwellings occupy the mesa landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/27/"
+      }
+    ]
+  },
+  {
+    "site_id": "mesaverde",
+    "year": 1250,
+    "title": "Cliff dwellings",
+    "description": "Masonry buildings sit beneath a broad sandstone overhang.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/27/"
+      }
+    ]
+  },
+  {
+    "site_id": "mesaverde",
+    "year": 1960,
+    "title": "Excavation and stabilization",
+    "description": "Archaeologists record and conserve an existing dwelling complex.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/27/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://home.nps.gov/meve/learn/historyculture/cd_long_house.htm"
+      }
+    ]
+  },
+  {
+    "site_id": "lanse",
+    "year": -3000,
+    "title": "Earlier Indigenous activity",
+    "description": "The coastal landscape holds evidence of earlier Indigenous activity.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/4/"
+      }
+    ]
+  },
+  {
+    "site_id": "lanse",
+    "year": 1021,
+    "title": "Norse wood-cutting",
+    "description": "A year of timber working is identified through surviving tree rings.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/4/"
+      },
+      {
+        "label": "Norse timber evidence, dated 1021 CE",
+        "url": "https://doi.org/10.1038/s41586-021-03972-8"
+      }
+    ]
+  },
+  {
+    "site_id": "lanse",
+    "year": 1960,
+    "title": "Archaeological investigation",
+    "description": "Excavation reveals traces of turf-built structures.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/4/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02a?wbdisable=true"
+      }
+    ]
+  },
+  {
+    "site_id": "palenque",
+    "year": 600,
+    "title": "Classic city",
+    "description": "Courts, temples and pathways shape the growing center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/411/"
+      }
+    ]
+  },
+  {
+    "site_id": "palenque",
+    "year": 683,
+    "title": "Dynastic monument",
+    "description": "Pakal’s death anchors the late seventh-century funerary context.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/411/"
+      }
+    ]
+  },
+  {
+    "site_id": "palenque",
+    "year": 1952,
+    "title": "Tomb excavation",
+    "description": "Archaeological work exposes a chamber concealed beneath a monument.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/411/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.inah.gob.mx/boletines/se-cumplen-71-anos-del-descubrimiento-de-la-tumba-de-pakal-el-grande-en-palenque"
+      }
+    ]
+  },
+  {
+    "site_id": "copan",
+    "year": 426,
+    "title": "Early dynastic era",
+    "description": "A new dynastic era takes shape in the river valley.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/129/"
+      }
+    ]
+  },
+  {
+    "site_id": "copan",
+    "year": 750,
+    "title": "Monumental center",
+    "description": "Plazas and carved stone monuments anchor the ceremonial center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/129/"
+      }
+    ]
+  },
+  {
+    "site_id": "copan",
+    "year": 1936,
+    "title": "Buried construction layers",
+    "description": "Archaeological investigation reveals earlier structures beneath later ones.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/129/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://cdihh.ihah.hn/revistayaxkin/1977-02/FechamientosporRadiocarbonoProvenientesdeCopan.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "site_id": "tiwanaku",
+    "year": 400,
+    "title": "Urban development",
+    "description": "A settlement grows into a planned ceremonial landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/567/"
+      }
+    ]
+  },
+  {
+    "site_id": "tiwanaku",
+    "year": 800,
+    "title": "Monumental center",
+    "description": "Stone platforms and sunken courts distinguish a highland urban center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/567/"
+      }
+    ]
+  },
+  {
+    "site_id": "tiwanaku",
+    "year": 2018,
+    "title": "Remote-sensing research",
+    "description": "Aerial imaging brings subtle archaeological traces into view.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/567/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.unesco.org/en/articles/secrets-tiwanaku-revealed-drone"
+      },
+      {
+        "label": "Drone-based study, 2018",
+        "url": "https://doi.org/10.1016/j.jasrep.2018.09.023"
+      }
+    ]
+  },
+  {
+    "site_id": "caral",
+    "year": -3000,
+    "title": "Early settlement",
+    "description": "A settlement takes shape in the river valley.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1269/"
+      }
+    ]
+  },
+  {
+    "site_id": "caral",
+    "year": -2300,
+    "title": "Monumental phase",
+    "description": "Mounded platforms and circular courts organize communal space.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1269/"
+      }
+    ]
+  },
+  {
+    "site_id": "caral",
+    "year": 1996,
+    "title": "Modern excavations",
+    "description": "Field investigations begin recording construction and settlement evidence.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/1269/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://zonacaral.gob.pe/es/noticias/conmemoran-30-aniversario-de-la-civilizacion-caral-destacando-sus-valores-e-importancia-para-el-peru-y-el-mundo/"
+      }
+    ]
+  },
+  {
+    "site_id": "brunaboinne",
+    "year": -3200,
+    "title": "Passage monument construction",
+    "description": "A low earthen mound covers an interior passage.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/659/"
+      }
+    ]
+  },
+  {
+    "site_id": "brunaboinne",
+    "year": 800,
+    "title": "Later landscape use",
+    "description": "Later activity adds another layer to the wider archaeological landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/659/"
+      }
+    ]
+  },
+  {
+    "site_id": "brunaboinne",
+    "year": 2018,
+    "title": "Cropmarks emerge",
+    "description": "Dry-season vegetation reveals traces invisible at other times.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/659/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://heritageireland.ie/ga/ailt/a-neolithic-ritual-landscape-revealed/"
+      }
+    ]
+  },
+  {
+    "site_id": "alhambra",
+    "year": 1250,
+    "title": "Nasrid fortified complex",
+    "description": "The hilltop develops into a fortified royal complex.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/314/"
+      }
+    ]
+  },
+  {
+    "site_id": "alhambra",
+    "year": 1492,
+    "title": "Change in royal context",
+    "description": "Existing palace courts and gardens enter a new period of political rule.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/314/"
+      }
+    ]
+  },
+  {
+    "site_id": "alhambra",
+    "year": 2023,
+    "title": "Archaeological intervention",
+    "description": "Investigation of garden deposits records earlier material layers.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/314/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia"
+      },
+      {
+        "label": "2023 archaeological intervention",
+        "url": "https://www.alhambra-patronato.es/notas-prensa/la-alhambra-comienza-una-nueva-intervencion-arqueologica-en-el-jardin-de-la-alamedilla"
+      }
+    ]
+  },
+  {
+    "site_id": "split",
+    "year": 300,
+    "title": "Late Roman palace",
+    "description": "A rectangular walled residence meets the Adriatic coast.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/97/"
+      }
+    ]
+  },
+  {
+    "site_id": "split",
+    "year": 1250,
+    "title": "Medieval town",
+    "description": "The older palace fabric is incorporated into medieval buildings and streets.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/97/"
+      }
+    ]
+  },
+  {
+    "site_id": "split",
+    "year": 1960,
+    "title": "Substructure investigation",
+    "description": "Cleared and excavated vaulted chambers expose the underlying architecture.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/97/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://visitsplit.com/index.php/en/529/the-cellars"
+      }
+    ]
+  },
+  {
+    "site_id": "acropolis",
+    "year": -447,
+    "title": "Classical construction",
+    "description": "Colonnaded architecture takes shape on the rocky plateau.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/404/"
+      }
+    ]
+  },
+  {
+    "site_id": "acropolis",
+    "year": 1687,
+    "title": "Damaged monument",
+    "description": "The Parthenon suffers major destruction during a later conflict.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/404/"
+      }
+    ]
+  },
+  {
+    "site_id": "acropolis",
+    "year": 1975,
+    "title": "Modern conservation",
+    "description": "Systematic conservation begins on the surviving ancient fabric.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/404/"
+      }
+    ]
+  },
+  {
+    "site_id": "butrint",
+    "year": -400,
+    "title": "Greek-influenced settlement",
+    "description": "A settlement develops on the hill beside the water.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/570/"
+      }
+    ]
+  },
+  {
+    "site_id": "butrint",
+    "year": 200,
+    "title": "Roman urban phase",
+    "description": "Public architecture and infrastructure enlarge the settlement.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/570/"
+      }
+    ]
+  },
+  {
+    "site_id": "butrint",
+    "year": 1994,
+    "title": "Renewed archaeological research",
+    "description": "Joint archaeological fieldwork investigates the layered site.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/570/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.butrintfoundation.co.uk/about2"
+      }
+    ]
+  },
+  {
+    "site_id": "skarabrae",
+    "year": -3100,
+    "title": "Early village",
+    "description": "Stone-built domestic spaces take shape near the coast.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/514/"
+      }
+    ]
+  },
+  {
+    "site_id": "skarabrae",
+    "year": -2600,
+    "title": "Village life",
+    "description": "Passages connect rooms with durable stone furnishings.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/514/"
+      }
+    ]
+  },
+  {
+    "site_id": "skarabrae",
+    "year": 1850,
+    "title": "Storm exposes ruins",
+    "description": "A coastal storm reveals remains previously covered by sand.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical phase; not a measured reconstruction",
+    "scene_effect": "Interpretive timeportal lens; research dates are not construction dates",
+    "sources": [
+      {
+        "label": "Heritage / historical reference",
+        "url": "https://whc.unesco.org/en/list/514/"
+      },
+      {
+        "label": "Published research context",
+        "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
+      }
+    ]
   }
 ]
