@@ -5,7 +5,7 @@ from pathlib import Path
 from shutil import copyfile
 from build_share_routes import ROOT,routes
 def public_paths():
-    names={"index.html","beneath/index.html","space-weather/index.html","assets/giza-atlas-social-v3.jpg","assets/beneath-atlas-social-v2.jpg"}
+    names={"index.html","beneath/index.html","space-weather/index.html","assets/wonders-then-now-social-v1.jpg","assets/giza-atlas-social-v3.jpg","assets/beneath-atlas-social-v2.jpg"}
     for _,site,card,_ in routes():
         names.add(site["id"]+"/index.html")
         names.add("assets/"+card["image"])

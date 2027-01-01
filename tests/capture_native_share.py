@@ -122,6 +122,30 @@ with ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,direct
             expect(m_atlas.frame_locator("#legacyFrame").locator("#scrub")).to_be_visible(timeout=30000)
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             shot(mobile,f"giza-native-{width}.png");mobile.close()
+        # Home card uses the real native Timeportal renderer for each
+        # historical and present-day stage. No generated stock art.
+        catalog={p["id"]:p for p in json.loads((ROOT/"source/portals.json").read_text())}
+        home=browser.new_page(viewport={"width":1280,"height":850},device_scale_factor=1)
+        home.route("https://**",lambda route:route.abort())
+        home_tiles=[]
+        home_receipt=[]
+        for ident in ("stonehenge","petra","rome"):
+            portal=catalog[ident]
+            home.goto(base+f"index.html#site={ident}&year={portal['stages'][1]['year']}&view=portal")
+            expect(home.locator("#timeportal")).to_be_visible(timeout=15000)
+            name=home.locator("#tpTitle").text_content()
+            photos=[]
+            for i in (1,2):
+                home.locator(f'#tpStages [data-tp-stage="{i}"]').click()
+                actual=home.locator("#tpDate").text_content()
+                stage=home.locator("#tpEra").text_content()
+                img=home.locator("#tpCanvas").screenshot()
+                (OUT/f"home-{ident}-{i}.png").write_bytes(img)
+                photos.append((img,actual,portal["stages"][i]["name"]))
+                home_receipt.append({"site":name,"phase":i,"displayedYear":actual,"sourceStage":portal["stages"][i]["name"],"nativeEra":stage})
+            assert photos[0][1]!=photos[1][1] and photos[0][0]!=photos[1][0],ident
+            home_tiles.append((name,photos))
+        home.close()
         browser.close()
     server.shutdown()
 # Composition uses only captured native pixels and concise evidence/route labels.
@@ -141,8 +165,23 @@ draw.rectangle((846,84,1183,593),outline=(84,134,142),width=2)
 paste_fit(canvas,records,(851,89,327,499))
 draw.text((24,602),"Disputed interpretations remain off in this native view.",font=font(15),fill=(177,203,205))
 save_card(canvas,"beneath-atlas-social-v2.jpg")
+# Equal-width native model pairs, same historical/current-stage split for three sites.
+canvas,draw=card_base("Wonders","Travel through time · actual native historical and present-day models")
+draw.text((23,80),"THEN",font=font(16,True),fill=(235,194,124))
+draw.text((23,333),"NOW",font=font(16,True),fill=(142,216,222))
+for col,(name,photos) in enumerate(home_tiles):
+    x=22+col*392
+    for row,(img,actual,label) in enumerate(photos):
+        y=105+row*253
+        draw.rectangle((x,y,x+374,y+221),outline=(84,134,142),width=2)
+        draw.text((x+8,y+5),name+" · "+actual,font=font(15,True),fill=(232,242,238))
+        paste_fit(canvas,img,(x+6,y+29,362,162))
+        draw.text((x+8,y+197),label,font=font(14),fill=(180,204,205))
+draw.text((24,601),"Illustrative native Timeportals · historical and current-period modeled views, not surveys.",font=font(15),fill=(177,203,205))
+save_card(canvas,"wonders-then-now-social-v1.jpg")
+
 # Optional actual native timeline/underground montage, not simulated camera footage.
 if shutil.which("ffmpeg"):
     subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-framerate","1","-i",str(OUT/"motion-%02d.png"),"-vf","fps=24","-an","-c:v","libx264","-preset","fast","-crf","25","-pix_fmt","yuv420p","-movflags","+faststart","-y",str(OUT/"giza-native-timeline.mp4")],check=True)
-(OUT/"capture-receipt.json").write_text(json.dumps({"renderer":renderer,"initialYear":year,"timeline":years,"beneath":{"site":"giza","view":"orbit","disputed":False},"images":["giza-atlas-social-v3.jpg","beneath-atlas-social-v2.jpg"],"interpretation":"Actual native interface captures; not a survey or independent archaeological proof."},indent=2)+"\n")
+(OUT/"capture-receipt.json").write_text(json.dumps({"renderer":renderer,"initialYear":year,"timeline":years,"beneath":{"site":"giza","view":"orbit","disputed":False},"homeComparisons":home_receipt,"images":["wonders-then-now-social-v1.jpg","giza-atlas-social-v3.jpg","beneath-atlas-social-v2.jpg"],"interpretation":"Actual native interface captures; not a survey or independent archaeological proof."},indent=2)+"\n")
 print("Native captures, actual time transitions, and 320/390 route sizing PASS:",renderer)

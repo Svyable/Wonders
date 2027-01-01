@@ -49,7 +49,7 @@ def main():
     args=ap.parse_args();root=Path(args.root)
     require(not(args.live and args.metadata_only),"live mode requires actual assets")
     selected={r["id"]:r for r in CONFIG["sites"]}
-    route_cards=[("",selected["giza"]["image"]),("beneath/","beneath-atlas-social-v2.jpg")]
+    route_cards=[("","wonders-then-now-social-v1.jpg"),("beneath/","beneath-atlas-social-v2.jpg")]
     route_cards.extend((key+"/",r["image"]) for key,r in selected.items())
     used_assets=set()
     for route,asset in route_cards:
