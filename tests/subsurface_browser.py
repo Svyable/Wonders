@@ -231,4 +231,73 @@ with sync_playwright() as p:
         assert not errors,(width,errors)
         page.close()
         print(width,"BENEATH browser interactions passed")
+
+    # Separate new direct-entry tests at small phone, phone and desktop widths.
+    for width,height in [(320,740),(390,844),(1280,900)]:
+        page=browser.new_page(viewport={"width":width,"height":height})
+        errors=[]
+        page.on("pageerror",lambda err: errors.append(str(err)))
+        page.route("https://*",lambda route:route.abort())
+        url=(ROOT/"beneath/index.html").as_uri()
+        page.goto(url+"?feature=bigvoid")
+        assert page.locator("#site").input_value()=="giza"
+        assert page.locator("#view").input_value()=="bigvoid"
+        assert page.locator("#bigVoidPanel").is_visible()
+        assert page.locator("#records button[aria-pressed=true]").inner_text().startswith("ScanPyramids Big Void")
+        assert page.locator("#bigVoidSvg [data-detector]").count()==3
+        assert page.locator("#bigVoidSvg [data-hypothesis='signal'] rect").count()==0
+        page.check("input[name='bigVoidGeometry'][value='horizontal']")
+        assert page.locator("#bigVoidSvg [data-hypothesis='horizontal'] rect").count()==1
+        page.check("input[name='bigVoidGeometry'][value='inclined']")
+        assert page.locator("#bigVoidSvg [data-hypothesis='inclined'] rect").get_attribute("transform")
+        page.check("input[name='bigVoidGeometry'][value='multiple']")
+        assert page.locator("#bigVoidSvg [data-hypothesis='multiple'] rect").count()==3
+        page.uncheck("#bigVoid-cea")
+        assert page.locator("#bigVoidSvg [data-detector]").count()==2
+        assert "evidence is unchanged" in page.locator("#bigVoidDetectorReadout").inner_text()
+        assert "not vertical altitude" in page.locator("#bigVoidPanel").inner_text()
+        assert "2026" in page.locator("#bigVoidPanel").inner_text()
+        assert page.locator("#bigVoidPanel a.bv-action").get_attribute("href").endswith("?site=giza&feature=bigvoid&view=bigvoid")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"),width
+        page.select_option("#eraMode","ancient")
+        assert page.locator("#eraOut").inner_text()=="c. 2000 BCE"
+        assert page.locator("#records button").count()==3
+        assert "North Face Corridor" in page.locator("#records").inner_text()
+        assert "Osiris Shaft" in page.locator("#records").inner_text()
+        assert "construction-era inference" in page.locator("#bigVoidPanel").inner_text().lower()
+        def set_year(value):
+            page.locator("#year").evaluate("(e,v)=>{e.value=String(v);e.dispatchEvent(new Event('input',{bubbles:true}))}",value)
+        set_year(2016)
+        assert "unavailable" in page.locator("#bigVoidPanel").inner_text()
+        assert page.locator("#records button").count()==1
+        set_year(2026)
+        page.select_option("#view","section")
+        page.locator("#records button").filter(has_text="Osiris Shaft").click()
+        assert "modern surveyed depth" in page.locator("#detail").inner_text()
+        assert page.locator("#section [data-id='osiris']").count()==0
+        page.check("#disputed")
+        assert page.locator("#warning").is_visible()
+        assert page.locator("#records button").count()==3
+        page.check("#eraScenario")
+        assert page.locator("#records button").count()==6
+        page.select_option("#view","sar")
+        assert page.locator("#sarPanel").is_visible()
+        assert "Space-based geoarchaeology" in page.locator("#sarPanel").inner_text()
+        assert "no independently established underground geometry" in page.locator("#sarPanel").inner_text()
+        assert not page.locator("#sarBlueprintToggle").is_checked()
+        assert page.locator("#sarBlueprint [data-claim-shaft]").count()==0
+        page.check("#sarBlueprintToggle")
+        assert page.locator("#sarBlueprint [data-claim-shaft]").count()==8
+        assert "648 m" in page.locator("#sarBlueprint").inner_text()
+        assert "Age not determined" in page.locator("#sarBlueprint").inner_text()
+        assert page.locator("#warning").is_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"),width
+        page.uncheck("#eraScenario")
+        assert page.locator("#sarBlueprint").count()==0
+        page.goto(url+"?site=hawara&feature=bigvoid")
+        assert page.locator("#site").input_value()=="hawara"
+        assert page.locator("#view").input_value()=="section"
+        assert not errors,(width,errors)
+        page.close()
+        print(width,"Big Void, dual clocks and disputed SAR blueprint passed")
     browser.close()

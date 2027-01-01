@@ -3457,5 +3457,156 @@
         }
       ]
     }
-  ]
+  ],
+  "bigVoidObservatory": {
+    "feature": "bigvoid",
+    "source": "bigvoid",
+    "paperUrl": "https://arxiv.org/abs/1711.01576",
+    "reportYear": 2017,
+    "classification": "detected; geometry unlocated",
+    "metrics": [
+      {
+        "value": "≥30 m",
+        "label": "Estimated length",
+        "note": "Lower bound, not depth."
+      },
+      {
+        "value": "40–50 m",
+        "label": "From Queen’s Chamber floor",
+        "note": "Reported distance to centre; not vertical altitude or ground depth."
+      },
+      {
+        "value": "21 m",
+        "label": "Detector elevation",
+        "note": "Queen’s Chamber detector positions above ground; not void elevation."
+      },
+      {
+        "value": "Comparable",
+        "label": "Cross-section",
+        "note": "Reported comparison with Grand Gallery; no dimensioned cross-section supplied here."
+      }
+    ],
+    "detectors": [
+      {
+        "id": "nagoya",
+        "name": "Nagoya · Nuclear emulsion",
+        "position": "Queen’s Chamber and adjacent niche",
+        "detail": "Two observation positions supported triangulation of the muon excess.",
+        "color": "#80d5ff"
+      },
+      {
+        "id": "kek",
+        "name": "KEK · Scintillator hodoscopes",
+        "position": "Queen’s Chamber",
+        "detail": "An independent instrument and analysis reproduced the excess after accounting for known structures.",
+        "color": "#72dfb4"
+      },
+      {
+        "id": "cea",
+        "name": "CEA · Gas telescopes",
+        "position": "Outside the north face",
+        "detail": "An independent exterior perspective confirmed the anomalous signal.",
+        "color": "#e7abf1"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "signal",
+        "label": "Detected signal only",
+        "detail": "Anomalous low-density region above the Grand Gallery. No measured interior boundary is drawn."
+      },
+      {
+        "id": "horizontal",
+        "label": "Horizontal possibility",
+        "detail": "One possible level arrangement; no surveyed dimensions, orientation or entrance implied."
+      },
+      {
+        "id": "inclined",
+        "label": "Inclined possibility",
+        "detail": "One possible sloping arrangement; the angle shown is arbitrary."
+      },
+      {
+        "id": "multiple",
+        "label": "Multiple adjacent structures",
+        "detail": "A possible grouping rather than one continuous cavity. Number, spacing and connections not established."
+      }
+    ],
+    "context": [
+      {
+        "kind": "Research lead",
+        "date": "2026-01-31",
+        "year": 2026,
+        "title": "Shaun Whitehead — Back into the Pyramid",
+        "url": "https://creationeer.co.uk/scoutek-ltd/back-into-the-pyramid/",
+        "text": "The exploration engineer describes methods and possible investigation of the Big Void, with results to be peer-reviewed before publication. No newly confirmed discovery reported."
+      },
+      {
+        "kind": "Secondary context",
+        "title": "Francis Mobberley — Scientists Found Something Strange Inside the Great Pyramid",
+        "url": "https://youtu.be/JTGwYD_1518",
+        "text": "Viewer-supplied link; video not independently inspected here. It is not used as scientific evidence.",
+        "currentContext": true
+      }
+    ],
+    "registration": null,
+    "rawScans": false,
+    "geometry": "illustrative-only"
+  },
+  "architecturalChronology": {
+    "scope": "Giza chronology pilot; missing records have unknown construction ages. No feature coordinates added.",
+    "entries": {
+      "bigvoid": {
+        "status": "inferred",
+        "earliestBce": 2509,
+        "latestBce": 2483,
+        "sources": [
+          "bigvoid"
+        ],
+        "note": "Khufu reign chronology quoted in Morishima et al. The void is plausibly construction-era; age and purpose were not independently established."
+      },
+      "nfc": {
+        "status": "inferred",
+        "earliestBce": 2509,
+        "latestBce": 2483,
+        "sources": [
+          "bigvoid",
+          "nfc"
+        ],
+        "note": "Khufu-era chronology and North Face Chevron architectural context; the corridor is inspected, but its exact construction date is not directly established."
+      },
+      "osiris": {
+        "status": "inferred",
+        "earliestBce": 2323,
+        "latestBce": 2150,
+        "sources": [
+          "osiris"
+        ],
+        "chronologyUrl": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+        "note": "Hawass 2007, p390: earliest Sixth Dynasty pottery suggests an initial cut; later reuse and 26th-Dynasty burial contents are not represented as present in 2000 BCE. Modern surveyed depth is not an ancient-phase shape. The shallow causeway tunnel does not establish an interconnecting Sphinx–pyramid network.",
+        "partial": true
+      }
+    }
+  },
+  "sarInterpretation": {
+    "method": "Space-based geoarchaeology • satellite SAR observation",
+    "classification": "disputed interpretation; no independently established underground geometry",
+    "rawScans": false,
+    "registration": null,
+    "year": 2025,
+    "reportedCount": 8,
+    "reportedDepthM": 648,
+    "paperSource": "sar",
+    "retractionSource": "retraction",
+    "reportSources": [
+      "khafre",
+      "afp"
+    ],
+    "presentation": {
+      "title": "Khafre Project abstract and 2025 presentation gallery",
+      "url": "https://opusmagnum.org/khafre-project-gallery/",
+      "status": "proponent presentation archive, not peer-reviewed data"
+    },
+    "availability": "2022 Khufu paper acknowledges ASI satellite radar data; data availability given as not applicable. No original SAR or processed volume has been acquired or embedded here.",
+    "note": "Satellite SAR observations concern radar signals; the proposed underground geometry is derived interpretation, not direct volumetric measurement. This is not LiDAR. The Khufu paper was retracted in 2026; the separate Khafre claim has not been independently established."
+  }
 }

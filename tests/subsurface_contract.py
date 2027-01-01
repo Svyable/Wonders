@@ -110,3 +110,28 @@ with tempfile.TemporaryDirectory() as tmp:
         raise AssertionError("overwrite accepted")
     except FileExistsError: pass
 print("Offline acquisition checksum and failure-cleanup tests passed")
+
+# Round 12: separate observation, construction and claims metadata.
+bv=data["bigVoidObservatory"]
+assert bv["feature"]=="bigvoid" and bv["source"]=="bigvoid" and bv["reportYear"]==2017
+assert bv["registration"] is None and bv["rawScans"] is False and bv["geometry"]=="illustrative-only"
+assert features["bigvoid"]["geometry"]=="unlocated" and features["bigvoid"]["depth"] is None
+assert features["bigvoid"]["evidence"]=="detected"
+assert [d["id"] for d in bv["detectors"]]==["nagoya","kek","cea"]
+assert [h["id"] for h in bv["hypotheses"]]==["signal","horizontal","inclined","multiple"]
+assert [m["value"] for m in bv["metrics"]]==["≥30 m","40–50 m","21 m","Comparable"]
+assert "not vertical altitude or ground depth" in bv["metrics"][1]["note"]
+assert all(c["url"].startswith("https://") for c in bv["context"])
+chron=data["architecturalChronology"]["entries"]
+assert set(chron)=={"bigvoid","nfc","osiris"}
+assert all(e["status"]=="inferred" and e["earliestBce"]>=e["latestBce"]>0 for e in chron.values())
+assert all(x in sources for e in chron.values() for x in e["sources"])
+assert chron["osiris"]["partial"] is True
+assert "khafre-shafts" not in chron and "sar-khufu" not in chron
+sar=data["sarInterpretation"]
+assert sar["rawScans"] is False and sar["registration"] is None
+assert sar["reportedCount"]==8 and sar["reportedDepthM"]==648
+assert sar["paperSource"]=="sar" and sar["retractionSource"]=="retraction"
+assert sources["sar"]["status"]=="retracted" and features["khafre-shafts"]["evidence"]=="disputed"
+assert "not LiDAR" in sar["note"] and "No original SAR" in sar["availability"]
+print("Big Void observations, independent chronology and disputed SAR provenance contract passed")
