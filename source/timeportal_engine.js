@@ -74,7 +74,7 @@ function openPortal(id,requestedYear=null){const p=PORTAL_MAP.get(id),s=siteMap.
  focusSite(id,true);tpSyncLink();tpUpdateUI();tpResize();tpDraw();if(!tp.raf)tp.raf=requestAnimationFrame(tpLoop);document.getElementById('tpClose').focus({preventScroll:true});tpNode.querySelector('.tp-grid').scrollTop=0;
 }
 function tpSyncLink(){if(!tp.id)return;try{history.replaceState(null,'',`#site=${encodeURIComponent(tp.id)}&year=${Math.round(tpCurrentYear())}&view=portal`)}catch{}}
-function closePortal(){tp.playing=false;tpNode.classList.remove('open');tpNode.setAttribute('aria-hidden','true');if(tp.id){setYear(tpClamp(Math.round(tpCurrentYear()),-10000,2026))}tp.id=null;tp.pointers.clear()}
+function closePortal(){tp.playing=false;tpNode.classList.remove('open');tpNode.setAttribute('aria-hidden','true');if(tp.id){setYear(tpClamp(Math.round(tpCurrentYear()),-50000,2026))}tp.id=null;tp.pointers.clear()}
 document.getElementById('tpClose').onclick=closePortal;
 document.getElementById('tpRange').oninput=e=>{tp.playing=false;tp.p=Number(e.target.value)/500;tpSyncLink();tpUpdateUI();tpDraw()};
 document.getElementById('tpStages').onclick=e=>{let b=e.target.closest('[data-tp-stage]');if(!b)return;tp.playing=false;tp.p=Number(b.dataset.tpStage);tpSyncLink();tpUpdateUI();tpDraw()};

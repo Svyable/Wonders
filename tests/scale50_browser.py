@@ -73,6 +73,13 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
             page.goto(base+'?deep_link=1#site=sahure&year=2026&view=portal')
             expect(page.locator('#tpTitle')).to_have_text(site_map['sahure']['name'])
             expect(page.locator('#tpDate')).to_have_text('2026 CE')
+            page.locator('#tpClose').click()
+            page.goto(base+'?deep_link=1#site=kakadu&year=-48000&view=portal')
+            expect(page.locator('#tpTitle')).to_have_text(site_map['kakadu']['name'])
+            expect(page.locator('#tpDate')).to_have_text('c. 48,000 BCE')
+            expect(page.locator('#tpClockClass')).to_contain_text('Historical occupation')
+            page.locator('#tpClose').click()
+            expect(page.locator('#timeSlider')).to_have_value('-48000')
             assert not errors,errors
             page.close()
             print(f'{w}px actual atlas catalog/clock/deep-link controls PASS',flush=True)

@@ -2097,5 +2097,3015 @@
       "observationClass": "documented",
       "interpretationClass": "interpretive"
     }
+  },
+  {
+    "id": "headsmash",
+    "name": "Head-Smashed-In Buffalo Jump",
+    "place": "Alberta",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 49.708406,
+    "lon": -113.652053,
+    "date": "c. 4000 BCE",
+    "start": -4000,
+    "era": "Northern Plains Indigenous heritage",
+    "focus": "Cliff, plains and archaeological layers",
+    "desc": "Deep animal-bone deposits evidence a long history of Indigenous land use.",
+    "tags": [
+      "plains",
+      "stratigraphy",
+      "Indigenous heritage"
+    ],
+    "source": "https://whc.unesco.org/en/list/158/",
+    "fact": "Cliff, plains and archaeological layers.",
+    "status": "preview",
+    "aliases": [
+      "Head-Smashed-In Buffalo Jump"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Archaeological deposits and layered bones preserve evidence of activity; living Plains traditions are not archaeological discoveries.",
+      "interpretation": "Illustrative procedural scene only; Open prairie plateau, cliff profile and abstract sediment layers; no hunting reenactment. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "158bis property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/158/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/158/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=22"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.headsmashedin.ca/?lang=en"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          49,
+          42,
+          30.26
+        ],
+        "lon": [
+          -113,
+          39,
+          7.39
+        ]
+      }
+    }
+  },
+  {
+    "id": "aisinaipi",
+    "name": "Writing-on-Stone / Áísínai’pi",
+    "place": "Alberta",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 49.075,
+    "lon": -111.633331,
+    "date": "c. 2000 BCE",
+    "start": -2000,
+    "era": "Blackfoot sacred landscape",
+    "focus": "Sandstone hoodoos and living heritage",
+    "desc": "The Milk River landscape preserves rock art and enduring Blackfoot cultural connections.",
+    "tags": [
+      "sandstone",
+      "rock art",
+      "living heritage"
+    ],
+    "source": "https://whc.unesco.org/en/list/1597/",
+    "fact": "Sandstone hoodoos and living heritage.",
+    "status": "preview",
+    "aliases": [
+      "Writing-on-Stone / Áísínai'pi"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Alberta Parks documents rock-art conservation; use only publicly published visitor-property reference, no glyph coordinates or sacred designs.",
+      "interpretation": "Illustrative procedural scene only; Abstract eroded sandstone pillars and broad river bend; no copied sacred symbols. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "1597-001 public property reference only; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1597/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1597/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/park-research-management/rock-art-preservation/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          49,
+          4,
+          30
+        ],
+        "lon": [
+          -111,
+          37,
+          59.99
+        ]
+      }
+    }
+  },
+  {
+    "id": "chaco",
+    "name": "Chaco Canyon",
+    "place": "New Mexico",
+    "country": "United States",
+    "region": "North America",
+    "lat": 36.063778,
+    "lon": -107.970833,
+    "date": "c. 850 CE",
+    "start": 850,
+    "era": "Ancestral Pueblo",
+    "focus": "Great houses and masonry",
+    "desc": "Monumental buildings and linked sites mark an important Ancestral Pueblo center.",
+    "tags": [
+      "masonry",
+      "great houses",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/353/",
+    "fact": "Great houses and masonry.",
+    "status": "preview",
+    "aliases": [
+      "Chaco Canyon"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "NPS archaeological collections preserve excavated material and documentation; no new discovery attributed.",
+      "interpretation": "Illustrative procedural scene only; Curved great-house facade, rectangular room blocks and circular kivas; schematic plan only. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "353-001 national historical park component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/353/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/353/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.nps.gov/chcu/learn/historyculture/archeological-collection.htm"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.nps.gov/chcu/planyourvisit/pueblo-bonito.htm"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          36,
+          3,
+          49.6
+        ],
+        "lon": [
+          -107,
+          58,
+          15
+        ]
+      }
+    }
+  },
+  {
+    "id": "povertypoint",
+    "name": "Poverty Point",
+    "place": "Louisiana",
+    "country": "United States",
+    "region": "North America",
+    "lat": 32.636944,
+    "lon": -91.406389,
+    "date": "c. 1750 BCE",
+    "start": -1750,
+    "era": "Late Archaic North America",
+    "focus": "Concentric ridges and mounds",
+    "desc": "An earthen complex was built by hunter, fisher and gatherer communities.",
+    "tags": [
+      "earthworks",
+      "ridges",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/1435/",
+    "fact": "Concentric ridges and mounds.",
+    "status": "preview",
+    "aliases": [
+      "Poverty Point"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Archaeological investigation of earthen forms and material remains; dated period 3700–3100 BP (BP uses 1950 convention).",
+      "interpretation": "Illustrative procedural scene only; Six semi-elliptical ridges around a plaza and elevated mound; no measured contour. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "1435 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1435/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1435/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.nps.gov/articles/povertypoint.htm"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          32,
+          38,
+          13
+        ],
+        "lon": [
+          -91,
+          24,
+          23
+        ]
+      }
+    }
+  },
+  {
+    "id": "montealban",
+    "name": "Monte Albán",
+    "place": "Oaxaca",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 17.046323,
+    "lon": -96.768133,
+    "date": "c. 500 BCE",
+    "start": -500,
+    "era": "Zapotec and later Mixtec",
+    "focus": "Mountain summit and terraces",
+    "desc": "Monumental platforms transform the summit above Oaxaca.",
+    "tags": [
+      "mountain",
+      "terraces",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/415/",
+    "fact": "Mountain summit and terraces.",
+    "status": "preview",
+    "aliases": [
+      "Monte Albán"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Oaxaca state archive records Alfonso Caso’s archaeological work; no claim of initial local discovery.",
+      "interpretation": "Illustrative procedural scene only; High mountain plateau, quadrangular plaza, stepped platforms and terraced slopes. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "415-002 archaeological component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/415/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/415/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.oaxaca.gob.mx/ageo/el-arqueologo-alfonso-caso-y-su-informe-con-relacion-a-los-trabajos-en-monte-alban/"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://lugares.inah.gob.mx/en/node/5597"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          17,
+          2,
+          46.763
+        ],
+        "lon": [
+          -96,
+          46,
+          5.279
+        ]
+      }
+    }
+  },
+  {
+    "id": "uxmal",
+    "name": "Uxmal",
+    "place": "Yucatán",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 20.361667,
+    "lon": -89.770278,
+    "date": "c. 700 CE",
+    "start": 700,
+    "era": "Late Classic Maya",
+    "focus": "Rounded pyramid and decorated courts",
+    "desc": "Puuc architecture joins elaborate masonry with carefully arranged civic spaces.",
+    "tags": [
+      "maya",
+      "puuc",
+      "temples"
+    ],
+    "source": "https://whc.unesco.org/en/list/791/",
+    "fact": "Rounded pyramid and decorated courts.",
+    "status": "preview",
+    "aliases": [
+      "Uxmal"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "INAH documents archaeological property and buildings; ancient date range c.700–1000 CE, no survey data imported.",
+      "interpretation": "Illustrative procedural scene only; Rounded stepped pyramid silhouette, quadrangle buildings and abstract patterned bands, no copied motifs. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "791-001 Uxmal component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/791/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/791/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.inah.gob.mx//zonas/110-zona-arqueologica-de-uxmal"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          20,
+          21,
+          42
+        ],
+        "lon": [
+          -89,
+          46,
+          13
+        ]
+      }
+    }
+  },
+  {
+    "id": "joyaceren",
+    "name": "Joya de Cerén",
+    "place": "La Libertad",
+    "country": "El Salvador",
+    "region": "North America",
+    "lat": 13.8275,
+    "lon": -89.369167,
+    "date": "c. 550 CE",
+    "start": 550,
+    "era": "Pre-Hispanic farming community",
+    "focus": "Village and volcanic burial",
+    "desc": "Volcanic deposits preserved everyday farming structures.",
+    "tags": [
+      "volcanic",
+      "village",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/675/",
+    "fact": "Village and volcanic burial.",
+    "status": "preview",
+    "aliases": [
+      "Joya de Cerén"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO reports accidental exposure in 1976 during construction and renewed excavation in 1989.",
+      "interpretation": "Illustrative procedural scene only; Low earthen rooms, crop plots and an abstract ash layer cutaway; no exact roof forms. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "675 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/675/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/675/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://whc.unesco.org/en/activities/751/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          13,
+          49,
+          39
+        ],
+        "lon": [
+          -89,
+          22,
+          9
+        ]
+      }
+    }
+  },
+  {
+    "id": "quirigua",
+    "name": "Quiriguá",
+    "place": "Izabal",
+    "country": "Guatemala",
+    "region": "North America",
+    "lat": 15.27059,
+    "lon": -89.04025,
+    "date": "c. 200 CE",
+    "start": 200,
+    "era": "Classic Maya",
+    "focus": "Carved stelae and plaza",
+    "desc": "Monolithic inscriptions record important episodes of Classic Maya dynastic history.",
+    "tags": [
+      "maya",
+      "stelae",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/149/",
+    "fact": "Carved stelae and plaza.",
+    "status": "preview",
+    "aliases": [
+      "Quiriguá"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Guatemalan cultural authority documents the archaeological park and monuments; no precise excavation dates or scan claims.",
+      "interpretation": "Illustrative procedural scene only; Open lowland plaza and upright non-inscribed stone monolith silhouettes. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "149 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/149/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/149/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://culturaguate.gob.gt/parque-arqueologico-quirigua/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          15,
+          16,
+          14.124
+        ],
+        "lon": [
+          -89,
+          2,
+          24.9
+        ]
+      }
+    }
+  },
+  {
+    "id": "sanagustin",
+    "name": "San Agustín",
+    "place": "Huila",
+    "country": "Colombia",
+    "region": "South America",
+    "lat": 1.887475,
+    "lon": -76.297726,
+    "date": "c. 100 CE",
+    "start": 100,
+    "era": "Northern Andean archaeological culture",
+    "focus": "Stone sculpture and burial mounds",
+    "desc": "Stone monuments and funerary landscapes preserve ancient regional artistic traditions.",
+    "tags": [
+      "stone",
+      "mounds",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/744/",
+    "fact": "Stone sculpture and burial mounds.",
+    "status": "preview",
+    "aliases": [
+      "San Agustín"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "ICANH documents preventive conservation; no exact individual monument dating asserted.",
+      "interpretation": "Illustrative procedural scene only; Highland mounds and abstract upright stone forms; avoid copying sacred statues. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "744-001 park component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/744/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.icanh.gov.co/centros-regionales-icanh/grupo-de-patrimonio-en-los-parques-arqueologicos/conservacion-en-parques-arqueologicos/programa-de-conservacion-preventiva-parque-arqueologico-san-agustin-y-su-area-de-influencia"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          1,
+          53,
+          14.91
+        ],
+        "lon": [
+          -76,
+          17,
+          51.814
+        ]
+      }
+    }
+  },
+  {
+    "id": "chanchan",
+    "name": "Chan Chan",
+    "place": "La Libertad",
+    "country": "Peru",
+    "region": "South America",
+    "lat": -8.107836,
+    "lon": -79.074737,
+    "date": "c. 1000 CE",
+    "start": 1000,
+    "era": "Chimú",
+    "focus": "Adobe enclosures and courts",
+    "desc": "A large adobe capital organized space into walled compounds.",
+    "tags": [
+      "adobe",
+      "courts",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/366/",
+    "fact": "Adobe enclosures and courts.",
+    "status": "preview",
+    "aliases": [
+      "Chan Chan"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Peruvian Ministry of Culture reports planned research and conservation in Gran Chimú complex; not evidence of new discovery.",
+      "interpretation": "Illustrative procedural scene only; Adobe-walled orthogonal compounds, corridors and stylized friezes; no detailed plan. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "366 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/366/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/366/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.gob.pe/institucion/ddclalibertad/noticias/1390660-ministerio-de-cultura-invertira-cerca-de-s-2-millones-en-investigacion-y-conservacion-del-conjunto-amurallado-gran-chimu"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          -8,
+          6,
+          28.21
+        ],
+        "lon": [
+          -79,
+          4,
+          29.053
+        ]
+      }
+    }
+  },
+  {
+    "id": "chavin",
+    "name": "Chavín de Huántar",
+    "place": "Ancash",
+    "country": "Peru",
+    "region": "South America",
+    "lat": -9.592773,
+    "lon": -77.178454,
+    "date": "c. 1500 BCE",
+    "start": -1500,
+    "era": "Early Horizon Andes",
+    "focus": "Stone terraces and galleries",
+    "desc": "A highland ceremonial center integrated plazas, masonry structures and galleries.",
+    "tags": [
+      "andes",
+      "galleries",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/330/",
+    "fact": "Stone terraces and galleries.",
+    "status": "preview",
+    "aliases": [
+      "Chavín de Huántar"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Stanford archaeological project documents investigations of Chavín; no underground survey geometry imported.",
+      "interpretation": "Illustrative procedural scene only; Terraced stone platform, sunken rectangular square and schematic closed gallery indication, no entrance map. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "330 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/330/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/330/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www-leland.stanford.edu/~johnrick/chavin_wrap/chavin/project.html"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          -9,
+          35,
+          33.981
+        ],
+        "lon": [
+          -77,
+          10,
+          42.433
+        ]
+      }
+    }
+  },
+  {
+    "id": "serracapivara",
+    "name": "Serra da Capivara",
+    "place": "Piauí",
+    "country": "Brazil",
+    "region": "South America",
+    "lat": -8.718634,
+    "lon": -42.652436,
+    "date": "c. 10000 BCE",
+    "start": -10000,
+    "era": "Prehistoric rock-art landscapes",
+    "focus": "Sandstone escarpments and rock shelters",
+    "desc": "Extensive rock art and archaeological deposits document ancient occupation.",
+    "tags": [
+      "rock art",
+      "shelters",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/606/",
+    "fact": "Sandstone escarpments and rock shelters.",
+    "status": "preview",
+    "aliases": [
+      "Serra da Capivara"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "IPHAN and UNESCO document archaeological deposits and rock art; very early occupation claims remain debated, no exact rock-art age inferred.",
+      "interpretation": "Illustrative procedural scene only; Layered sandstone cliffs, shelter-like recesses and neutral pigment colors without copied motifs. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "606 national park reference, no shelter coordinates; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/606/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/606/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://portal.iphan.gov.br/uploads/ckfinder/arquivos/Declara%C3%A7%C3%A3o%20retrospectiva%20Capivara%20RSOUV.pdf#page=1"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          -8,
+          43,
+          7.082
+        ],
+        "lon": [
+          -42,
+          39,
+          8.77
+        ]
+      }
+    }
+  },
+  {
+    "id": "cuevamanos",
+    "name": "Cueva de las Manos",
+    "place": "Santa Cruz",
+    "country": "Argentina",
+    "region": "South America",
+    "lat": -47.15,
+    "lon": -70.666667,
+    "date": "c. 11000 BCE",
+    "start": -11000,
+    "era": "Prehistoric Patagonia",
+    "focus": "Rock-art canyon",
+    "desc": "Painted and stencilled rock surfaces preserve traces of ancient communities.",
+    "tags": [
+      "rock art",
+      "canyon",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/936/",
+    "fact": "Rock-art canyon.",
+    "status": "preview",
+    "aliases": [
+      "Cueva de las Manos"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "INAPL documents conservation and management; UNESCO broad age range, dates not a single painting.",
+      "interpretation": "Illustrative procedural scene only; Deep canyon and overhanging rock layers, no copied hand stencils or sacred imagery. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "936 property; DMS S47°8′60″ normalizes to 47°9′00″; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/936/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/936/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://inapl.cultura.gob.ar/noticia/conservacion-y-gestion-sostenible-del-patrimonio-cultural-cueva-de-las-manos-10000-anos-de-historia-en-la-patagonia/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          -47,
+          9,
+          0
+        ],
+        "lon": [
+          -70,
+          40,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "id": "ggantija",
+    "name": "Ġgantija Temples",
+    "place": "Gozo",
+    "country": "Malta",
+    "region": "Europe",
+    "lat": 36.049031,
+    "lon": 14.267753,
+    "date": "c. 3600 BCE",
+    "start": -3600,
+    "era": "Neolithic Malta",
+    "focus": "Megalithic lobed chambers",
+    "desc": "Large stone megalithic structures form distinctive curving temple chambers.",
+    "tags": [
+      "megaliths",
+      "temple",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/132/",
+    "fact": "Megalithic lobed chambers.",
+    "status": "preview",
+    "aliases": [
+      "Ġgantija Temples"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Heritage Malta documents the temple property; broad Neolithic chronology c.3600–3000 BCE, not the Bronze Age wording in older UNESCO summary.",
+      "interpretation": "Illustrative procedural scene only; Paired low lobed temple plans with massive upright blocks; no roof claim. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "132ter-001 Ġgantija component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/132/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/132/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://heritagemalta.mt/explore/ggantija-archaeological-park/"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://visitgozo.com/wp-content/uploads/2024/03/XAGHRA_ENGLISH_NM.pdf#page=16"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          36,
+          2,
+          56.51
+        ],
+        "lon": [
+          14,
+          16,
+          3.91
+        ]
+      }
+    }
+  },
+  {
+    "id": "mycenae",
+    "name": "Mycenae",
+    "place": "Argolis",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.733333,
+    "lon": 22.75,
+    "date": "c. 1500 BCE",
+    "start": -1500,
+    "era": "Late Bronze Age Greece",
+    "focus": "Cyclopean walls and vaulted tombs",
+    "desc": "A fortified Bronze Age center retains monumental masonry and burial architecture.",
+    "tags": [
+      "bronze age",
+      "walls",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/941/",
+    "fact": "Cyclopean walls and vaulted tombs.",
+    "status": "preview",
+    "aliases": [
+      "Mycenae"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Greek cultural authority’s site guide; excavation chronology and archaeological evidence, no reconstructed interior.",
+      "interpretation": "Illustrative procedural scene only; Hilltop massive walls and closed corbel-vault mound form; no measured tomb route. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "941-001 Mycenae component; N37°43′60″ normalized; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/941/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/941/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.argolisculture.gr/media/1577/mycenae.pdf#page=7"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          37,
+          44,
+          0
+        ],
+        "lon": [
+          22,
+          45,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "id": "delphi",
+    "name": "Delphi",
+    "place": "Phocis",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 38.48149,
+    "lon": 22.49617,
+    "date": "c. 800 BCE",
+    "start": -800,
+    "era": "Ancient Greek sanctuary",
+    "focus": "Mountain terraces and theatre",
+    "desc": "Sanctuary buildings ascend the Parnassus slope.",
+    "tags": [
+      "temple",
+      "terraces",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/393/",
+    "fact": "Mountain terraces and theatre.",
+    "status": "preview",
+    "aliases": [
+      "Delphi"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Official Delphi museum describes excavation history, including the French School’s Great Excavation from 1892.",
+      "interpretation": "Illustrative procedural scene only; Steep mountain terraces, colonnaded temple and semicircular theatre. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "393 property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/393/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/393/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://delphi.culture.gr/archaelogical-site/excavations/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          38,
+          28,
+          53.364
+        ],
+        "lon": [
+          22,
+          29,
+          46.212
+        ]
+      }
+    }
+  },
+  {
+    "id": "aquileia",
+    "name": "Aquileia",
+    "place": "Friuli-Venezia Giulia",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.768333,
+    "lon": 13.3675,
+    "date": "c. 181 BCE",
+    "start": -181,
+    "era": "Roman and early medieval",
+    "focus": "Basilica and buried urban fabric",
+    "desc": "An ancient Roman city and later basilica preserve layered urban history.",
+    "tags": [
+      "roman",
+      "basilica",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/825/",
+    "fact": "Basilica and buried urban fabric.",
+    "status": "preview",
+    "aliases": [
+      "Aquileia"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Official archaeological foundation documents excavated remains and publicly accessible heritage; much ancient fabric remains unexcavated.",
+      "interpretation": "Illustrative procedural scene only; Low ancient street and column outlines with later basilica tower and abstract mosaic grid. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "825quater property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/825/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/825/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.fondazioneaquileia.it/en/visit-aquileia"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.fondazioneaquileia.it/en/must-see/basilica"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          45,
+          46,
+          6
+        ],
+        "lon": [
+          13,
+          22,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "cerveteri",
+    "name": "Cerveteri Banditaccia",
+    "place": "Lazio",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 42.006833,
+    "lon": 12.101889,
+    "date": "c. 800 BCE",
+    "start": -800,
+    "era": "Etruscan",
+    "focus": "Tumulus necropolis",
+    "desc": "Rock-cut funerary architecture preserves the layout of an Etruscan necropolis.",
+    "tags": [
+      "etruscan",
+      "tumuli",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/1158/",
+    "fact": "Tumulus necropolis.",
+    "status": "preview",
+    "aliases": [
+      "Cerveteri Banditaccia"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Italian archaeological authority documents funerary structures; public monument schematic only, no access or grave coordinates.",
+      "interpretation": "Illustrative procedural scene only; Round low tumuli and orthogonal surface lanes, no tomb interiors or access guidance. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "1158-001 Banditaccia component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1158/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1158/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://sabapviterboetruria.cultura.gov.it/cerveteri-necropoli-banditaccia-articolo/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          42,
+          0,
+          24.6
+        ],
+        "lon": [
+          12,
+          6,
+          6.8
+        ]
+      }
+    }
+  },
+  {
+    "id": "portanigra",
+    "name": "Porta Nigra, Trier",
+    "place": "Rhineland-Palatinate",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 49.759722,
+    "lon": 6.643806,
+    "date": "c. 170 CE",
+    "start": 170,
+    "era": "Roman and medieval",
+    "focus": "Massive city gate",
+    "desc": "A surviving Roman masonry gateway was adapted through later centuries.",
+    "tags": [
+      "roman",
+      "gate",
+      "urban layers"
+    ],
+    "source": "https://whc.unesco.org/en/list/367/",
+    "fact": "Massive city gate.",
+    "status": "preview",
+    "aliases": [
+      "Porta Nigra, Trier"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "City of Trier documents archaeological trial investigations near the monument; no subsurface measurements imported.",
+      "interpretation": "Illustrative procedural scene only; Two bulky towers flanking twin arched openings with stacked arcade bands. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "367-005 Porta Nigra public component; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/367/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/367/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://www.trier.de/aktuelles/nachrichten/19179.Umfeldgestaltung-Porta-Nigra-Archaeologische-Sondierungen-im-Juni-und-Juli.html"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          49,
+          45,
+          35
+        ],
+        "lon": [
+          6,
+          38,
+          37.7
+        ]
+      }
+    }
+  },
+  {
+    "id": "pontdugard",
+    "name": "Pont du Gard",
+    "place": "Occitanie",
+    "country": "France",
+    "region": "Europe",
+    "lat": 43.947222,
+    "lon": 4.535278,
+    "date": "c. 50 CE",
+    "start": 50,
+    "era": "Roman hydraulic engineering",
+    "focus": "Three-tier aqueduct",
+    "desc": "A monumental arched bridge carried a Roman water conduit across a river.",
+    "tags": [
+      "aqueduct",
+      "arches",
+      "hydraulics"
+    ],
+    "source": "https://whc.unesco.org/en/list/344/",
+    "fact": "Three-tier aqueduct.",
+    "status": "preview",
+    "aliases": [
+      "Pont du Gard"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Official site and UNESCO technical description document aqueduct function and heritage; no actual laser-scan file acquired.",
+      "interpretation": "Illustrative procedural scene only; Three stacked arcade levels span a river; arch counts and span not represented to scale. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "344bis property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/344/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/344/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://pontdugard.fr/en/discover"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          43,
+          56,
+          50
+        ],
+        "lon": [
+          4,
+          32,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "lascaux",
+    "name": "Lascaux Cave",
+    "place": "Dordogne",
+    "country": "France",
+    "region": "Europe",
+    "lat": 45.053694,
+    "lon": 1.17,
+    "date": "c. 17000 BCE",
+    "start": -17000,
+    "era": "Upper Palaeolithic",
+    "focus": "Decorated cave and conservation",
+    "desc": "Rock art preserves a complex prehistoric visual tradition.",
+    "tags": [
+      "cave",
+      "rock art",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/85/",
+    "fact": "Decorated cave and conservation.",
+    "status": "preview",
+    "aliases": [
+      "Lascaux Cave"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "French Ministry of Culture explains dating uncertainties; UNESCO records discovery in 1940. No source art or actual cavern geometry imported.",
+      "interpretation": "Illustrative procedural scene only; Schematic rock chamber silhouette and neutral pigment flecks, no copied animals or entry map. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "85bis-011 public Lascaux component, no interior location; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/85/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/85/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://archeologie.culture.gouv.fr/lascaux/en/four-discoverers"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://archeologie.culture.gouv.fr/lascaux/en/max-sarradet-1915-2006"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          45,
+          3,
+          13.3
+        ],
+        "lon": [
+          1,
+          10,
+          12
+        ]
+      }
+    }
+  },
+  {
+    "id": "nessebar",
+    "name": "Ancient Nessebar",
+    "place": "Burgas Province",
+    "country": "Bulgaria",
+    "region": "Europe",
+    "lat": 42.659111,
+    "lon": 27.736028,
+    "date": "c. 1000 BCE",
+    "start": -1000,
+    "era": "Thracian, Greek and medieval",
+    "focus": "Peninsula and urban layers",
+    "desc": "A rocky peninsula preserves successive coastal urban traditions.",
+    "tags": [
+      "coast",
+      "urban layers",
+      "masonry"
+    ],
+    "source": "https://whc.unesco.org/en/list/217/",
+    "fact": "Peninsula and urban layers.",
+    "status": "preview",
+    "aliases": [
+      "Ancient Nessebar"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO outlines surviving Thracian fortifications, Hellenistic remains and Byzantine buildings; specific survey technique not confirmed.",
+      "interpretation": "Illustrative procedural scene only; Rocky peninsula silhouette, low masonry wall and abstract basilica courtyard. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "217ter property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://whc.unesco.org/en/list/217/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/217/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          42,
+          39,
+          32.8
+        ],
+        "lon": [
+          27,
+          44,
+          9.7
+        ]
+      }
+    }
+  },
+  {
+    "id": "boyana",
+    "name": "Boyana Church",
+    "place": "Sofia",
+    "country": "Bulgaria",
+    "region": "Europe",
+    "lat": 42.644669,
+    "lon": 23.266189,
+    "date": "c. 950 CE",
+    "start": 950,
+    "era": "Medieval Bulgarian",
+    "focus": "Layered church architecture",
+    "desc": "Successive additions and wall paintings preserve medieval artistic history.",
+    "tags": [
+      "church",
+      "frescoes",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/42/",
+    "fact": "Layered church architecture.",
+    "status": "preview",
+    "aliases": [
+      "Boyana Church"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "National History Museum documents the church and conservation context; no copied paintings or scanned interiors.",
+      "interpretation": "Illustrative procedural scene only; Three connected low masonry volumes and an abstract painted interior color band, no copied icons. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "42bis property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/42/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/42/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://historymuseum.org/boyana-church-2/?lang=en"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          42,
+          38,
+          40.81
+        ],
+        "lon": [
+          23,
+          15,
+          58.28
+        ]
+      }
+    }
+  },
+  {
+    "id": "sarmizegetusa",
+    "name": "Sarmizegetusa Regia",
+    "place": "Hunedoara",
+    "country": "Romania",
+    "region": "Europe",
+    "lat": 45.623056,
+    "lon": 23.311944,
+    "date": "c. 50 BCE",
+    "start": -50,
+    "era": "Late Iron Age Dacia",
+    "focus": "Terraces, stone enclosures and survey",
+    "desc": "A highland Dacian center developed terraced monumental settings.",
+    "tags": [
+      "terraces",
+      "fortification",
+      "LiDAR research"
+    ],
+    "source": "https://whc.unesco.org/en/list/906/",
+    "fact": "Terraces, stone enclosures and survey.",
+    "status": "preview",
+    "aliases": [
+      "Sarmizegetusa Regia"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Published terrace research uses airborne LiDAR; see ground-truthing field report https://www.romansociety.org/Portals/0/Report_JoaoFonte.pdf#page=1. No point cloud imported; do not show unmapped features or access routes.",
+      "interpretation": "Illustrative procedural scene only; Wooded mountain terraces, stone enclosure and abstract circular precinct; no sensitive LiDAR locations. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "906-001 Dacian Sarmizegetusa component; not Roman Colonia Dacica Sarmizegetusa; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/906/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/906/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://jaha.org.ro/index.php/JAHA/article/view/1225"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.romansociety.org/Portals/0/Report_JoaoFonte.pdf#page=1"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          45,
+          37,
+          23
+        ],
+        "lon": [
+          23,
+          18,
+          43
+        ]
+      }
+    }
+  },
+  {
+    "id": "jelling",
+    "name": "Jelling",
+    "place": "Central Jutland",
+    "country": "Denmark",
+    "region": "Europe",
+    "lat": 55.756389,
+    "lon": 9.42,
+    "date": "c. 950 CE",
+    "start": 950,
+    "era": "Viking Age and Christian transition",
+    "focus": "Mounds, runestones and enclosure",
+    "desc": "Royal monuments preserve tenth-century political and religious transitions.",
+    "tags": [
+      "mounds",
+      "runestones",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/697/",
+    "fact": "Mounds, runestones and enclosure.",
+    "status": "preview",
+    "aliases": [
+      "Jelling"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "National Museum reports 2007 excavations revealing a large palisaded enclosure and several construction phases.",
+      "interpretation": "Illustrative procedural scene only; Two turf mounds, upright neutral runestone silhouettes and outline of a palisade; no invented text. No exact reconstruction, surveyed dimensions, sensitive feature coordinates or access instructions.",
+      "historicalAge": "Selected historical lenses; excavation, research, conservation or heritage recognition dates are separate from construction and occupation. No inferred age from illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Original factual summary and schematic scene only; no third-party image, scan, map, protected art or geometry imported; source rights not separately cleared.",
+      "coordinateScope": "697bis property; representative property marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/697/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/697/maps/"
+        },
+        {
+          "label": "Documented archaeology or conservation context",
+          "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/new-excavations-at-jelling/"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/ny-undersoegelse-jelling-palisade-er-fra-harald-blaatands-tid/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateDMS": {
+        "lat": [
+          55,
+          45,
+          23
+        ],
+        "lon": [
+          9,
+          25,
+          12
+        ]
+      }
+    }
+  },
+  {
+    "id": "timbuktu",
+    "name": "Timbuktu",
+    "place": "Timbuktu, Mali",
+    "country": "Mali",
+    "region": "Africa",
+    "lat": 16.77333,
+    "lon": -2.99944,
+    "date": "c. 1300 CE onward",
+    "start": 1300,
+    "era": "Mali and Songhay eras",
+    "focus": "Earth architecture, manuscripts and learning",
+    "status": "preview",
+    "desc": "Sahelian learning centres and mosques embody a long history of scholarship and trade.",
+    "fact": "Three principal historic mosques anchor the UNESCO property.",
+    "tags": [
+      "timbuktu",
+      "manuscripts",
+      "sahel",
+      "earthen architecture"
+    ],
+    "source": "https://whc.unesco.org/en/list/119/",
+    "aliases": [
+      "Timbuktu"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Project documentation of manuscript conservation, not a laser survey.",
+      "interpretation": "Do not recreate active sacred interiors or manuscript pages; architectural types only.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/119/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/119/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://www.aliph-foundation.org/en/projects/preserving-manuscripts-in-the-al-aqib-library-sankore-mosque-of-timbuktu"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N16 46 24",
+        "lon": "W2 59 58",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "timgad",
+    "name": "Timgad",
+    "place": "Aurès, Algeria",
+    "country": "Algeria",
+    "region": "Africa",
+    "lat": 35.48417,
+    "lon": 6.46886,
+    "date": "c. 100 CE onward",
+    "start": 100,
+    "era": "Roman North Africa",
+    "focus": "Orthogonal urban planning",
+    "status": "preview",
+    "desc": "A Roman town with a strongly regular street structure preserves a distinctive urban planning approach.",
+    "fact": "The initial colony dates to Trajan’s reign in CE 100.",
+    "tags": [
+      "roman",
+      "street grid",
+      "algeria"
+    ],
+    "source": "https://whc.unesco.org/en/list/194/",
+    "aliases": [
+      "Timgad"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped archaeological property and standing ruins; no measured dataset verified.",
+      "interpretation": "Not the surveyed street map; street and arch placements are illustrative.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/194/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/194/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N35 29 03",
+        "lon": "E6 28 07.9",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "leptis",
+    "name": "Leptis Magna",
+    "place": "Lebda, Libya",
+    "country": "Libya",
+    "region": "Africa",
+    "lat": 32.63833,
+    "lon": 14.29306,
+    "date": "c. 650 BCE onward",
+    "start": -650,
+    "era": "Phoenician to Roman",
+    "focus": "Harbour, basilica and market",
+    "status": "preview",
+    "desc": "A Mediterranean trading city becomes a monumental Roman port, leaving a large archaeological landscape.",
+    "fact": "Building programmes under Septimius Severus transformed the city.",
+    "tags": [
+      "port",
+      "roman",
+      "libya",
+      "severan"
+    ],
+    "source": "https://whc.unesco.org/en/list/183/",
+    "aliases": [
+      "Leptis Magna"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO excavated remains and twentieth-century consolidation evidence; no open survey dataset verified.",
+      "interpretation": "The current shoreline and ancient harbour geometry are not identical; no measured panorama.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/183/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/183/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N32 38 17.988",
+        "lon": "E14 17 35.016",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "cyrene",
+    "name": "Cyrene",
+    "place": "Jabal al Akhdar, Libya",
+    "country": "Libya",
+    "region": "Africa",
+    "lat": 32.825,
+    "lon": 21.85833,
+    "date": "c. 600 BCE onward",
+    "start": -600,
+    "era": "Greek to Roman",
+    "focus": "Hillside sanctuaries and city",
+    "status": "preview",
+    "desc": "This former Greek colony and later Roman city preserves architectural layers over centuries.",
+    "fact": "The 365 CE earthquake marks a major point in its history.",
+    "tags": [
+      "greek",
+      "roman",
+      "libya",
+      "terraces"
+    ],
+    "source": "https://whc.unesco.org/en/list/190/",
+    "aliases": [
+      "Cyrene"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped archaeological property and visible ruins; no dataset license verified.",
+      "interpretation": "Do not simulate precise earthquake, damage distribution or reconstructed sanctuary plan.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/190/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/190/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N32 49 30",
+        "lon": "E21 51 29.988",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "carthage",
+    "name": "Carthage",
+    "place": "Gulf of Tunis, Tunisia",
+    "country": "Tunisia",
+    "region": "Africa",
+    "lat": 36.85278,
+    "lon": 10.32331,
+    "date": "c. 850 BCE onward",
+    "start": -850,
+    "era": "Punic and Roman",
+    "focus": "Maritime settlement and public architecture",
+    "status": "preview",
+    "desc": "An ancient port and regional power was destroyed, then rebuilt as a Roman city.",
+    "fact": "The Punic city’s destruction in 146 BCE separates two major urban histories.",
+    "tags": [
+      "punic",
+      "roman",
+      "harbour",
+      "tunisia"
+    ],
+    "source": "https://whc.unesco.org/en/list/37/",
+    "aliases": [
+      "Carthage"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "2012 terrestrial LiDAR amphitheatre; published 7.63 GB Leica HDS6000, ATHENA project, DOI10.26301/qkhk-s475, CC BY-NC-SA; not downloaded, no geometry included.",
+      "interpretation": "UNESCO hills component marker; distinguish Roman amphitheatre from Punic port, no entire site LiDAR claim.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "CC BY-NC-SA only for named 2012 terrestrial LiDAR dataset; no download, no reuse in scene. UNESCO descriptions CC BY-SA IGO 3.0. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Hills area (37-001); Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/37/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/37/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://openheritage3d.org/project.php?id=qkhk-s475"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://doi.org/10.26301/qkhk-s475"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N36 51 10",
+        "lon": "E10 19 23.9",
+        "component": "Hills area (37-001)",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "mapungubwe",
+    "name": "Mapungubwe",
+    "place": "Limpopo, South Africa",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -22.1925,
+    "lon": 29.23889,
+    "date": "c. 900 CE onward",
+    "start": 900,
+    "era": "Southern African kingdom",
+    "focus": "Settlement hierarchy and trade",
+    "status": "preview",
+    "desc": "A cultural landscape near two river confluences preserves successive centres of an early southern African kingdom.",
+    "fact": "The landscape documents political and social transformations between approximately 900 and 1300 CE.",
+    "tags": [
+      "kingdom",
+      "savanna",
+      "trade",
+      "limpopo"
+    ],
+    "source": "https://whc.unesco.org/en/list/1099/",
+    "aliases": [
+      "Mapungubwe"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "University of Pretoria reports extensive archaeological survey/excavation; nomination records partial GIS survey, no rights-cleared mesh.",
+      "interpretation": "No grave images, precise excavation coordinates or gold object reconstruction; regional marker only.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1099/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1099/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://www.up.ac.za/research-matters/news/analysis-continued-threat-of-coal-mining-mapungubwe-world-heritage-site"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S22 11 33",
+        "lon": "E29 14 20.004",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "koutammakou",
+    "name": "Koutammakou",
+    "place": "Togo and Benin",
+    "country": "Togo / Benin",
+    "region": "Africa",
+    "lat": 10.06667,
+    "lon": 1.13333,
+    "date": "c. 600 CE onward",
+    "start": 600,
+    "era": "Batammariba living landscape",
+    "focus": "Tower houses and terraced cultivation",
+    "status": "preview",
+    "desc": "A transboundary living landscape where built forms and agricultural land reflect Batammariba traditions.",
+    "fact": "Earthen tower homes remain central to local architectural heritage.",
+    "tags": [
+      "earthen towers",
+      "togo",
+      "benin",
+      "living heritage"
+    ],
+    "source": "https://whc.unesco.org/en/list/1140/",
+    "aliases": [
+      "Koutammakou"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO transboundary mapped components and descriptions; no survey data/license verified.",
+      "interpretation": "Do not simulate ceremonial spaces, sacred sites or private homes; landscape-scale architectural types.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Togolese component; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1140/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1140/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N10 4 0",
+        "lon": "E1 8 0",
+        "component": "Togolese component",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "aapravasi",
+    "name": "Aapravasi Ghat",
+    "place": "Port Louis, Mauritius",
+    "country": "Mauritius",
+    "region": "Africa",
+    "lat": -20.15864,
+    "lon": 57.50317,
+    "date": "c. 1834 CE onward",
+    "start": 1834,
+    "era": "Indentured labour era",
+    "focus": "Migration history and port infrastructure",
+    "status": "preview",
+    "desc": "A port depot preserves traces of the global system of indentured labour and migrant movement.",
+    "fact": "From 1834 Mauritius was central to the British indenture experiment.",
+    "tags": [
+      "migration",
+      "indenture",
+      "mauritius",
+      "port"
+    ],
+    "source": "https://whc.unesco.org/en/list/1227/",
+    "aliases": [
+      "Aapravasi Ghat"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped property and building remains; no measured digital model verified.",
+      "interpretation": "No game mechanics, simulated coercion or fabricated migrant testimonies. Treat labour history respectfully.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1227/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1227/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S20 9 31.1",
+        "lon": "E57 30 11.4",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "mbanzakongo",
+    "name": "Mbanza Kongo",
+    "place": "Zaire Province, Angola",
+    "country": "Angola",
+    "region": "Africa",
+    "lat": -6.26889,
+    "lon": 14.24972,
+    "date": "c. 1350 CE onward",
+    "start": 1350,
+    "era": "Kingdom of Kongo",
+    "focus": "Capital, urban and cultural history",
+    "status": "preview",
+    "desc": "The former Kongo capital preserves the meeting of local and introduced architectural traditions.",
+    "fact": "The plateau city was an important political and spiritual centre.",
+    "tags": [
+      "kongo",
+      "angola",
+      "capital",
+      "plateau"
+    ],
+    "source": "https://whc.unesco.org/en/list/1511/",
+    "aliases": [
+      "Mbanza Kongo"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped historic centre and vestiges; no rights-cleared survey data verified.",
+      "interpretation": "No sacred tree or burial-site reconstruction; no exact royal compound inferred.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1511/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1511/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S6 16 8",
+        "lon": "E14 14 59",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "zanzibar",
+    "name": "Stone Town of Zanzibar",
+    "place": "Unguja, Tanzania",
+    "country": "Tanzania",
+    "region": "Africa",
+    "lat": -6.16306,
+    "lon": 39.18917,
+    "date": "c. 1700 CE onward",
+    "start": 1700,
+    "era": "Swahili coastal trading town",
+    "focus": "Urban fabric and maritime exchange",
+    "status": "preview",
+    "desc": "A historic living town where buildings record interaction across the Indian Ocean.",
+    "fact": "Many prominent buildings date from the eighteenth and nineteenth centuries.",
+    "tags": [
+      "zanzibar",
+      "swahili",
+      "urban heritage",
+      "trade"
+    ],
+    "source": "https://whc.unesco.org/en/list/173/",
+    "aliases": [
+      "Stone Town of Zanzibar"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped historic urban fabric and conservation plans; no specific scan licensed.",
+      "interpretation": "No recreation of private interiors or romanticizing slavery; unmeasured street types.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/173/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/173/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S6 9 47.016",
+        "lon": "E39 11 21.012",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "ephesus",
+    "name": "Ephesus",
+    "place": "Selçuk, Türkiye",
+    "country": "Türkiye",
+    "region": "Asia",
+    "lat": 37.94139,
+    "lon": 27.34056,
+    "date": "c. 350 BCE onward",
+    "start": -350,
+    "era": "Hellenistic and Roman",
+    "focus": "Port relocation and urban monuments",
+    "status": "preview",
+    "desc": "A changing estuary and successive city sites form the history of this archaeological landscape.",
+    "fact": "Imperial-era remains include the Library of Celsus and a large theatre.",
+    "tags": [
+      "ephesus",
+      "roman",
+      "coastline",
+      "library"
+    ],
+    "source": "https://whc.unesco.org/en/list/1018/",
+    "aliases": [
+      "Ephesus"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Austrian Archaeological Institute project documents 3D laser scans, geospatial data and mapping; no reuse license for model verified.",
+      "interpretation": "Marker ancient city component; shoreline evolution schematic, do not imply exact reconstruction.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Ancient city of Ephesus (1018rev-002); Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1018/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1018/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://www.ephesos.at/en/completed-projects"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N37 56 29",
+        "lon": "E27 20 26",
+        "component": "Ancient city of Ephesus (1018rev-002)",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "hattusha",
+    "name": "Hattusha",
+    "place": "Boğazkale, Türkiye",
+    "country": "Türkiye",
+    "region": "Asia",
+    "lat": 40.01389,
+    "lon": 34.62056,
+    "date": "c. 1500 BCE onward",
+    "start": -1500,
+    "era": "Hittite empire",
+    "focus": "Fortifications and temples",
+    "status": "preview",
+    "desc": "The former Hittite capital preserves urban organization and ceremonial structures.",
+    "fact": "Decorated gates and the Great Temple are prominent archaeological remains.",
+    "tags": [
+      "hittite",
+      "bronze age",
+      "gates",
+      "anatolia"
+    ],
+    "source": "https://whc.unesco.org/en/list/377/",
+    "aliases": [
+      "Hattusha"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "German–Italian Hattusha project 3D survey with different scanning techniques; no dataset permission verified.",
+      "interpretation": "Do not invent relief iconography or detailed sacred spaces; Hattusha main city marker.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/377/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/377/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://www.iris.unina.it/handle/11588/886016"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N40 0 50.00",
+        "lon": "E34 37 14.00",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "palmyra",
+    "name": "Palmyra",
+    "place": "Syrian desert, Syria",
+    "country": "Syria",
+    "region": "Asia",
+    "lat": 34.55417,
+    "lon": 38.26667,
+    "date": "c. 100 CE onward",
+    "start": 100,
+    "era": "Roman-era oasis city",
+    "focus": "Crossroad architecture and conservation",
+    "status": "preview",
+    "desc": "The desert oasis preserves a monumental city shaped by regional and Mediterranean exchange.",
+    "fact": "Its first- and second-century architecture combines local and external traditions.",
+    "tags": [
+      "oasis",
+      "columns",
+      "syrian heritage"
+    ],
+    "source": "https://whc.unesco.org/en/list/23/",
+    "aliases": [
+      "Palmyra"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Institutional metadata reports 2010 terrestrial LiDAR + derivative models for Temple of Bel, CC BY-NC, embargo to 2030; direct record inaccessible at recheck, link only, no request/download.",
+      "interpretation": "Do not portray pre-destruction monuments as current; avoid exact conflict details and reconstructed geometry claims.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Public metadata reported CC BY-NC, embargo to 2030, direct record inaccessible at recheck; no access requested or files downloaded. UNESCO descriptions CC BY-SA IGO 3.0. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/23/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/23/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://openheritage3d.org/project.php?id=D6CP4M"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://doi.org/10.34946/D6CP4M"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N34 33 15",
+        "lon": "E38 16 0",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "baalbek",
+    "name": "Baalbek",
+    "place": "Bekaa Valley, Lebanon",
+    "country": "Lebanon",
+    "region": "Asia",
+    "lat": 34.00667,
+    "lon": 36.20417,
+    "date": "c. 200 BCE onward",
+    "start": -200,
+    "era": "Hellenistic and Roman",
+    "focus": "Monumental sanctuary construction",
+    "status": "preview",
+    "desc": "The sanctuary’s large masonry and column systems attest to long-lived religious architecture.",
+    "fact": "Roman-period construction extended over more than two centuries.",
+    "tags": [
+      "baalbek",
+      "temples",
+      "columns",
+      "lebanon"
+    ],
+    "source": "https://whc.unesco.org/en/list/294/",
+    "aliases": [
+      "Baalbek"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Historical aerial, oblique and terrestrial photogrammetry documented in heritage documentation research; no reusable dataset license verified.",
+      "interpretation": "No claims about impossible construction methods, hidden cavities or unmeasured weights.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/294/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/294/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://www.cipaheritagedocumentation.org/wp-content/uploads/2018/12/Alamouri-Gruendig-3D-Reconstruction-of-the-Historic-Baalbek-Lebanon-Based-on-Historical-Aerial-Oblique-and-Terrestrial-Photos.pdf"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N34 0 24",
+        "lon": "E36 12 15",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "ur-ahwar",
+    "name": "Ur and the Mesopotamian Ahwar",
+    "place": "Southern Iraq",
+    "country": "Iraq",
+    "region": "Asia",
+    "lat": 30.96306,
+    "lon": 46.10306,
+    "date": "c. 3500 BCE onward",
+    "start": -3500,
+    "era": "Sumerian urban traditions",
+    "focus": "Early cities and wetland landscape",
+    "status": "preview",
+    "desc": "Ancient Ur, Uruk and Eridu sit within a broader wetland and archaeological heritage property.",
+    "fact": "The serial property combines three archaeological cities with four marsh areas.",
+    "tags": [
+      "sumer",
+      "ziggurat",
+      "wetlands",
+      "iraq"
+    ],
+    "source": "https://whc.unesco.org/en/list/1481/",
+    "aliases": [
+      "Ur and the Mesopotamian Ahwar"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO seven-component map and archaeological evidence; no compatible survey data verified.",
+      "interpretation": "Ur component marker; no measured ziggurat geometry, exact historical delta outline or city layout inferred.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Ur Archaeological City (1481-006); Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1481/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1481/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N30 57 47",
+        "lon": "E46 6 11",
+        "component": "Ur Archaeological City (1481-006)",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "nalanda",
+    "name": "Nalanda Mahavihara",
+    "place": "Bihar, India",
+    "country": "India",
+    "region": "Asia",
+    "lat": 25.13667,
+    "lon": 85.44389,
+    "date": "c. 250 BCE onward",
+    "start": -250,
+    "era": "Buddhist scholastic heritage",
+    "focus": "Monastic education and architecture",
+    "status": "preview",
+    "desc": "Remains of a major monastic scholastic institution include residential courts, religious structures and artworks.",
+    "fact": "The archaeological history spans from the third century BCE to the thirteenth century CE.",
+    "tags": [
+      "nalanda",
+      "buddhism",
+      "education",
+      "brick"
+    ],
+    "source": "https://whc.unesco.org/en/list/1502/",
+    "aliases": [
+      "Nalanda Mahavihara"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped archaeological institution and excavated remains; no reuse-cleared scan identified.",
+      "interpretation": "Avoid asserting early university activity at every date or exact classrooms.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1502/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1502/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N25 8 12",
+        "lon": "E85 26 38",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "sanchi",
+    "name": "Sanchi",
+    "place": "Madhya Pradesh, India",
+    "country": "India",
+    "region": "Asia",
+    "lat": 23.47944,
+    "lon": 77.73972,
+    "date": "c. 250 BCE onward",
+    "start": -250,
+    "era": "Early Buddhist sanctuary",
+    "focus": "Stupa and gateway architecture",
+    "status": "preview",
+    "desc": "A hilltop ensemble preserves monumental Buddhist structures from multiple periods.",
+    "fact": "Many surviving structures date to the second and first centuries BCE.",
+    "tags": [
+      "sanchi",
+      "stupa",
+      "sanctuary",
+      "india"
+    ],
+    "source": "https://whc.unesco.org/en/list/524/",
+    "aliases": [
+      "Sanchi"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped property and standing monument evidence; no specific survey data license verified.",
+      "interpretation": "Architecture only; no invented ritual or detailed sacred relief copies.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/524/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/524/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N23 28 45.984",
+        "lon": "E77 44 22.992",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "dambulla",
+    "name": "Rangiri Dambulla Cave Temple",
+    "place": "Central Province, Sri Lanka",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "lat": 7.85667,
+    "lon": 80.64917,
+    "date": "c. 250 BCE onward",
+    "start": -250,
+    "era": "Living Buddhist site",
+    "focus": "Rock shelters and interior art",
+    "status": "preview",
+    "desc": "A living cave-temple ensemble preserves decorated shrines and a long monastic history.",
+    "fact": "Repeated renovations gave the shrine interiors much of their present form in the eighteenth century.",
+    "tags": [
+      "cave temple",
+      "sri lanka",
+      "monastic art"
+    ],
+    "source": "https://whc.unesco.org/en/list/561/",
+    "aliases": [
+      "Rangiri Dambulla Cave Temple"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped site and documented decorative layers; no point-cloud rights verified.",
+      "interpretation": "Exterior rock shelter outline only; do not copy sacred murals or reconstruct ritual interiors.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/561/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/561/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N7 51 24",
+        "lon": "E80 38 57",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "longmen",
+    "name": "Longmen Grottoes",
+    "place": "Luoyang, China",
+    "country": "China",
+    "region": "Asia",
+    "lat": 34.46667,
+    "lon": 112.46667,
+    "date": "c. 490 CE onward",
+    "start": 490,
+    "era": "Northern Wei and Tang",
+    "focus": "Cliff-carved Buddhist art",
+    "status": "preview",
+    "desc": "Cliffside caves and niches record evolving stone-carving traditions across dynasties.",
+    "fact": "The most intensive carving period spans the late fifth to mid-eighth centuries.",
+    "tags": [
+      "cliff",
+      "grottoes",
+      "china",
+      "buddhist art"
+    ],
+    "source": "https://whc.unesco.org/en/list/1003/",
+    "aliases": [
+      "Longmen Grottoes"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Longmen Grottoes Academy and University of Chicago digital work; actual laser scanning reported, restoration distinct from current data; no reusable model license verified.",
+      "interpretation": "Avoid fabricating faces, sacred statues or reconstructed relief details; no copied 3D restoration.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1003/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1003/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://caea.lib.uchicago.edu/dcadp/en/longmenbcc/"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://english.henan.gov.cn/2025/05-30/3164377.html"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N34 28 0",
+        "lon": "E112 28 0",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "gyeongju",
+    "name": "Gyeongju Historic Areas",
+    "place": "Gyeongsangbuk-do, South Korea",
+    "country": "South Korea",
+    "region": "Asia",
+    "lat": 35.83,
+    "lon": 129.22,
+    "date": "c. 600 CE onward",
+    "start": 600,
+    "era": "Silla kingdom",
+    "focus": "Palace, pagoda and temple heritage",
+    "status": "preview",
+    "desc": "A historic ensemble preserves temple and palace remains from Silla-era cultural development.",
+    "fact": "Many of its Buddhist artworks and monuments date to the seventh–tenth centuries.",
+    "tags": [
+      "silla",
+      "korea",
+      "temples",
+      "pagodas"
+    ],
+    "source": "https://whc.unesco.org/en/list/976/",
+    "aliases": [
+      "Gyeongju Historic Areas"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO serial component map and monument descriptions; no reusable survey dataset verified.",
+      "interpretation": "Use Wolsong component marker, do not recreate individual tombs or a historical palace as measured.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Wolsong Belt (976-002); Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/976/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/976/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "N35 49 47.99",
+        "lon": "E129 13 11.99",
+        "component": "Wolsong Belt (976-002)",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "budjbim",
+    "name": "Budj Bim Cultural Landscape",
+    "place": "Victoria, Australia",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -38.08111,
+    "lon": 141.88527,
+    "date": "c. 4050 BCE onward",
+    "start": -4050,
+    "era": "Gunditjmara living Country",
+    "focus": "Aquaculture engineering and landscape",
+    "status": "preview",
+    "desc": "Gunditjmara water management uses volcanic terrain to support an enduring aquaculture tradition.",
+    "fact": "Stone channels, weirs and ponds have supported kooyang harvesting for millennia.",
+    "tags": [
+      "gunditjmara",
+      "aquaculture",
+      "basalt",
+      "wetlands"
+    ],
+    "source": "https://whc.unesco.org/en/list/1577/",
+    "aliases": [
+      "Budj Bim Cultural Landscape"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "Primary 2026 LiDAR geomorphological mapping study, DOI10.1080/03122417.2026.2655731; data not imported, community approval/license not established.",
+      "interpretation": "Only a generic channel and pond schematic. No sacred sites, precise fish-trap locations or protected cultural knowledge; community rights apply.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Living Gunditjmara cultural rights apply; no survey reuse or permission verified. UNESCO descriptions CC BY-SA IGO 3.0. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Northern Budj Bim component; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/1577/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1577/maps/"
+        },
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://doi.org/10.1080/03122417.2026.2655731"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/budj-bim-mt-eccles-lake-condah-area"
+        },
+        {
+          "label": "Supplementary source",
+          "url": "https://www.nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S38 4 51.99",
+        "lon": "E141 53 6.99",
+        "component": "Northern Budj Bim component",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "kakadu",
+    "name": "Kakadu National Park",
+    "place": "Northern Territory, Australia",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -13.01083,
+    "lon": 132.51917,
+    "date": "Deep-time occupation, at least c. 48,000 BCE",
+    "start": -48000,
+    "era": "Aboriginal living cultural landscape",
+    "focus": "Archaeological history and ecosystems",
+    "status": "preview",
+    "desc": "The park records long Aboriginal connections with Country within varied wetlands and escarpments.",
+    "fact": "UNESCO’s Statement of Outstanding Universal Value reports Aboriginal occupation over more than 50,000 years.",
+    "tags": [
+      "aboriginal heritage",
+      "wetlands",
+      "escarpment",
+      "australia"
+    ],
+    "source": "https://whc.unesco.org/en/list/147/",
+    "aliases": [
+      "Kakadu National Park"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped large park and archaeological evidence; no cultural survey permission verified.",
+      "interpretation": "Landscape-only; no reproduction of protected rock art, ceremonies, exact sensitive locations or burial sites.",
+      "historicalAge": "Deep-time horizon is an approximate documented occupation/landscape context, not a date for every cultural feature or artwork. Geometry only depicts generalized landscape; no population estimate or sensitive location.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "Main national park component; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/147/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/147/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S13 0 39.00",
+        "lon": "E132 31 9.00",
+        "component": "Main national park component",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "willandra",
+    "name": "Willandra Lakes Region",
+    "place": "New South Wales, Australia",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -33.673,
+    "lon": 143.035,
+    "date": "Pleistocene occupation, approximately 45,000–60,000 years ago",
+    "start": -45000,
+    "era": "Pleistocene and living heritage",
+    "focus": "Ancient lake systems and archaeology",
+    "status": "preview",
+    "desc": "Former lakes and dunes preserve evidence of early human occupation and past environments.",
+    "fact": "The property records human occupation within ancient lake-landscape deposits.",
+    "tags": [
+      "pleistocene",
+      "lakes",
+      "dunes",
+      "australia"
+    ],
+    "source": "https://whc.unesco.org/en/list/167/",
+    "aliases": [
+      "Willandra Lakes Region"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO nomination boundaries and documented occupation deposits; no sensitive dataset or consent acquired.",
+      "interpretation": "No human remains, burial locations, simulated ancestors or sacred-site reconstructions. Dates broad estimates only.",
+      "historicalAge": "Deep-time horizon is an approximate documented occupation/landscape context, not a date for every cultural feature or artwork. Geometry only depicts generalized landscape; no population estimate or sensitive location.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry. Broad deep-time markers are approximate, not calibrated exact dates.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/167/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/167/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S33 40 22.8",
+        "lon": "E143 2 6",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry. Broad deep-time markers are approximate, not calibrated exact dates."
+      }
+    }
+  },
+  {
+    "id": "taputapuatea",
+    "name": "Taputapuātea",
+    "place": "Ra’iātea, French Polynesia",
+    "country": "France (French Polynesia)",
+    "region": "Oceania",
+    "lat": -16.8414,
+    "lon": -151.37238,
+    "date": "c. 1350 CE onward",
+    "start": 1350,
+    "era": "Mā’ohi living cultural landscape",
+    "focus": "Polynesian navigation and landscape heritage",
+    "status": "preview",
+    "desc": "A sacred landscape connects lagoon, valleys and marae as part of Pacific Island cultural exchange.",
+    "fact": "Marae architecture spans centuries of Mā’ohi tradition.",
+    "tags": [
+      "polynesia",
+      "lagoon",
+      "heritage",
+      "raiatea"
+    ],
+    "source": "https://whc.unesco.org/en/list/1529/",
+    "aliases": [
+      "Taputapuātea"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped protected landscape and architectural evidence; no cultural model permission verified.",
+      "interpretation": "No funerary reconstruction, rituals, private spiritual knowledge or exact sacred locations; landscape context only.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1529/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1529/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S16 50 29.04",
+        "lon": "W151 22 20.56",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
+  },
+  {
+    "id": "levuka",
+    "name": "Levuka Historical Port Town",
+    "place": "Ovalau, Fiji",
+    "country": "Fiji",
+    "region": "Oceania",
+    "lat": -17.68338,
+    "lon": 178.83453,
+    "date": "c. 1820 CE onward",
+    "start": 1820,
+    "era": "Nineteenth-century Pacific port",
+    "focus": "Maritime urban and social history",
+    "status": "preview",
+    "desc": "A historical waterfront town reflects interaction between Fijian communities and colonial port development.",
+    "fact": "Levuka became Fiji’s first colonial capital following the 1874 cession.",
+    "tags": [
+      "fiji",
+      "port",
+      "colonial history",
+      "waterfront"
+    ],
+    "source": "https://whc.unesco.org/en/list/1399/",
+    "aliases": [
+      "Levuka Historical Port Town"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Source-linked evidence context only. No measured survey geometry imported.",
+      "method": "UNESCO mapped living town and management plans; no reusable scan identified.",
+      "interpretation": "Do not minimize colonial power relations or portray private homes as surveyed.",
+      "historicalAge": "Selected historical lenses, not a measured construction sequence. Modern references or 2026 context do not date original structures or imply that a new survey occurred then.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Site descriptions CC BY-SA IGO 3.0; no rights-cleared survey asset verified or used. procedural illustrative only; no third-party data copied",
+      "coordinateScope": "UNESCO representative property marker; Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry.",
+      "sources": [
+        {
+          "label": "Documented method or conservation context",
+          "url": "https://whc.unesco.org/en/list/1399/"
+        },
+        {
+          "label": "Coordinate reference",
+          "url": "https://whc.unesco.org/en/list/1399/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive",
+      "coordinateRaw": {
+        "lat": "S17 41 0.16",
+        "lon": "E178 50 4.32",
+        "component": "UNESCO representative property marker",
+        "precision": "Representative UNESCO coordinate converted to decimal degrees; not surveyed geometry."
+      }
+    }
   }
 ]

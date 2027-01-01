@@ -1585,5 +1585,1659 @@
         "clock": "research"
       }
     ]
+  },
+  {
+    "polity": "Indigenous Plains communities",
+    "languages": "Blackfoot languages and other Plains traditions; no ancient speaker assignments",
+    "writing": "No ancient script inferred",
+    "engineering": "Landscape knowledge and layered deposits",
+    "ecology": "Northern Great Plains",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "headsmash",
+    "source": "https://whc.unesco.org/en/list/158/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -4000,
+        "label": "Early documented use",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1800,
+        "label": "Late traditional use",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1981,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Blackfoot Confederacy and earlier local communities",
+    "languages": "Blackfoot language and living traditions",
+    "writing": "Rock art is not treated as an alphabet",
+    "engineering": "Rock engraving and painting traditions",
+    "ecology": "Milk River valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "aisinaipi",
+    "source": "https://whc.unesco.org/en/list/1597/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -2000,
+        "label": "Earlier occupation evidence",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1700,
+        "label": "Continuing cultural connection",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2019,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Ancestral Pueblo communities",
+    "languages": "Ancient speech not individually assigned; living Pueblo languages diverse",
+    "writing": "No script inferred",
+    "engineering": "Masonry great houses and circular structures",
+    "ecology": "Four Corners canyon",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "chaco",
+    "source": "https://whc.unesco.org/en/list/353/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 850,
+        "label": "Early center",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1100,
+        "label": "Great-house period",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1250,
+        "label": "Late center horizon",
+        "clock": "history"
+      }
+    ]
+  },
+  {
+    "polity": "Late Archaic communities",
+    "languages": "Ancient speech unknown",
+    "writing": "No established script",
+    "engineering": "Earthen embankments and plazas",
+    "ecology": "Lower Mississippi Valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "povertypoint",
+    "source": "https://whc.unesco.org/en/list/1435/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -1750,
+        "label": "Early monumental horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -1300,
+        "label": "Late monumental horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2014,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Zapotec urban polity; later Mixtec presence",
+    "languages": "Zapotec and Mixtec linguistic traditions; exact ancient speech not inferred",
+    "writing": "Mesoamerican inscriptions",
+    "engineering": "Cut summit, canals and masonry platforms",
+    "ecology": "Oaxaca valley highlands",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "montealban",
+    "source": "https://whc.unesco.org/en/list/415/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -500,
+        "label": "Early urban center",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 500,
+        "label": "Major Zapotec center",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1932,
+        "label": "Archaeological research",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Late Maya polity",
+    "languages": "Mayan linguistic heritage",
+    "writing": "Maya hieroglyphic writing",
+    "engineering": "Puuc masonry and civic courts",
+    "ecology": "Yucatán dry forest",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "uxmal",
+    "source": "https://whc.unesco.org/en/list/791/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 700,
+        "label": "Early monumental horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 900,
+        "label": "Puuc civic architecture",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1996,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Pre-Hispanic farming communities",
+    "languages": "Ancient local speech not assigned",
+    "writing": "No script asserted at the settlement",
+    "engineering": "Clay construction and agricultural spaces",
+    "ecology": "Volcanic Central American valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "joyaceren",
+    "source": "https://whc.unesco.org/en/list/675/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 550,
+        "label": "Farming village",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 600,
+        "label": "Volcanic burial",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1976,
+        "label": "Archaeological exposure",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Classic Maya dynastic polity",
+    "languages": "Classic Mayan linguistic evidence",
+    "writing": "Maya hieroglyphic inscriptions",
+    "engineering": "Monolithic stone carving and civic space",
+    "ecology": "Motagua River valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "quirigua",
+    "source": "https://whc.unesco.org/en/list/149/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 200,
+        "label": "Early settlement",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 750,
+        "label": "Dynastic monument phase",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1981,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Ancient Northern Andean communities",
+    "languages": "Ancient local speech unidentified",
+    "writing": "No established script inferred",
+    "engineering": "Stone carving and funerary earthworks",
+    "ecology": "Upper Magdalena highlands",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "sanagustin",
+    "source": "https://whc.unesco.org/en/list/744/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 100,
+        "label": "Early published horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 600,
+        "label": "Monumental tradition",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1995,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Chimú kingdom",
+    "languages": "Historical Muchik association, individual speech unassigned",
+    "writing": "No script asserted",
+    "engineering": "Adobe walls and planned compounds",
+    "ecology": "Arid Pacific coastal valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "chanchan",
+    "source": "https://whc.unesco.org/en/list/366/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1000,
+        "label": "Urban development",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1450,
+        "label": "Late capital",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1986,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Ancient Chavín communities",
+    "languages": "Multiple ancient languages possible; no assignment",
+    "writing": "No established script inferred",
+    "engineering": "Stone platforms and internal galleries",
+    "ecology": "High Andean valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "chavin",
+    "source": "https://whc.unesco.org/en/list/330/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -1500,
+        "label": "Early cultural horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -700,
+        "label": "Ceremonial center",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1985,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Prehistoric communities; living regional heritage",
+    "languages": "Ancient speech unidentified",
+    "writing": "Rock images not classified as writing",
+    "engineering": "Rock-art traditions and shelter use",
+    "ecology": "Caatinga and sandstone terrain",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "serracapivara",
+    "source": "https://whc.unesco.org/en/list/606/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -10000,
+        "label": "Prehistoric landscape lens",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1979,
+        "label": "National park established",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      },
+      {
+        "phase": 2,
+        "year": 1991,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Patagonian hunter-gatherer communities",
+    "languages": "Ancient speech unidentified",
+    "writing": "No established script inferred",
+    "engineering": "Rock-art techniques and shelter use",
+    "ecology": "Río Pinturas canyon",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "cuevamanos",
+    "source": "https://whc.unesco.org/en/list/936/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -11000,
+        "label": "Early rock-art horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -7500,
+        "label": "Later rock-art horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1999,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Neolithic Maltese communities",
+    "languages": "Ancient speech unidentified",
+    "writing": "No established script",
+    "engineering": "Megalithic curving chambers",
+    "ecology": "Mediterranean limestone island",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "ggantija",
+    "source": "https://whc.unesco.org/en/list/132/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -3600,
+        "label": "Early temple horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -3000,
+        "label": "Later temple horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1980,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Mycenaean palatial polity",
+    "languages": "Mycenaean Greek evidence",
+    "writing": "Linear B in Mycenaean context",
+    "engineering": "Cyclopean masonry and corbelled vaults",
+    "ecology": "Argolid hill country",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "mycenae",
+    "source": "https://whc.unesco.org/en/list/941/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -1500,
+        "label": "Palatial cultural horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -1250,
+        "label": "Fortified center",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1876,
+        "label": "Archaeological excavations",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Greek sanctuary communities",
+    "languages": "Ancient Greek",
+    "writing": "Greek inscriptions",
+    "engineering": "Terraced masonry and theatre construction",
+    "ecology": "Parnassus mountainside",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "delphi",
+    "source": "https://whc.unesco.org/en/list/393/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -800,
+        "label": "Sanctuary develops",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -550,
+        "label": "Pan-Hellenic center",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1892,
+        "label": "Great Excavation",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Roman colony; later patriarchal center",
+    "languages": "Latin and later regional languages",
+    "writing": "Latin inscriptions and later texts",
+    "engineering": "Urban masonry and mosaic pavement",
+    "ecology": "Northern Adriatic lowlands",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "aquileia",
+    "source": "https://whc.unesco.org/en/list/825/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -181,
+        "label": "Roman colony",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 400,
+        "label": "Late antique basilica context",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1031,
+        "label": "Medieval basilica phase",
+        "clock": "history"
+      }
+    ]
+  },
+  {
+    "polity": "Etruscan communities",
+    "languages": "Etruscan language attested",
+    "writing": "Etruscan inscriptions",
+    "engineering": "Rock cutting and mound construction",
+    "ecology": "Lazio tuff plateau",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "cerveteri",
+    "source": "https://whc.unesco.org/en/list/1158/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -800,
+        "label": "Early necropolis horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -500,
+        "label": "Monumental tumuli",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2004,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Roman imperial city; later medieval Trier",
+    "languages": "Latin; later regional Germanic speech",
+    "writing": "Latin and later written records",
+    "engineering": "Ashlar masonry and arches",
+    "ecology": "Moselle River valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "portanigra",
+    "source": "https://whc.unesco.org/en/list/367/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 170,
+        "label": "Roman gate horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1100,
+        "label": "Medieval reuse",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1986,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Roman imperial communities",
+    "languages": "Latin",
+    "writing": "Latin inscriptions and written records",
+    "engineering": "Gravity-fed aqueduct and masonry arches",
+    "ecology": "Gardon River valley",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "pontdugard",
+    "source": "https://whc.unesco.org/en/list/344/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 50,
+        "label": "Aqueduct construction",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 150,
+        "label": "Working water infrastructure",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1985,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Upper Palaeolithic communities",
+    "languages": "Ancient speech unidentified",
+    "writing": "No established script inferred",
+    "engineering": "Rock-art techniques",
+    "ecology": "Limestone karst landscape",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "lascaux",
+    "source": "https://whc.unesco.org/en/list/85/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -17000,
+        "label": "Approximate decorated-cave horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1940,
+        "label": "Recorded discovery",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      },
+      {
+        "phase": 2,
+        "year": 1963,
+        "label": "Conservation closure",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Thracian settlement, Greek colony and Byzantine town",
+    "languages": "Thracian and Greek historical contexts; later languages vary",
+    "writing": "Greek and later inscriptions",
+    "engineering": "Masonry walls and religious architecture",
+    "ecology": "Black Sea peninsula",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "nessebar",
+    "source": "https://whc.unesco.org/en/list/217/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -1000,
+        "label": "Early settlement horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -550,
+        "label": "Greek colony horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1000,
+        "label": "Medieval coastal town",
+        "clock": "history"
+      }
+    ]
+  },
+  {
+    "polity": "Medieval Bulgarian communities; later church contexts",
+    "languages": "Medieval Bulgarian and liturgical language contexts",
+    "writing": "Historical inscriptions and religious texts",
+    "engineering": "Masonry and wall painting",
+    "ecology": "Vitosha foothills",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "boyana",
+    "source": "https://whc.unesco.org/en/list/42/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 950,
+        "label": "Early church",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1259,
+        "label": "Medieval painted phase",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1810,
+        "label": "Later addition lens",
+        "clock": "history"
+      }
+    ]
+  },
+  {
+    "polity": "Dacian kingdom; later Roman context",
+    "languages": "Dacian speech not reconstructed",
+    "writing": "No script inferred from terraces",
+    "engineering": "Terraces and dressed-stone construction",
+    "ecology": "Orăștie Mountains",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "sarmizegetusa",
+    "source": "https://whc.unesco.org/en/list/906/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -50,
+        "label": "Dacian monumental horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 106,
+        "label": "End of Dacian royal phase",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 1999,
+        "label": "World Heritage recognition",
+        "clock": "heritage",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "polity": "Danish royal context",
+    "languages": "Old Norse historical association",
+    "writing": "Runic inscriptions",
+    "engineering": "Turf mounds, timber and stone monuments",
+    "ecology": "Jutland landscape",
+    "population": null,
+    "population_note": "No phase-specific population asserted.",
+    "id": "jelling",
+    "source": "https://whc.unesco.org/en/list/697/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 950,
+        "label": "Royal mound horizon",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 965,
+        "label": "Christian transition",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2007,
+        "label": "New archaeological excavations",
+        "clock": "research",
+        "polity": "Modern research or living heritage context",
+        "population_note": "No site-scale population estimate asserted."
+      }
+    ]
+  },
+  {
+    "id": "timbuktu",
+    "polity": "Mali and Songhay political traditions",
+    "languages": "Songhay, Tamasheq, Arabic and other regional languages",
+    "writing": "Arabic-script scholarly manuscripts",
+    "engineering": "Earthen masonry and recurring repairs",
+    "ecology": "Sahelian desert margin",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/119/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1300,
+        "label": "Mosque building",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1550,
+        "label": "Scholarly centre",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living manuscripts and architecture",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "timgad",
+    "polity": "Roman provincial administration",
+    "languages": "Latin and regional languages",
+    "writing": "Latin inscriptions",
+    "engineering": "Orthogonal streets, arches and masonry",
+    "ecology": "Northern Aurès foothills",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/194/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 100,
+        "label": "Colony founded",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 200,
+        "label": "Urban development",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Exposed street fabric",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "leptis",
+    "polity": "Punic and Roman North Africa",
+    "languages": "Punic, Latin, Greek and regional languages",
+    "writing": "Punic and Latin inscriptions",
+    "engineering": "Quays, monumental forums and masonry",
+    "ecology": "Mediterranean coastal plain",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/183/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -650,
+        "label": "Trading port",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 210,
+        "label": "Severan city",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Archaeological harbour",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "cyrene",
+    "polity": "Greek colonial and Roman polities",
+    "languages": "Greek, Latin and regional languages",
+    "writing": "Greek and Latin inscriptions",
+    "engineering": "Hillside terracing and stone sanctuaries",
+    "ecology": "Mediterranean upland plateau",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/190/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -600,
+        "label": "Colonial city",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 365,
+        "label": "Earthquake transition",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Layered ruins",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "carthage",
+    "polity": "Punic and Roman polities",
+    "languages": "Punic, Latin and regional languages",
+    "writing": "Punic and Latin epigraphy",
+    "engineering": "Coastal urban development and monuments",
+    "ecology": "Gulf of Tunis coast",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/37/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -850,
+        "label": "Punic foundation",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -146,
+        "label": "Destruction and rebuilding",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Archaeological palimpsest",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "mapungubwe",
+    "polity": "Mapungubwe kingdom",
+    "languages": "Regional ancestral Bantu languages; exact historical speech uncertain",
+    "writing": "No local written corpus claimed",
+    "engineering": "Settlement organization and hilltop architecture",
+    "ecology": "Savanna near Limpopo and Shashe rivers",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1099/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 900,
+        "label": "Earlier settlements",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1250,
+        "label": "Kingdom at prominence",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Landscape archaeology",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "koutammakou",
+    "polity": "Batammariba communities",
+    "languages": "Ditammari and regional languages",
+    "writing": "Living oral and written traditions; historical script not inferred",
+    "engineering": "Earthen tower houses and land stewardship",
+    "ecology": "Farmed slopes, woodland and springs",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1140/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 600,
+        "label": "Earlier community history",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 2004,
+        "label": "Togolese inscription",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      },
+      {
+        "phase": 2,
+        "year": 2023,
+        "label": "Transboundary extension",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "aapravasi",
+    "polity": "British colonial administration and migrant communities",
+    "languages": "Indian languages, Mauritian Creole, English and French",
+    "writing": "Administrative and migrant documentary records",
+    "engineering": "Port masonry and reception infrastructure",
+    "ecology": "Harbour and coastal city",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1227/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1834,
+        "label": "Indenture system begins",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1900,
+        "label": "Migration and labour",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Preserved testimony",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "mbanzakongo",
+    "polity": "Kingdom of Kongo",
+    "languages": "Kikongo and regional languages; Portuguese later",
+    "writing": "Kikongo and Portuguese documentary histories",
+    "engineering": "Local-material construction with later stone architecture",
+    "ecology": "High plateau and forests",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1511/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1350,
+        "label": "Capital takes shape",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1500,
+        "label": "Cultural encounters",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living heritage",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "zanzibar",
+    "polity": "Swahili coastal society and later sultanate",
+    "languages": "Swahili, Arabic and other trading-community languages",
+    "writing": "Arabic-script records and later Latin-script writing",
+    "engineering": "Stone masonry, balconies and narrow streets",
+    "ecology": "Urban coast and harbour",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/173/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1700,
+        "label": "Port architecture grows",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1850,
+        "label": "Trading town develops",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living town",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "ephesus",
+    "polity": "Hellenistic and Roman administration",
+    "languages": "Greek, Latin and regional languages",
+    "writing": "Greek and Latin inscriptions",
+    "engineering": "Harbour infrastructure, streets and stone public architecture",
+    "ecology": "Sedimenting estuary and changing shoreline",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1018/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -350,
+        "label": "New city phase",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 150,
+        "label": "Roman public monuments",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Excavated city inland",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "hattusha",
+    "polity": "Hittite empire",
+    "languages": "Hittite, Hattic, Hurrian and related languages",
+    "writing": "Cuneiform records and Anatolian hieroglyphic traditions",
+    "engineering": "Masonry fortifications and gates",
+    "ecology": "Anatolian upland terrain",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/377/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -1500,
+        "label": "Imperial city",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -1250,
+        "label": "Temple and gates",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Archaeological surveys",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "research"
+      }
+    ]
+  },
+  {
+    "id": "palmyra",
+    "polity": "Palmyrene and Roman political traditions",
+    "languages": "Palmyrene Aramaic, Greek and other languages",
+    "writing": "Palmyrene and Greek inscriptions",
+    "engineering": "Colonnaded streets and monumental stone architecture",
+    "ecology": "Desert oasis",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/23/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 100,
+        "label": "Urban prosperity",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 200,
+        "label": "Monumental urban fabric",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Damaged heritage and documentation",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "baalbek",
+    "polity": "Phoenician, Hellenistic and Roman traditions",
+    "languages": "Phoenician, Greek, Latin and regional languages",
+    "writing": "Ancient inscriptions across periods",
+    "engineering": "Large masonry courses and elevated temple platforms",
+    "ecology": "Bekaa valley foothills",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/294/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -200,
+        "label": "Heliopolis",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 200,
+        "label": "Roman sanctuary",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Preserved monumental foundations",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "ur-ahwar",
+    "polity": "Sumerian and later Mesopotamian polities",
+    "languages": "Sumerian and Akkadian among ancient regional languages",
+    "writing": "Cuneiform traditions",
+    "engineering": "Mud-brick platforms and water management",
+    "ecology": "Tigris–Euphrates delta and marshes",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1481/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -3500,
+        "label": "Early city landscape",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -2500,
+        "label": "Sumerian urban development",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Relict cities and marshes",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "nalanda",
+    "polity": "Regional monastic institutions and patronage",
+    "languages": "Sanskrit, Pali and regional languages",
+    "writing": "Manuscript and inscription traditions",
+    "engineering": "Brick monastic courts, shrines and stupas",
+    "ecology": "Gangetic plain",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1502/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -250,
+        "label": "Early archaeological phase",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 600,
+        "label": "Scholastic institution",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Excavated courts",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "sanchi",
+    "polity": "Mauryan and later patronage traditions",
+    "languages": "Prakrit, Sanskrit and regional languages",
+    "writing": "Brahmi and later inscriptions",
+    "engineering": "Stone stupas, railings and carved gateways",
+    "ecology": "Hill overlooking central Indian plain",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/524/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -250,
+        "label": "Early sanctuary",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -100,
+        "label": "Monuments develop",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Preserved ensemble",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "dambulla",
+    "polity": "Sri Lankan monastic and royal patronage traditions",
+    "languages": "Sinhala and liturgical Pali",
+    "writing": "Brahmi and later Sinhala traditions",
+    "engineering": "Adaptation of natural rock caves and shrine architecture",
+    "ecology": "Central island rocky outcrop",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/561/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -250,
+        "label": "Monastic occupation",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1750,
+        "label": "Renovated shrines",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living pilgrimage place",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "longmen",
+    "polity": "Northern Wei and Tang dynastic settings",
+    "languages": "Historical Chinese languages and Buddhist liturgical languages",
+    "writing": "Chinese inscriptions",
+    "engineering": "Rock-cut cave and niche carving",
+    "ecology": "River gorge and limestone hills",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1003/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 490,
+        "label": "Early carving",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 700,
+        "label": "Tang monumental carving",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Conservation and digital study",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "research"
+      }
+    ]
+  },
+  {
+    "id": "gyeongju",
+    "polity": "Silla kingdom",
+    "languages": "Historical Korean and literary Chinese",
+    "writing": "Classical Chinese and historical Korean transcription traditions",
+    "engineering": "Stone pagodas, timber halls and palace layouts",
+    "ecology": "River basin and low hills",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/976/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 600,
+        "label": "Capital institutions",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 800,
+        "label": "Cultural flowering",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Distinct historic belts",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "budjbim",
+    "polity": "Gunditjmara communities and custodians",
+    "languages": "Gunditjmara languages and living oral traditions",
+    "writing": "Oral knowledge; no ancient local written corpus claimed",
+    "engineering": "Stone channels and weirs adapted to seasonal flows",
+    "ecology": "Lava flow, wetlands and freshwater ponds",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1577/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -4050,
+        "label": "Aquaculture development",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 2010,
+        "label": "Water flow restored",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living Country",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "kakadu",
+    "polity": "Traditional Aboriginal custodians",
+    "languages": "Living diverse local languages and oral traditions",
+    "writing": "Oral histories and visual traditions; do not copy rock art",
+    "engineering": "Adaptation to diverse environments over deep time",
+    "ecology": "Floodplains, tidal flats and sandstone plateau",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/147/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -48000,
+        "label": "Deep-time occupation",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1981,
+        "label": "International recognition",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Co-managed living Country",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "willandra",
+    "polity": "Traditional Aboriginal custodians",
+    "languages": "Local oral and language traditions; prehistoric speech unattested",
+    "writing": "No ancient local writing claimed",
+    "engineering": "Adaptation to lake and arid landscapes",
+    "ecology": "Ancient lake beds and wind-formed dunes",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/167/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": -45000,
+        "label": "Lake landscape and occupation",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": -16500,
+        "label": "Drying lake system",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living heritage",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "taputapuatea",
+    "polity": "Mā’ohi communities and traditional authorities",
+    "languages": "Reo Tahiti and related Polynesian languages",
+    "writing": "Oral knowledge; later written traditions",
+    "engineering": "Landscape stewardship and marae stone architecture",
+    "ecology": "Tropical island, coral reef and lagoon",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1529/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1350,
+        "label": "Marae development",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1750,
+        "label": "Oceanic exchange",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Protected living heritage",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
+  },
+  {
+    "id": "levuka",
+    "polity": "Fijian communities and colonial administration",
+    "languages": "Fijian and English among local and administrative languages",
+    "writing": "Written and oral documentary traditions",
+    "engineering": "Low waterfront buildings and hybrid construction traditions",
+    "ecology": "Tropical coastal strip beneath steep hills",
+    "population": null,
+    "population_note": "No defensible site-level population estimate assigned.",
+    "source": "https://whc.unesco.org/en/list/1399/",
+    "stages": [
+      {
+        "phase": 0,
+        "year": 1820,
+        "label": "Trading port emerges",
+        "clock": "history"
+      },
+      {
+        "phase": 1,
+        "year": 1874,
+        "label": "Colonial capital",
+        "clock": "history"
+      },
+      {
+        "phase": 2,
+        "year": 2026,
+        "label": "Living waterfront heritage",
+        "polity": "Modern heritage / contemporary society",
+        "population_note": "No site-scale demographic figure assigned.",
+        "clock": "heritage"
+      }
+    ]
   }
 ]
