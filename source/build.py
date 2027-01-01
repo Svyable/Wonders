@@ -17,6 +17,7 @@ def embedded(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
 
 page = (SRC/'template.html').read_text(encoding='utf-8')
+page = page.replace('__SITE_COUNT__',str(len(SITES))).replace('__PORTAL_COUNT__',str(len(PORTALS)))
 page = page.replace('__SITES_JSON__',embedded(SITES))
 page = page.replace('__HISTORY_JSON__',embedded(EVENTS))
 page = page.replace('__PORTALS_JSON__',embedded(PORTALS))

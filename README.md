@@ -1,8 +1,8 @@
 # Wonders — The World Is a Time Machine
 
-**Release:** 16 November 2026 · **Format:** one portable HTML application with an editable source package.
+**Release:** 50-site atlas · January 2027 · **Format:** one portable HTML application with an editable source package.
 
-Wonders has become a 24-site planetary atlas: **two legacy deep site atlases (Giza and Hawara)** and **22 new interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
+Wonders is now a 50-site planetary atlas: **two preserved deep site atlases (Giza and Hawara)** and **48 interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
 
 ## Run
 
@@ -17,7 +17,8 @@ Open `index.html` in an up-to-date browser. The globe, local natural-language de
 
 ## Experiences
 
-- **22 locations with distinct scene compositions:** Göbekli Tepe, Stonehenge, Petra, Machu Picchu, Angkor, Chichén Itzá, Teotihuacan, Borobudur, Rapa Nui, Nan Madol, Tikal, Great Zimbabwe, Pompeii, the Colosseum, the Great Wall, Taj Mahal, Abu Simbel, Sigiriya, Mohenjo-daro, Lalibela, Persepolis and Sacsayhuamán/Cusco.
+- **22 original locations with distinct scene compositions:** Göbekli Tepe, Stonehenge, Petra, Machu Picchu, Angkor, Chichén Itzá, Teotihuacan, Borobudur, Rapa Nui, Nan Madol, Tikal, Great Zimbabwe, Pompeii, the Colosseum, the Great Wall, Taj Mahal, Abu Simbel, Sigiriya, Mohenjo-daro, Lalibela, Persepolis and Sacsayhuamán/Cusco.
+- **26 added locations, each with an individually authored scene:** Sahure’s pyramid at Abusir, Aksum, Meroë, Kilwa, Djenné, Bagan, Hampi, Sukhothai, Nara, Taxila, Samarkand, Kuk, Chief Roi Mata’s Domain, Cahokia, Mesa Verde, L’Anse aux Meadows, Palenque, Copán, Tiwanaku, Caral, Brú na Bóinne, Alhambra, Split, the Athens Acropolis, Butrint and Skara Brae.
 - Every Timeportal has **three named, dated story phases**, a visual evidence limitation, a time-scoped civilization HUD and a source link.
 - The civilization HUD shows language, writing/records, political setting, engineering, ecological/economic context and population estimates **only when scope and evidence justify a number**. The HUD never synthesizes population-by-year curves.
 - Pompeii now has representative urban architecture and ash-fall stages; Great Zimbabwe, Mohenjo-daro and Lalibela have substantially revised silhouettes.
@@ -28,26 +29,29 @@ Open `index.html` in an up-to-date browser. The globe, local natural-language de
 
 | File | Purpose |
 | --- | --- |
-| `source/sites.json` | Georeferenced 24-site registry; two sites retain `immersive` status, others remain research-level `preview` status plus a new Timeportal scene. |
-| `source/portals.json` | Declarative 22-portal phase data: scene kind, color palette, period labels, summaries, evidence caveats, source link. |
-| `source/civilization.json` | Evidence-qualified, 66-stage civilization context dataset with scoped population claims. |
+| `source/sites.json` | Georeferenced 50-site registry; two sites retain `immersive` status, others remain research-level `preview` status plus a new Timeportal scene. |
+| `source/portals.json` | Declarative 48-portal phases, stage sources and clocks; 26 new original schematic feature sets; original 22 native scene cases preserved. |
+| `source/civilization.json` | Evidence-qualified, 144-stage civilization context dataset with scoped population claims. |
 | `docs/CIVILIZATION_DATA_POLICY.md` | Rules for temporal attribution, evidence classes and population comparisons. |
 | `source/timeportal_engine.js` | Offline Canvas software 3D rendering, camera orbit, phased architecture, controls, PNG export. |
 | `source/timeportal.css` | Timeportal desktop/mobile UI. |
 | `source/timeportal_markup.html` | Portal interface template. |
 | `source/template.html` | Assembled shell + embedded engine source, using placeholder tokens. |
-| `source/chronology.json` | Existing 82 Giza/Hawara historical chapters. |
+| `source/chronology.json` | 82 preserved Giza/Hawara chapters plus 144 source-linked Timeportal phase entries (226 total; not 226 long-form chapters). |
 | `source/legacy_giza_hawara_v2.html` | Preserved deep Giza/Hawara atlas. |
 | `assets/earth.webp` | Locally generated globe art, not geospatial or satellite proof. |
 | `source/build.py` | Standard-library single HTML builder. |
-| `source/validate.py` | Geographic and portal data validation. |
+| `source/atlas_release.json` | Exact 50-site cohort and entry-type counts, with zero imported measured survey geometry. |
+| `source/validate.py` | Geographic, source, evidence and portal data validation. |
 | `tests/` | Desktop, mobile, navigation and rendering smoke tests. |
 
-Rebuild with `python source/validate.py`, `python tests/civilization_contract.py`, then `python source/build.py`. The output is `index.html`.
+Rebuild with `python source/validate.py`, `python tests/civilization_contract.py`, `node tests/scene_contract.mjs`, then `python source/build.py`. The output is `index.html`.
 
 ## Historical honesty and limitations
 
 These scenes are **artistically interpretive models**, drawn with code using generalized architecture types (circles of stones, stepped pyramids, walls, terraces, rock facades, temple spires). They are deliberately **not presented as precise 3D reconstructions** of every site, do not have real-world scale and must not be mistaken for measured terrain, interiors, exact construction sequences or scanned buried structures. Stage dates are broad historical navigation anchors, not proof of a precise day, year, or architectural phase.
+
+**Two clocks.** The history clock describes occupation, construction or material changes. The research/heritage clock describes a later report, discovery, conservation or present-day context. A modern detection does not date the object’s original existence. Every added survey record separates documented input/method, interpretation, historical age uncertainty, rights and visual geometry. No imported point-cloud or registered survey geometry is claimed, including the later Sahure chamber reports, Tiwanaku drone study, Hampi laser scanning and Brú na Bóinne aerial observations. Chief Roi Mata’s Domain uses island-scale conceptual views only, not sensitive burial or access geometry.
 
 Historical sources can document an object without establishing its lost full geometry. Modern scenes for preserved Taj Mahal, Abu Simbel, Borobudur, Lalibela and others intentionally avoid depicting imaginary wholesale collapse. Pompeii's last phase is the **eruption in 79 CE**, not present day.
 

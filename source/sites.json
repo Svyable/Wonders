@@ -1,26 +1,2101 @@
 [
-{"id":"giza","name":"Giza Plateau","place":"Giza, Egypt","country":"Egypt","region":"Africa","lat":29.9792,"lon":31.1342,"date":"c. 2600–2500 BCE","start":-2600,"era":"Old Kingdom","focus":"Architecture, engineering, archaeology","status":"immersive","desc":"Three royal pyramid complexes, the Sphinx, workers’ settlements and cemeteries. Explore a millennium-spanning historical model with archival evidence and changing interpretations.","fact":"Khufu's pyramid is the only surviving Ancient Wonder of the World.","tags":["pyramids","ancient egypt","engineering","workers","sphinx","africa","stone","old kingdom"],"source":"https://whc.unesco.org/en/list/86/"},
-{"id":"hawara","name":"Hawara Labyrinth","place":"Faiyum, Egypt","country":"Egypt","region":"Africa","lat":29.2742,"lon":30.8992,"date":"c. 19th century BCE","start":-1840,"era":"Middle Kingdom","focus":"Ancient testimony, lost architecture, field research","status":"immersive","desc":"Amenemhat III’s pyramid and vast cult precinct; later descriptions of an extraordinary labyrinth are compelling, but no archaeologically verified complete floorplan survives.","fact":"Herodotus reported 3,000 rooms; that figure is an ancient account, not a surveyed count.","tags":["labyrinth","egypt","faiyum","pyramid","herodotus","mummy portraits","middle kingdom","archaeology"],"source":"https://www.ucl.ac.uk/museums-static/digitalegypt/hawara1/index.html"},
-{"id":"gobekli","name":"Göbekli Tepe","place":"Şanlıurfa, Türkiye","country":"Türkiye","region":"Asia","lat":37.2231,"lon":38.9226,"date":"c. 9600–8200 BCE","start":-9600,"era":"Pre-Pottery Neolithic","focus":"Ritual, early monumentality","status":"preview","desc":"Monumental circular enclosures and carved T-shaped stone pillars reveal impressive communal building before pottery and urban civilizations.","fact":"The monumental structures belong to the early Neolithic, long before the pyramids.","tags":["neolithic","pillars","ritual","prehistory","turkey","anatolia"],"source":"https://whc.unesco.org/en/list/1572/"},
-{"id":"stonehenge","name":"Stonehenge","place":"Wiltshire, United Kingdom","country":"United Kingdom","region":"Europe","lat":51.1789,"lon":-1.8262,"date":"c. 3000–1600 BCE","start":-3000,"era":"Neolithic / Bronze Age","focus":"Astronomy, ritual landscapes","status":"preview","desc":"A prehistoric monument embedded in a wider landscape of burial mounds, processional routes and changing ceremonies.","fact":"Its stone circles developed in multiple phases over many centuries.","tags":["megalith","solstice","ritual","astronomy","britain","neolithic"],"source":"https://whc.unesco.org/en/list/373/"},
-{"id":"petra","name":"Petra","place":"Ma'an, Jordan","country":"Jordan","region":"Asia","lat":30.3285,"lon":35.4444,"date":"flourished c. 1st c. BCE–2nd c. CE","start":-300,"era":"Nabataean / Roman","focus":"Trade networks, water engineering","status":"preview","desc":"Nabataean caravan-city cut into sandstone cliffs; monumental facades and sophisticated water engineering connected trade routes across Arabia and the Mediterranean.","fact":"Its landscape combines rock-cut architecture with a sophisticated water system.","tags":["nabataean","traders","desert","engineering","water","jordan"],"source":"https://whc.unesco.org/en/list/326/"},
-{"id":"machu","name":"Machu Picchu","place":"Cusco Region, Peru","country":"Peru","region":"South America","lat":-13.1631,"lon":-72.5450,"date":"c. 15th century CE","start":1450,"era":"Inca","focus":"Mountain engineering, society","status":"preview","desc":"A royal Inca estate set high above the Urubamba River, built with terraces, water channels and precisely worked stone architecture.","fact":"Its engineered terraces helped manage steep Andean terrain.","tags":["inca","mountains","peru","terraces","water","engineering","andean"],"source":"https://whc.unesco.org/en/list/274/"},
-{"id":"angkor","name":"Angkor","place":"Siem Reap, Cambodia","country":"Cambodia","region":"Asia","lat":13.4125,"lon":103.8670,"date":"9th–15th centuries CE","start":802,"era":"Khmer Empire","focus":"Urban networks, water landscapes","status":"preview","desc":"A vast ceremonial and urban landscape of Khmer temples, canals, reservoirs and royal capitals, including Angkor Wat.","fact":"The monumental landscape extends far beyond a single temple.","tags":["khmer","angkor wat","cambodia","temple","hydrology","water","engineering"],"source":"https://whc.unesco.org/en/list/668/"},
-{"id":"chichen","name":"Chichén Itzá","place":"Yucatán, Mexico","country":"Mexico","region":"North America","lat":20.6843,"lon":-88.5678,"date":"c. 600–1200 CE","start":600,"era":"Maya / Postclassic","focus":"Astronomy, urban ceremony","status":"preview","desc":"A major Maya urban and ceremonial center whose surviving architecture includes El Castillo, a ballcourt and observatory-related structures.","fact":"The site reflects regional political and cultural changes over centuries.","tags":["maya","mexico","astronomy","temples","mesoamerica","pyramid"],"source":"https://whc.unesco.org/en/list/483/"},
-{"id":"teotihuacan","name":"Teotihuacan","place":"State of Mexico, Mexico","country":"Mexico","region":"North America","lat":19.6925,"lon":-98.8438,"date":"c. 100 BCE–650 CE","start":-100,"era":"Classic Mesoamerica","focus":"Urban planning, monumentality","status":"preview","desc":"One of ancient Mesoamerica’s largest cities, organized around the Avenue of the Dead and its Sun and Moon pyramids.","fact":"Its city-scale layout reveals remarkable planning and social organization.","tags":["mexico","city","avenue","pyramids","mesoamerica","urbanism"],"source":"https://whc.unesco.org/en/list/414/"},
-{"id":"borobudur","name":"Borobudur","place":"Central Java, Indonesia","country":"Indonesia","region":"Asia","lat":-7.6079,"lon":110.2038,"date":"8th–9th centuries CE","start":780,"era":"Sailendra dynasty","focus":"Pilgrimage, Buddhist cosmology","status":"preview","desc":"A monumental Buddhist sanctuary with relief galleries and stupas that unfold as a pilgrimage through successive symbolic levels.","fact":"Its sculpture program and architecture work together as a ceremonial journey.","tags":["buddhist","indonesia","stupa","pilgrimage","temple","religion"],"source":"https://whc.unesco.org/en/list/592/"},
-{"id":"rapanui","name":"Rapa Nui","place":"Easter Island, Chile","country":"Chile","region":"Oceania","lat":-27.1127,"lon":-109.3497,"date":"c. 10th–17th centuries CE","start":900,"era":"Rapa Nui culture","focus":"Moai, island archaeology","status":"preview","desc":"An island cultural landscape known for its monumental moai, ceremonial platforms and remarkable Polynesian history.","fact":"Moai were made in a wider social and ritual landscape, not as isolated sculptures.","tags":["moai","island","polynesia","pacific","chile","statues"],"source":"https://whc.unesco.org/en/list/715/"},
-{"id":"nanmadol","name":"Nan Madol","place":"Pohnpei, Micronesia","country":"Micronesia","region":"Oceania","lat":6.8430,"lon":158.3350,"date":"c. 1200–1500 CE","start":1200,"era":"Saudeleur dynasty","focus":"Ocean engineering, political power","status":"preview","desc":"Artificial islets and monumental basalt walls create a distinctive ceremonial center built among the tidal waters of Pohnpei.","fact":"Its monumental enclosures stand on a network of constructed islets.","tags":["micronesia","ocean","islands","basalt","engineering","pacific"],"source":"https://whc.unesco.org/en/list/1503/"},
-{"id":"tikal","name":"Tikal","place":"Petén, Guatemala","country":"Guatemala","region":"North America","lat":17.2220,"lon":-89.6237,"date":"c. 200–900 CE","start":200,"era":"Classic Maya","focus":"Rainforest city, dynasties","status":"preview","desc":"Towering temple pyramids rise above a Maya urban landscape of palaces, roads, reservoirs and carved historical monuments.","fact":"Its inscriptions and monuments help reconstruct royal histories.","tags":["maya","guatemala","rainforest","temples","dynasty","pyramid"],"source":"https://whc.unesco.org/en/list/64/"},
-{"id":"greatzimbabwe","name":"Great Zimbabwe","place":"Masvingo, Zimbabwe","country":"Zimbabwe","region":"Africa","lat":-20.2670,"lon":30.9330,"date":"c. 11th–15th centuries CE","start":1100,"era":"Shona-speaking societies","focus":"Stone cities, African trade","status":"preview","desc":"Sophisticated dry-stone walling and enclosures mark a major southern African center embedded in far-reaching trade networks.","fact":"Its monumental walls were built without mortar.","tags":["africa","zimbabwe","stone","city","trade","architecture"],"source":"https://whc.unesco.org/en/list/364/"},
-{"id":"pompeii","name":"Pompeii","place":"Campania, Italy","country":"Italy","region":"Europe","lat":40.7460,"lon":14.4989,"date":"buried 79 CE","start":-600,"era":"Roman","focus":"Everyday life, catastrophe","status":"preview","desc":"An unusually preserved Roman town whose streets, workshops, homes and wall paintings reveal daily urban life before Vesuvius erupted in 79 CE.","fact":"The eruption preserved detailed traces of ordinary Roman life.","tags":["rome","roman","volcano","italy","daily life","city"],"source":"https://whc.unesco.org/en/list/829/"},
-{"id":"rome","name":"Colosseum & Rome","place":"Rome, Italy","country":"Italy","region":"Europe","lat":41.8902,"lon":12.4922,"date":"Colosseum inaugurated 80 CE","start":70,"era":"Roman Empire","focus":"Civic spectacle, infrastructure","status":"preview","desc":"The Flavian Amphitheatre sits within the extraordinarily layered urban history of Rome, from ancient imperial monuments to later adaptation.","fact":"The Colosseum is part of a much larger evolving historic city.","tags":["roman","rome","colosseum","italy","amphitheatre","engineering"],"source":"https://whc.unesco.org/en/list/91/"},
-{"id":"greatwall","name":"Great Wall","place":"Mutianyu sector, China","country":"China","region":"Asia","lat":40.4319,"lon":116.5704,"date":"multiple phases; surviving sector largely Ming","start":-300,"era":"Imperial Chinese dynasties","focus":"Frontiers, defense, landscape","status":"preview","desc":"A monumental network of border defenses built and rebuilt by different Chinese states and dynasties over many centuries.","fact":"It is not one wall constructed in a single campaign or dynasty.","tags":["china","great wall","defense","frontier","engineering","ming"],"source":"https://whc.unesco.org/en/list/438/"},
-{"id":"taj","name":"Taj Mahal","place":"Agra, India","country":"India","region":"Asia","lat":27.1751,"lon":78.0421,"date":"1632–1653 CE","start":1632,"era":"Mughal Empire","focus":"Architecture, memory, craftsmanship","status":"preview","desc":"A Mughal funerary monument conceived as an integrated garden, riverfront and marble architectural ensemble.","fact":"Its decorative stone inlay is part of a unified architectural composition.","tags":["mughal","india","marble","garden","tomb","craftsmanship"],"source":"https://whc.unesco.org/en/list/252/"},
-{"id":"abusimbel","name":"Abu Simbel","place":"Aswan Governorate, Egypt","country":"Egypt","region":"Africa","lat":22.3372,"lon":31.6258,"date":"13th century BCE","start":-1260,"era":"New Kingdom","focus":"Monumentality, conservation","status":"preview","desc":"Two rock-cut temples of Ramesses II and Nefertari, famously relocated in the twentieth century to protect them from the rising reservoir.","fact":"The modern relocation was itself an enormous international conservation undertaking.","tags":["egypt","temple","ramesses","rescue","unesco","engineering"],"source":"https://whc.unesco.org/en/list/88/"},
-{"id":"sigiriya","name":"Sigiriya","place":"Central Province, Sri Lanka","country":"Sri Lanka","region":"Asia","lat":7.9570,"lon":80.7603,"date":"5th century CE","start":477,"era":"Anuradhapura kingdom","focus":"Water gardens, royal landscape","status":"preview","desc":"An immense rock citadel whose palace landscape contains gardens, hydraulic features and extraordinary painted surfaces.","fact":"Its designed gardens combine landscape, water and architecture.","tags":["sri lanka","gardens","rock","water","engineering","palace"],"source":"https://whc.unesco.org/en/list/202/"},
-{"id":"mohenjo","name":"Mohenjo-daro","place":"Sindh, Pakistan","country":"Pakistan","region":"Asia","lat":27.3294,"lon":68.1383,"date":"c. 2600–1900 BCE","start":-2600,"era":"Indus civilization","focus":"Sanitation, urban planning","status":"preview","desc":"A major Indus urban settlement with planned streets, sophisticated drainage and distinct public and domestic architecture.","fact":"Its planned drainage systems testify to complex ancient urban infrastructure.","tags":["indus","pakistan","cities","water","sanitation","engineering"],"source":"https://whc.unesco.org/en/list/138/"},
-{"id":"lalibela","name":"Lalibela","place":"Amhara, Ethiopia","country":"Ethiopia","region":"Africa","lat":12.0317,"lon":39.0467,"date":"12th–13th centuries CE","start":1150,"era":"Zagwe dynasty","focus":"Rock-hewn churches, living heritage","status":"preview","desc":"An interconnected complex of rock-hewn churches, passageways and sacred landscapes that continues as a living place of worship.","fact":"The churches were carved downward from living rock.","tags":["ethiopia","africa","rock","churches","religion","architecture"],"source":"https://whc.unesco.org/en/list/18/"},
-{"id":"persepolis","name":"Persepolis","place":"Fars, Iran","country":"Iran","region":"Asia","lat":29.9352,"lon":52.8912,"date":"founded c. 518 BCE","start":-518,"era":"Achaemenid Empire","focus":"Royal power, architecture","status":"preview","desc":"Achaemenid ceremonial terraces and monumental palaces whose reliefs illuminate the imperial court and its global connections.","fact":"Stone reliefs show delegations and courtly imagery rather than a complete picture of imperial life.","tags":["persia","iran","palaces","royal","stone","empire"],"source":"https://whc.unesco.org/en/list/114/"},
-{"id":"cusco","name":"Sacsayhuamán & Cusco","place":"Cusco, Peru","country":"Peru","region":"South America","lat":-13.5092,"lon":-71.9821,"date":"15th century CE","start":1400,"era":"Inca","focus":"Masonry, urban design","status":"preview","desc":"Monumental fitted-stone walls above Cusco, part of the Inca capital and a broader cultural landscape transformed during and after Spanish conquest.","fact":"The great stone walls show exceptional fitted masonry without modern machine cutting.","tags":["inca","cusco","peru","masonry","engineering","south america"],"source":"https://whc.unesco.org/en/list/273/"}
+  {
+    "id": "giza",
+    "name": "Giza Plateau",
+    "place": "Giza, Egypt",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "date": "c. 2600–2500 BCE",
+    "start": -2600,
+    "era": "Old Kingdom",
+    "focus": "Architecture, engineering, archaeology",
+    "status": "immersive",
+    "desc": "Three royal pyramid complexes, the Sphinx, workers’ settlements and cemeteries. Explore a millennium-spanning historical model with archival evidence and changing interpretations.",
+    "fact": "Khufu's pyramid is the only surviving Ancient Wonder of the World.",
+    "tags": [
+      "pyramids",
+      "ancient egypt",
+      "engineering",
+      "workers",
+      "sphinx",
+      "africa",
+      "stone",
+      "old kingdom"
+    ],
+    "source": "https://whc.unesco.org/en/list/86/"
+  },
+  {
+    "id": "hawara",
+    "name": "Hawara Labyrinth",
+    "place": "Faiyum, Egypt",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 29.2742,
+    "lon": 30.8992,
+    "date": "c. 19th century BCE",
+    "start": -1840,
+    "era": "Middle Kingdom",
+    "focus": "Ancient testimony, lost architecture, field research",
+    "status": "immersive",
+    "desc": "Amenemhat III’s pyramid and vast cult precinct; later descriptions of an extraordinary labyrinth are compelling, but no archaeologically verified complete floorplan survives.",
+    "fact": "Herodotus reported 3,000 rooms; that figure is an ancient account, not a surveyed count.",
+    "tags": [
+      "labyrinth",
+      "egypt",
+      "faiyum",
+      "pyramid",
+      "herodotus",
+      "mummy portraits",
+      "middle kingdom",
+      "archaeology"
+    ],
+    "source": "https://www.ucl.ac.uk/museums-static/digitalegypt/hawara1/index.html"
+  },
+  {
+    "id": "gobekli",
+    "name": "Göbekli Tepe",
+    "place": "Şanlıurfa, Türkiye",
+    "country": "Türkiye",
+    "region": "Asia",
+    "lat": 37.2231,
+    "lon": 38.9226,
+    "date": "c. 9600–8200 BCE",
+    "start": -9600,
+    "era": "Pre-Pottery Neolithic",
+    "focus": "Ritual, early monumentality",
+    "status": "preview",
+    "desc": "Monumental circular enclosures and carved T-shaped stone pillars reveal impressive communal building before pottery and urban civilizations.",
+    "fact": "The monumental structures belong to the early Neolithic, long before the pyramids.",
+    "tags": [
+      "neolithic",
+      "pillars",
+      "ritual",
+      "prehistory",
+      "turkey",
+      "anatolia"
+    ],
+    "source": "https://whc.unesco.org/en/list/1572/"
+  },
+  {
+    "id": "stonehenge",
+    "name": "Stonehenge",
+    "place": "Wiltshire, United Kingdom",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.1789,
+    "lon": -1.8262,
+    "date": "c. 3000–1600 BCE",
+    "start": -3000,
+    "era": "Neolithic / Bronze Age",
+    "focus": "Astronomy, ritual landscapes",
+    "status": "preview",
+    "desc": "A prehistoric monument embedded in a wider landscape of burial mounds, processional routes and changing ceremonies.",
+    "fact": "Its stone circles developed in multiple phases over many centuries.",
+    "tags": [
+      "megalith",
+      "solstice",
+      "ritual",
+      "astronomy",
+      "britain",
+      "neolithic"
+    ],
+    "source": "https://whc.unesco.org/en/list/373/"
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "place": "Ma'an, Jordan",
+    "country": "Jordan",
+    "region": "Asia",
+    "lat": 30.3285,
+    "lon": 35.4444,
+    "date": "flourished c. 1st c. BCE–2nd c. CE",
+    "start": -300,
+    "era": "Nabataean / Roman",
+    "focus": "Trade networks, water engineering",
+    "status": "preview",
+    "desc": "Nabataean caravan-city cut into sandstone cliffs; monumental facades and sophisticated water engineering connected trade routes across Arabia and the Mediterranean.",
+    "fact": "Its landscape combines rock-cut architecture with a sophisticated water system.",
+    "tags": [
+      "nabataean",
+      "traders",
+      "desert",
+      "engineering",
+      "water",
+      "jordan"
+    ],
+    "source": "https://whc.unesco.org/en/list/326/"
+  },
+  {
+    "id": "machu",
+    "name": "Machu Picchu",
+    "place": "Cusco Region, Peru",
+    "country": "Peru",
+    "region": "South America",
+    "lat": -13.1631,
+    "lon": -72.545,
+    "date": "c. 15th century CE",
+    "start": 1450,
+    "era": "Inca",
+    "focus": "Mountain engineering, society",
+    "status": "preview",
+    "desc": "A royal Inca estate set high above the Urubamba River, built with terraces, water channels and precisely worked stone architecture.",
+    "fact": "Its engineered terraces helped manage steep Andean terrain.",
+    "tags": [
+      "inca",
+      "mountains",
+      "peru",
+      "terraces",
+      "water",
+      "engineering",
+      "andean"
+    ],
+    "source": "https://whc.unesco.org/en/list/274/"
+  },
+  {
+    "id": "angkor",
+    "name": "Angkor",
+    "place": "Siem Reap, Cambodia",
+    "country": "Cambodia",
+    "region": "Asia",
+    "lat": 13.4125,
+    "lon": 103.867,
+    "date": "9th–15th centuries CE",
+    "start": 802,
+    "era": "Khmer Empire",
+    "focus": "Urban networks, water landscapes",
+    "status": "preview",
+    "desc": "A vast ceremonial and urban landscape of Khmer temples, canals, reservoirs and royal capitals, including Angkor Wat.",
+    "fact": "The monumental landscape extends far beyond a single temple.",
+    "tags": [
+      "khmer",
+      "angkor wat",
+      "cambodia",
+      "temple",
+      "hydrology",
+      "water",
+      "engineering"
+    ],
+    "source": "https://whc.unesco.org/en/list/668/",
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published LiDAR study linked; no actual measured geometry is imported.",
+      "method": "2012 airborne LiDAR; 2013 publication; Peer-reviewed LiDAR interpretation; structures and traces supported by surveys, not a complete year-by-year city map",
+      "interpretation": "Airborne laser scans documented urban layout and water infrastructure concealed under vegetation. The findings overturned a temple-only picture of Angkor. Synthetic orthogonal earthworks and canal-like depressions. No coordinates or elevations are copied from measured LiDAR.",
+      "historicalAge": "The ancient Khmer landscape and the dates of modern remote sensing are separate.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Linked publication; no measured asset or source image imported.",
+      "coordinateScope": "Site marker is a representative geographic location; discovery dossier uses regional illustrative anchor.",
+      "sources": [
+        {
+          "label": "Heritage reference",
+          "url": "https://whc.unesco.org/en/list/668/"
+        },
+        {
+          "label": "Evans et al., PNAS (2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/"
+        }
+      ],
+      "observationClass": "detected",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "chichen",
+    "name": "Chichén Itzá",
+    "place": "Yucatán, Mexico",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 20.6843,
+    "lon": -88.5678,
+    "date": "c. 600–1200 CE",
+    "start": 600,
+    "era": "Maya / Postclassic",
+    "focus": "Astronomy, urban ceremony",
+    "status": "preview",
+    "desc": "A major Maya urban and ceremonial center whose surviving architecture includes El Castillo, a ballcourt and observatory-related structures.",
+    "fact": "The site reflects regional political and cultural changes over centuries.",
+    "tags": [
+      "maya",
+      "mexico",
+      "astronomy",
+      "temples",
+      "mesoamerica",
+      "pyramid"
+    ],
+    "source": "https://whc.unesco.org/en/list/483/"
+  },
+  {
+    "id": "teotihuacan",
+    "name": "Teotihuacan",
+    "place": "State of Mexico, Mexico",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 19.6925,
+    "lon": -98.8438,
+    "date": "c. 100 BCE–650 CE",
+    "start": -100,
+    "era": "Classic Mesoamerica",
+    "focus": "Urban planning, monumentality",
+    "status": "preview",
+    "desc": "One of ancient Mesoamerica’s largest cities, organized around the Avenue of the Dead and its Sun and Moon pyramids.",
+    "fact": "Its city-scale layout reveals remarkable planning and social organization.",
+    "tags": [
+      "mexico",
+      "city",
+      "avenue",
+      "pyramids",
+      "mesoamerica",
+      "urbanism"
+    ],
+    "source": "https://whc.unesco.org/en/list/414/"
+  },
+  {
+    "id": "borobudur",
+    "name": "Borobudur",
+    "place": "Central Java, Indonesia",
+    "country": "Indonesia",
+    "region": "Asia",
+    "lat": -7.6079,
+    "lon": 110.2038,
+    "date": "8th–9th centuries CE",
+    "start": 780,
+    "era": "Sailendra dynasty",
+    "focus": "Pilgrimage, Buddhist cosmology",
+    "status": "preview",
+    "desc": "A monumental Buddhist sanctuary with relief galleries and stupas that unfold as a pilgrimage through successive symbolic levels.",
+    "fact": "Its sculpture program and architecture work together as a ceremonial journey.",
+    "tags": [
+      "buddhist",
+      "indonesia",
+      "stupa",
+      "pilgrimage",
+      "temple",
+      "religion"
+    ],
+    "source": "https://whc.unesco.org/en/list/592/"
+  },
+  {
+    "id": "rapanui",
+    "name": "Rapa Nui",
+    "place": "Easter Island, Chile",
+    "country": "Chile",
+    "region": "Oceania",
+    "lat": -27.1127,
+    "lon": -109.3497,
+    "date": "c. 10th–17th centuries CE",
+    "start": 900,
+    "era": "Rapa Nui culture",
+    "focus": "Moai, island archaeology",
+    "status": "preview",
+    "desc": "An island cultural landscape known for its monumental moai, ceremonial platforms and remarkable Polynesian history.",
+    "fact": "Moai were made in a wider social and ritual landscape, not as isolated sculptures.",
+    "tags": [
+      "moai",
+      "island",
+      "polynesia",
+      "pacific",
+      "chile",
+      "statues"
+    ],
+    "source": "https://whc.unesco.org/en/list/715/"
+  },
+  {
+    "id": "nanmadol",
+    "name": "Nan Madol",
+    "place": "Pohnpei, Micronesia",
+    "country": "Micronesia",
+    "region": "Oceania",
+    "lat": 6.843,
+    "lon": 158.335,
+    "date": "c. 1200–1500 CE",
+    "start": 1200,
+    "era": "Saudeleur dynasty",
+    "focus": "Ocean engineering, political power",
+    "status": "preview",
+    "desc": "Artificial islets and monumental basalt walls create a distinctive ceremonial center built among the tidal waters of Pohnpei.",
+    "fact": "Its monumental enclosures stand on a network of constructed islets.",
+    "tags": [
+      "micronesia",
+      "ocean",
+      "islands",
+      "basalt",
+      "engineering",
+      "pacific"
+    ],
+    "source": "https://whc.unesco.org/en/list/1503/"
+  },
+  {
+    "id": "tikal",
+    "name": "Tikal",
+    "place": "Petén, Guatemala",
+    "country": "Guatemala",
+    "region": "North America",
+    "lat": 17.222,
+    "lon": -89.6237,
+    "date": "c. 200–900 CE",
+    "start": 200,
+    "era": "Classic Maya",
+    "focus": "Rainforest city, dynasties",
+    "status": "preview",
+    "desc": "Towering temple pyramids rise above a Maya urban landscape of palaces, roads, reservoirs and carved historical monuments.",
+    "fact": "Its inscriptions and monuments help reconstruct royal histories.",
+    "tags": [
+      "maya",
+      "guatemala",
+      "rainforest",
+      "temples",
+      "dynasty",
+      "pyramid"
+    ],
+    "source": "https://whc.unesco.org/en/list/64/"
+  },
+  {
+    "id": "greatzimbabwe",
+    "name": "Great Zimbabwe",
+    "place": "Masvingo, Zimbabwe",
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "lat": -20.267,
+    "lon": 30.933,
+    "date": "c. 11th–15th centuries CE",
+    "start": 1100,
+    "era": "Shona-speaking societies",
+    "focus": "Stone cities, African trade",
+    "status": "preview",
+    "desc": "Sophisticated dry-stone walling and enclosures mark a major southern African center embedded in far-reaching trade networks.",
+    "fact": "Its monumental walls were built without mortar.",
+    "tags": [
+      "africa",
+      "zimbabwe",
+      "stone",
+      "city",
+      "trade",
+      "architecture"
+    ],
+    "source": "https://whc.unesco.org/en/list/364/"
+  },
+  {
+    "id": "pompeii",
+    "name": "Pompeii",
+    "place": "Campania, Italy",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 40.746,
+    "lon": 14.4989,
+    "date": "buried 79 CE",
+    "start": -600,
+    "era": "Roman",
+    "focus": "Everyday life, catastrophe",
+    "status": "preview",
+    "desc": "An unusually preserved Roman town whose streets, workshops, homes and wall paintings reveal daily urban life before Vesuvius erupted in 79 CE.",
+    "fact": "The eruption preserved detailed traces of ordinary Roman life.",
+    "tags": [
+      "rome",
+      "roman",
+      "volcano",
+      "italy",
+      "daily life",
+      "city"
+    ],
+    "source": "https://whc.unesco.org/en/list/829/"
+  },
+  {
+    "id": "rome",
+    "name": "Colosseum & Rome",
+    "place": "Rome, Italy",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "date": "Colosseum inaugurated 80 CE",
+    "start": 70,
+    "era": "Roman Empire",
+    "focus": "Civic spectacle, infrastructure",
+    "status": "preview",
+    "desc": "The Flavian Amphitheatre sits within the extraordinarily layered urban history of Rome, from ancient imperial monuments to later adaptation.",
+    "fact": "The Colosseum is part of a much larger evolving historic city.",
+    "tags": [
+      "roman",
+      "rome",
+      "colosseum",
+      "italy",
+      "amphitheatre",
+      "engineering"
+    ],
+    "source": "https://whc.unesco.org/en/list/91/"
+  },
+  {
+    "id": "greatwall",
+    "name": "Great Wall",
+    "place": "Mutianyu sector, China",
+    "country": "China",
+    "region": "Asia",
+    "lat": 40.4319,
+    "lon": 116.5704,
+    "date": "multiple phases; surviving sector largely Ming",
+    "start": -300,
+    "era": "Imperial Chinese dynasties",
+    "focus": "Frontiers, defense, landscape",
+    "status": "preview",
+    "desc": "A monumental network of border defenses built and rebuilt by different Chinese states and dynasties over many centuries.",
+    "fact": "It is not one wall constructed in a single campaign or dynasty.",
+    "tags": [
+      "china",
+      "great wall",
+      "defense",
+      "frontier",
+      "engineering",
+      "ming"
+    ],
+    "source": "https://whc.unesco.org/en/list/438/"
+  },
+  {
+    "id": "taj",
+    "name": "Taj Mahal",
+    "place": "Agra, India",
+    "country": "India",
+    "region": "Asia",
+    "lat": 27.1751,
+    "lon": 78.0421,
+    "date": "1632–1653 CE",
+    "start": 1632,
+    "era": "Mughal Empire",
+    "focus": "Architecture, memory, craftsmanship",
+    "status": "preview",
+    "desc": "A Mughal funerary monument conceived as an integrated garden, riverfront and marble architectural ensemble.",
+    "fact": "Its decorative stone inlay is part of a unified architectural composition.",
+    "tags": [
+      "mughal",
+      "india",
+      "marble",
+      "garden",
+      "tomb",
+      "craftsmanship"
+    ],
+    "source": "https://whc.unesco.org/en/list/252/"
+  },
+  {
+    "id": "abusimbel",
+    "name": "Abu Simbel",
+    "place": "Aswan Governorate, Egypt",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 22.3372,
+    "lon": 31.6258,
+    "date": "13th century BCE",
+    "start": -1260,
+    "era": "New Kingdom",
+    "focus": "Monumentality, conservation",
+    "status": "preview",
+    "desc": "Two rock-cut temples of Ramesses II and Nefertari, famously relocated in the twentieth century to protect them from the rising reservoir.",
+    "fact": "The modern relocation was itself an enormous international conservation undertaking.",
+    "tags": [
+      "egypt",
+      "temple",
+      "ramesses",
+      "rescue",
+      "unesco",
+      "engineering"
+    ],
+    "source": "https://whc.unesco.org/en/list/88/"
+  },
+  {
+    "id": "sigiriya",
+    "name": "Sigiriya",
+    "place": "Central Province, Sri Lanka",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "lat": 7.957,
+    "lon": 80.7603,
+    "date": "5th century CE",
+    "start": 477,
+    "era": "Anuradhapura kingdom",
+    "focus": "Water gardens, royal landscape",
+    "status": "preview",
+    "desc": "An immense rock citadel whose palace landscape contains gardens, hydraulic features and extraordinary painted surfaces.",
+    "fact": "Its designed gardens combine landscape, water and architecture.",
+    "tags": [
+      "sri lanka",
+      "gardens",
+      "rock",
+      "water",
+      "engineering",
+      "palace"
+    ],
+    "source": "https://whc.unesco.org/en/list/202/"
+  },
+  {
+    "id": "mohenjo",
+    "name": "Mohenjo-daro",
+    "place": "Sindh, Pakistan",
+    "country": "Pakistan",
+    "region": "Asia",
+    "lat": 27.3294,
+    "lon": 68.1383,
+    "date": "c. 2600–1900 BCE",
+    "start": -2600,
+    "era": "Indus civilization",
+    "focus": "Sanitation, urban planning",
+    "status": "preview",
+    "desc": "A major Indus urban settlement with planned streets, sophisticated drainage and distinct public and domestic architecture.",
+    "fact": "Its planned drainage systems testify to complex ancient urban infrastructure.",
+    "tags": [
+      "indus",
+      "pakistan",
+      "cities",
+      "water",
+      "sanitation",
+      "engineering"
+    ],
+    "source": "https://whc.unesco.org/en/list/138/"
+  },
+  {
+    "id": "lalibela",
+    "name": "Lalibela",
+    "place": "Amhara, Ethiopia",
+    "country": "Ethiopia",
+    "region": "Africa",
+    "lat": 12.0317,
+    "lon": 39.0467,
+    "date": "12th–13th centuries CE",
+    "start": 1150,
+    "era": "Zagwe dynasty",
+    "focus": "Rock-hewn churches, living heritage",
+    "status": "preview",
+    "desc": "An interconnected complex of rock-hewn churches, passageways and sacred landscapes that continues as a living place of worship.",
+    "fact": "The churches were carved downward from living rock.",
+    "tags": [
+      "ethiopia",
+      "africa",
+      "rock",
+      "churches",
+      "religion",
+      "architecture"
+    ],
+    "source": "https://whc.unesco.org/en/list/18/"
+  },
+  {
+    "id": "persepolis",
+    "name": "Persepolis",
+    "place": "Fars, Iran",
+    "country": "Iran",
+    "region": "Asia",
+    "lat": 29.9352,
+    "lon": 52.8912,
+    "date": "founded c. 518 BCE",
+    "start": -518,
+    "era": "Achaemenid Empire",
+    "focus": "Royal power, architecture",
+    "status": "preview",
+    "desc": "Achaemenid ceremonial terraces and monumental palaces whose reliefs illuminate the imperial court and its global connections.",
+    "fact": "Stone reliefs show delegations and courtly imagery rather than a complete picture of imperial life.",
+    "tags": [
+      "persia",
+      "iran",
+      "palaces",
+      "royal",
+      "stone",
+      "empire"
+    ],
+    "source": "https://whc.unesco.org/en/list/114/"
+  },
+  {
+    "id": "cusco",
+    "name": "Sacsayhuamán & Cusco",
+    "place": "Cusco, Peru",
+    "country": "Peru",
+    "region": "South America",
+    "lat": -13.5092,
+    "lon": -71.9821,
+    "date": "15th century CE",
+    "start": 1400,
+    "era": "Inca",
+    "focus": "Masonry, urban design",
+    "status": "preview",
+    "desc": "Monumental fitted-stone walls above Cusco, part of the Inca capital and a broader cultural landscape transformed during and after Spanish conquest.",
+    "fact": "The great stone walls show exceptional fitted masonry without modern machine cutting.",
+    "tags": [
+      "inca",
+      "cusco",
+      "peru",
+      "masonry",
+      "engineering",
+      "south america"
+    ],
+    "source": "https://whc.unesco.org/en/list/273/"
+  },
+  {
+    "id": "sahure",
+    "name": "Sahure’s Pyramid at Abusir",
+    "place": "Abusir, Egypt",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 29.8976,
+    "lon": 31.2033,
+    "date": "c. 2450 BCE onward",
+    "start": -2450,
+    "era": "Fifth Dynasty Old Kingdom",
+    "focus": "Mortuary architecture and excavation",
+    "status": "preview",
+    "desc": "A royal pyramid complex whose internal layout has been revised through recent archaeological work.",
+    "fact": "The published 2026 discovery documents an actual burial chamber, distinct from the earlier antechamber.",
+    "tags": [
+      "pyramids",
+      "archaeology",
+      "egypt",
+      "laser survey"
+    ],
+    "source": "https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/burial-chamber-discovered/",
+    "aliases": [
+      "Sahure's Pyramid at Abusir"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Portable 3D laser scanning, photogrammetry and geodetic survey documented. No open point-cloud license verified.",
+      "interpretation": "Illustrative cutaway only; chamber dimensions 8.85 × 3.65 m are documented, but this scene is not the measured floor plan. Not Giza’s Great Pyramid.",
+      "historicalAge": "The 2023 room report and 2026 burial chamber report are research dates, not dates of construction. Separate diagram tray and markers are symbolic. The royal-complex construction lens is approximate.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "Source article and photographs linked only; survey imagery and point cloud not licensed for reuse here.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/burial-chamber-discovered/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://intchron.org/egyptdb/record/Abusir_Sahure_Pyramid"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://doi.org/10.1177/03075133261496303"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "aksum",
+    "name": "Aksum",
+    "place": "Tigray, Ethiopia",
+    "country": "Ethiopia",
+    "region": "Africa",
+    "lat": 14.13019,
+    "lon": 38.71861,
+    "date": "c. 100 CE onward",
+    "start": 100,
+    "era": "Aksumite kingdom",
+    "focus": "Stelae and royal necropolis",
+    "status": "preview",
+    "desc": "A highland capital whose carved stone monuments preserve an ancient African kingdom’s history.",
+    "fact": "Monolithic stelae and royal burials survive in the archaeological landscape.",
+    "tags": [
+      "stelae",
+      "ethiopia",
+      "monoliths",
+      "royalty"
+    ],
+    "source": "https://whc.unesco.org/en/list/15/",
+    "aliases": [
+      "Aksum"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO mapped property and archaeological ruins; no rights-cleared digital survey verified.",
+      "interpretation": "Do not reconstruct tomb interiors or attribute every stela to a precise date.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/15/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/15/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "meroe",
+    "name": "Meroe",
+    "place": "Nile valley, Sudan",
+    "country": "Sudan",
+    "region": "Africa",
+    "lat": 16.93333,
+    "lon": 33.71667,
+    "date": "c. 800 BCE onward",
+    "start": -800,
+    "era": "Kushite kingdom",
+    "focus": "Pyramids, industry and water management",
+    "status": "preview",
+    "desc": "The Kushite royal landscape combines cemeteries, settlements and religious monuments.",
+    "fact": "The Meroe serial property includes Naqa and Musawwarat es-Sufra.",
+    "tags": [
+      "kush",
+      "pyramids",
+      "nubia",
+      "sudan"
+    ],
+    "source": "https://whc.unesco.org/en/list/1336/",
+    "aliases": [
+      "Meroe"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO nomination map and preserved archaeological features; no imported mesh.",
+      "interpretation": "Meroe component marker; neither geometry nor burial layouts are survey-grade.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/1336/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/1336/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "kilwa",
+    "name": "Kilwa Kisiwani & Songo Mnara",
+    "place": "Southern coast, Tanzania",
+    "country": "Tanzania",
+    "region": "Africa",
+    "lat": -8.95778,
+    "lon": 39.52278,
+    "date": "c. 900 CE onward",
+    "start": 900,
+    "era": "Swahili trading cities",
+    "focus": "Maritime commerce and coral masonry",
+    "status": "preview",
+    "desc": "Two island settlements preserve East African coastal urban development.",
+    "fact": "Kilwa was a major Indian Ocean trading hub.",
+    "tags": [
+      "swahili",
+      "coral stone",
+      "trade",
+      "islands"
+    ],
+    "source": "https://whc.unesco.org/en/list/144/",
+    "aliases": [
+      "Kilwa Kisiwani & Songo Mnara"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "University of York Songo Mnara project reports geophysical survey, excavation and soil sampling.",
+      "interpretation": "Main Kilwa marker; geophysics at Songo Mnara is separate, no submerged structure inferred.",
+      "historicalAge": "Geophysical work at Songo Mnara is distinct from the Kilwa representative marker. The visual is not the measured survey.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/144/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/144/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.york.ac.uk/archaeology/research/current-projects/songomnara/"
+        }
+      ],
+      "observationClass": "detected",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "djenne",
+    "name": "Old Towns of Djenné",
+    "place": "Inner Niger region, Mali",
+    "country": "Mali",
+    "region": "Africa",
+    "lat": 13.89026,
+    "lon": -4.54044,
+    "date": "c. 250 BCE onward",
+    "start": -250,
+    "era": "Sahelian urban traditions",
+    "focus": "Earth construction and trade",
+    "status": "preview",
+    "desc": "Archaeological mounds and surviving earthen architecture document changing Sahelian settlements.",
+    "fact": "Elevated settlement mounds help adapt to seasonal floods.",
+    "tags": [
+      "sahel",
+      "earth architecture",
+      "trade",
+      "mali"
+    ],
+    "source": "https://whc.unesco.org/en/list/116/",
+    "aliases": [
+      "Old Towns of Djenné"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO serial archaeological sites; dwellings, funerary vessels and artifacts documented.",
+      "interpretation": "Do not depict the current Great Mosque as the original medieval structure; marker is ancient town.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/116/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/116/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "bagan",
+    "name": "Bagan",
+    "place": "Ayeyarwady plain, Myanmar",
+    "country": "Myanmar",
+    "region": "Asia",
+    "lat": 21.14889,
+    "lon": 94.88444,
+    "date": "c. 1050 CE onward",
+    "start": 1050,
+    "era": "Bagan kingdom",
+    "focus": "Buddhist temple landscape",
+    "status": "preview",
+    "desc": "The river plain contains numerous sacred buildings and archaeological remains.",
+    "fact": "Its monumental building tradition flourished in the 11th–13th centuries CE.",
+    "tags": [
+      "stupas",
+      "temples",
+      "myanmar",
+      "river"
+    ],
+    "source": "https://whc.unesco.org/en/list/1588/",
+    "aliases": [
+      "Bagan"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO seven-component inventory and monuments/archaeological remains; no survey files licensed.",
+      "interpretation": "Illustrative silhouettes, not a count, exact placement or pre-earthquake reconstruction.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/1588/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/1588/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "place": "Karnataka, India",
+    "country": "India",
+    "region": "Asia",
+    "lat": 15.31444,
+    "lon": 76.47167,
+    "date": "c. 1350 CE onward",
+    "start": 1350,
+    "era": "Vijayanagara empire",
+    "focus": "Temple architecture and urban engineering",
+    "status": "preview",
+    "desc": "The granite-strewn capital preserves temple and palace remains from Vijayanagara.",
+    "fact": "Its monumental landscape includes 14th–16th-century Dravidian architecture.",
+    "tags": [
+      "vijayanagara",
+      "temples",
+      "granite",
+      "india"
+    ],
+    "source": "https://whc.unesco.org/en/list/241/",
+    "aliases": [
+      "Hampi"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Karnataka State Council for Science & Technology Hampi terrestrial laser-scanning and geospatial documentation project.",
+      "interpretation": "Do not import scanned surfaces without explicit rights; visual temple and chariot are schematic.",
+      "historicalAge": "Terrestrial laser scanning is documented by the cited project; no actual point cloud, method output or survey date is imported. The last lens is present heritage context, not a claim a survey occurred in 2026.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/241/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/241/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.kscst.org.in/kdh.html"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "sukhothai",
+    "name": "Sukhothai",
+    "place": "Sukhothai Historical Park, Thailand",
+    "country": "Thailand",
+    "region": "Asia",
+    "lat": 17.01801,
+    "lon": 99.70431,
+    "date": "c. 1250 CE onward",
+    "start": 1250,
+    "era": "Sukhothai kingdom",
+    "focus": "Thai temple architecture and ponds",
+    "status": "preview",
+    "desc": "A royal capital where local and imported architectural ideas shaped an enduring style.",
+    "fact": "The World Heritage property includes Sukhothai and associated historic towns.",
+    "tags": [
+      "thai",
+      "temples",
+      "ponds",
+      "stupas"
+    ],
+    "source": "https://whc.unesco.org/en/list/574/",
+    "aliases": [
+      "Sukhothai"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO mapped historical parks and surviving monuments; no measured digital model verified.",
+      "interpretation": "Generic named architectural forms, not exact Buddhist imagery or sacred rituals.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/574/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/574/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "nara",
+    "name": "Ancient Nara",
+    "place": "Nara, Japan",
+    "country": "Japan",
+    "region": "Asia",
+    "lat": 34.68889,
+    "lon": 135.83972,
+    "date": "c. 710 CE onward",
+    "start": 710,
+    "era": "Nara period",
+    "focus": "Timber architecture and imperial city",
+    "status": "preview",
+    "desc": "The former capital preserves Buddhist and Shinto monuments and excavated palace sites.",
+    "fact": "Nara served as Japan’s capital between 710 and 784 CE.",
+    "tags": [
+      "japan",
+      "wood",
+      "temples",
+      "capital"
+    ],
+    "source": "https://whc.unesco.org/en/list/870/",
+    "aliases": [
+      "Ancient Nara"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO mapped monument inventory and excavated palace; not a surveyed old city model.",
+      "interpretation": "Use Tōdai-ji marker; later rebuilt halls are not presented as untouched eighth-century buildings.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/870/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/870/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "taxila",
+    "name": "Taxila",
+    "place": "Punjab, Pakistan",
+    "country": "Pakistan",
+    "region": "Asia",
+    "lat": 33.7534,
+    "lon": 72.82988,
+    "date": "c. 500 BCE onward",
+    "start": -500,
+    "era": "Gandharan urban traditions",
+    "focus": "Fortified cities and Buddhist learning",
+    "status": "preview",
+    "desc": "Successive sites preserve shifting urban cultures and Buddhist institutions.",
+    "fact": "Sirkap and Sirsukh represent different city-building phases.",
+    "tags": [
+      "gandhara",
+      "fortified cities",
+      "buddhism",
+      "pakistan"
+    ],
+    "source": "https://whc.unesco.org/en/list/139/",
+    "aliases": [
+      "Taxila"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO mapped excavation sites, fortified remains and multi-period evidence.",
+      "interpretation": "Marker Sirkap; each city occupies a different location and time. No simultaneous composite shown as real.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/139/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/139/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "samarkand",
+    "name": "Samarkand",
+    "place": "Samarkand, Uzbekistan",
+    "country": "Uzbekistan",
+    "region": "Asia",
+    "lat": 39.66667,
+    "lon": 67,
+    "date": "c. 700 BCE onward",
+    "start": -700,
+    "era": "Afrasiab to Timurid period",
+    "focus": "Urban trade and astronomical heritage",
+    "status": "preview",
+    "desc": "Ancient Afrasiab and later monuments document Central Asian cultural exchange.",
+    "fact": "The heritage property includes Ulugh Beg’s observatory.",
+    "tags": [
+      "silk road",
+      "timurid",
+      "astronomy",
+      "uzbekistan"
+    ],
+    "source": "https://whc.unesco.org/en/list/603/",
+    "aliases": [
+      "Samarkand"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO mapped distinct archaeological and historic-city components; no licensed mesh.",
+      "interpretation": "Marker Afrasiab; do not show later Registan ensemble as unchanged fifteenth-century construction.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/603/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/603/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "kuk",
+    "name": "Kuk Early Agricultural Site",
+    "place": "Wahgi Valley, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "region": "Oceania",
+    "lat": -5.78371,
+    "lon": 144.33172,
+    "date": "c. 8200 BCE onward",
+    "start": -8200,
+    "era": "Early Holocene agriculture",
+    "focus": "Wetland cultivation archaeology",
+    "status": "preview",
+    "desc": "Excavated wetland features record changing plant use and agricultural practices over millennia.",
+    "fact": "The project identified mounds and later ditch systems.",
+    "tags": [
+      "agriculture",
+      "archaeology",
+      "wetlands",
+      "papua new guinea"
+    ],
+    "source": "https://whc.unesco.org/en/list/887/",
+    "aliases": [
+      "Kuk Early Agricultural Site"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Denham et al., Science 2003, excavation, radiocarbon and botanical evidence; field investigations 1972–7 and 1998–9.",
+      "interpretation": "Calibrated BP is relative to 1950; approximate phase dates only. Earlier agriculture disputed; no invented houses or crops beyond evidence.",
+      "historicalAge": "The calibrated chronology is approximate and historically interpreted; no exact ancient terrain or agricultural population is inferred.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/887/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/887/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://doi.org/10.1126/science.1085255"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "roimata",
+    "name": "Chief Roi Mata’s Domain",
+    "place": "Central Vanuatu",
+    "country": "Vanuatu",
+    "region": "Oceania",
+    "lat": -17.62807,
+    "lon": 168.17772,
+    "date": "c. 1600 CE onward",
+    "start": 1600,
+    "era": "Early seventeenth-century chiefly society",
+    "focus": "Living cultural landscape and oral history",
+    "status": "preview",
+    "desc": "Three island locations preserve the legacy of Roi Mata through oral traditions and archaeology.",
+    "fact": "This is Vanuatu’s first World Heritage property.",
+    "tags": [
+      "vanuatu",
+      "oral tradition",
+      "cultural landscape",
+      "islands"
+    ],
+    "source": "https://whc.unesco.org/en/list/1280/",
+    "aliases": [
+      "Chief Roi Mata's Domain"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "UNESCO nomination and archaeological/oral history evidence; no reusable imagery/mesh verified.",
+      "interpretation": "No burial reconstruction, bodies, sacred objects, access directions or hypothetical rituals. Respect local customary restrictions.",
+      "historicalAge": "Only island-scale landscape. No sensitive burial geometry or ritual, access instructions or guessed sacred sites.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "UNESCO site descriptions CC BY-SA IGO 3.0; factual paraphrase only; maps, third-party images and assets not copied; no open point-cloud license verified.",
+      "coordinateScope": "Representative source-linked property or archaeological context marker, not scene geometry.",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/1280/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/1280/maps/"
+        }
+      ],
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "cahokia",
+    "name": "Cahokia Mounds",
+    "place": "Illinois",
+    "country": "United States",
+    "region": "North America",
+    "lat": 38.658611,
+    "lon": -90.061389,
+    "date": "c. 900 CE",
+    "start": 900,
+    "era": "Mississippian",
+    "focus": "Earthworks and plazas",
+    "status": "preview",
+    "desc": "An Indigenous urban center developed beside the Mississippi.",
+    "fact": "Postholes revealed successive timber circles.",
+    "tags": [
+      "mounds",
+      "earthworks",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/198/",
+    "aliases": [
+      "Cahokia Mounds"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Rescue excavation in the early 1960s exposed postholes of successive timber circles; this is not discovery of Cahokia.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/198/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/198/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://cahokiamounds.org/explore/woodhenge/"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          38,
+          39,
+          31
+        ],
+        "lon": [
+          -90,
+          3,
+          41
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "mesaverde",
+    "name": "Mesa Verde",
+    "place": "Colorado",
+    "country": "United States",
+    "region": "North America",
+    "lat": 37.261667,
+    "lon": -108.485556,
+    "date": "c. 600 CE",
+    "start": 600,
+    "era": "Ancestral Pueblo",
+    "focus": "Mesa and cliff dwellings",
+    "status": "preview",
+    "desc": "Mesa settlements and later masonry dwellings preserve long histories of Puebloan settlement.",
+    "fact": "Long House was excavated and stabilized in 1959–1961.",
+    "tags": [
+      "cliffs",
+      "masonry",
+      "archaeology"
+    ],
+    "source": "https://whc.unesco.org/en/list/27/",
+    "aliases": [
+      "Mesa Verde"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "NPS excavation and stabilization, 1959–1961; Puebloan knowledge and connections precede modern excavation.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/27/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/27/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://home.nps.gov/meve/learn/historyculture/cd_long_house.htm"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          37,
+          15,
+          42
+        ],
+        "lon": [
+          -108,
+          29,
+          8
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "lanse",
+    "name": "L’Anse aux Meadows",
+    "place": "Newfoundland",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 51.584722,
+    "lon": -55.55,
+    "date": "c. 3000 BCE",
+    "start": -3000,
+    "era": "Indigenous and Norse",
+    "focus": "Turf buildings and dated timber",
+    "status": "preview",
+    "desc": "Archaeological remains mark Indigenous activity and a later Norse presence.",
+    "fact": "Tree-ring evidence dates Norse-cut wood to 1021 CE.",
+    "tags": [
+      "coast",
+      "turf",
+      "dendrochronology"
+    ],
+    "source": "https://whc.unesco.org/en/list/4/",
+    "aliases": [
+      "L'Anse aux Meadows"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "1960 investigation by the Ingstads identified ruins; excavations documented turf buildings. Later timber dating: https://doi.org/10.1038/s41586-021-03972-8.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "The 1021 timber date is dated evidence for Norse wood-cutting, not a date for all occupation or construction. Earlier Indigenous activity is not modeled as invented dwellings.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/4/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/4/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02a?wbdisable=true"
+        },
+        {
+          "label": "Norse timber dating (Nature, 2021)",
+          "url": "https://doi.org/10.1038/s41586-021-03972-8"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          51,
+          35,
+          5
+        ],
+        "lon": [
+          -55,
+          33,
+          0
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "palenque",
+    "name": "Palenque",
+    "place": "Chiapas",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 17.48333,
+    "lon": -92.05,
+    "date": "c. 600 CE",
+    "start": 600,
+    "era": "Classic Maya",
+    "focus": "Temple and inscription",
+    "status": "preview",
+    "desc": "Maya civic and ceremonial architecture rises in a wooded foothill setting.",
+    "fact": "Pakal’s tomb was uncovered in 1952.",
+    "tags": [
+      "maya",
+      "temple",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/411/",
+    "aliases": [
+      "Palenque"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "INAH: archaeological clearing of a stairway and chamber revealed Pakal’s tomb in 1952, not a new discovery of the city.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/411/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/411/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.inah.gob.mx/boletines/se-cumplen-71-anos-del-descubrimiento-de-la-tumba-de-pakal-el-grande-en-palenque"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          17,
+          28,
+          59.988
+        ],
+        "lon": [
+          -92,
+          3,
+          0
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "copan",
+    "name": "Copán",
+    "place": "Copán Department",
+    "country": "Honduras",
+    "region": "North America",
+    "lat": 14.838,
+    "lon": -89.142,
+    "date": "c. 426 CE",
+    "start": 426,
+    "era": "Classic Maya",
+    "focus": "Acropolis and stelae",
+    "status": "preview",
+    "desc": "A Maya dynastic center preserves monumental writing and successive construction layers.",
+    "fact": "A 1936 archaeological tunnel revealed earlier construction beneath a monument.",
+    "tags": [
+      "maya",
+      "stelae",
+      "stratigraphy"
+    ],
+    "source": "https://whc.unesco.org/en/list/129/",
+    "aliases": [
+      "Copán"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "IHAH publication documents the 1936 Carnegie tunneling under Structure 10L-26; later excavation reports: https://cdihh.ihah.hn/revistayaxkin/1997_01_02/Ryaxkin1997_01_02LosOr%C3%ADgenesDeLaComplejidadSocialEnCop%C3%A1n_ExcavacionesDebajoDeLaEstructura1_OL_26EnCop%C3%A1n_Honduras.pdf#page=1.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/129/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/129/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://cdihh.ihah.hn/revistayaxkin/1977-02/FechamientosporRadiocarbonoProvenientesdeCopan.pdf#page=2"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          14,
+          50,
+          16.8
+        ],
+        "lon": [
+          -89,
+          8,
+          31.2
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "tiwanaku",
+    "name": "Tiwanaku",
+    "place": "La Paz Department",
+    "country": "Bolivia",
+    "region": "South America",
+    "lat": -16.555003,
+    "lon": -68.673278,
+    "date": "c. 400 CE",
+    "start": 400,
+    "era": "Pre-Inca Andes",
+    "focus": "Stone platforms and remote sensing",
+    "status": "preview",
+    "desc": "A high-altitude ceremonial and urban center developed sophisticated landscape works.",
+    "fact": "Drone imagery and magnetic surveys document buried features.",
+    "tags": [
+      "andes",
+      "stone",
+      "remote sensing"
+    ],
+    "source": "https://whc.unesco.org/en/list/567/",
+    "aliases": [
+      "Tiwanaku"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Drone-derived orthomosaics and elevation models combined with other archaeological evidence; published study https://doi.org/10.1016/j.jasrep.2018.09.023.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Drone orthomosaics/elevations are reported research inputs; the study grid cue is schematic and not an inversion of those data.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/567/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/567/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.unesco.org/en/articles/secrets-tiwanaku-revealed-drone"
+        },
+        {
+          "label": "Drone-based study (2018)",
+          "url": "https://doi.org/10.1016/j.jasrep.2018.09.023"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          -16,
+          33,
+          18.011
+        ],
+        "lon": [
+          -68,
+          40,
+          23.801
+        ]
+      },
+      "observationClass": "detected",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "caral",
+    "name": "Caral-Supe",
+    "place": "Supe Valley",
+    "country": "Peru",
+    "region": "South America",
+    "lat": -10.891667,
+    "lon": -77.521389,
+    "date": "c. 3000 BCE",
+    "start": -3000,
+    "era": "Late Archaic Andes",
+    "focus": "Mounds and circular courts",
+    "status": "preview",
+    "desc": "Early monumental construction developed in a coastal valley.",
+    "fact": "Modern field investigations began in the 1990s.",
+    "tags": [
+      "andes",
+      "mounds",
+      "radiocarbon"
+    ],
+    "source": "https://whc.unesco.org/en/list/1269/",
+    "aliases": [
+      "Caral-Supe"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Zona Caral documents initial surveys in 1994 and excavations from 1996; radiocarbon chronology in UNESCO property description.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/1269/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/1269/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://zonacaral.gob.pe/es/noticias/conmemoran-30-aniversario-de-la-civilizacion-caral-destacando-sus-valores-e-importancia-para-el-peru-y-el-mundo/"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          -10,
+          53,
+          30
+        ],
+        "lon": [
+          -77,
+          31,
+          17
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "brunaboinne",
+    "name": "Brú na Bóinne",
+    "place": "County Meath",
+    "country": "Ireland",
+    "region": "Europe",
+    "lat": 53.694694,
+    "lon": -6.4755,
+    "date": "c. 3200 BCE",
+    "start": -3200,
+    "era": "Neolithic and later",
+    "focus": "Passage tomb landscape",
+    "status": "preview",
+    "desc": "The Boyne bend contains prehistoric passage monuments and later archaeological layers.",
+    "fact": "Drought cropmarks in 2018 revealed additional traces.",
+    "tags": [
+      "neolithic",
+      "mounds",
+      "aerial survey"
+    ],
+    "source": "https://whc.unesco.org/en/list/659/",
+    "aliases": [
+      "Brú na Bóinne"
+    ],
+    "evidence": {
+      "classification": "published-survey",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Official account of aerial cropmarks and archaeological survey in 2018; Newgrange chronology: https://heritageireland.ie/assets/uploads/2021/08/History-Primary-School.pdf#page=9.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "The 2018 aerial cropmarks are a modern observation; this ring is an interpretive cue, not a verified ancient plan or age for each trace.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/659/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/659/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://heritageireland.ie/ga/ailt/a-neolithic-ritual-landscape-revealed/"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          53,
+          41,
+          40.9
+        ],
+        "lon": [
+          -6,
+          28,
+          31.8
+        ]
+      },
+      "observationClass": "detected",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "alhambra",
+    "name": "Alhambra and Generalife",
+    "place": "Granada",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 37.176778,
+    "lon": -3.589917,
+    "date": "c. 1250 CE",
+    "start": 1250,
+    "era": "Nasrid and later",
+    "focus": "Courtyards and gardens",
+    "status": "preview",
+    "desc": "A fortified hilltop complex developed palatial architecture linked to water and gardens.",
+    "fact": "Modern archaeological interventions investigate earlier garden layers.",
+    "tags": [
+      "palace",
+      "water",
+      "stratigraphy"
+    ],
+    "source": "https://whc.unesco.org/en/list/314/",
+    "aliases": [
+      "Alhambra and Generalife"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Patronato historical account and archaeological stratigraphy project: https://www.alhambra-patronato.es/notas-prensa/la-alhambra-comienza-una-nueva-intervencion-arqueologica-en-el-jardin-de-la-alamedilla.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/314/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/314/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia"
+        },
+        {
+          "label": "2023 archaeological intervention",
+          "url": "https://www.alhambra-patronato.es/notas-prensa/la-alhambra-comienza-una-nueva-intervencion-arqueologica-en-el-jardin-de-la-alamedilla"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          37,
+          10,
+          36.4
+        ],
+        "lon": [
+          -3,
+          35,
+          23.7
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "split",
+    "name": "Diocletian’s Palace and historic Split",
+    "place": "Split",
+    "country": "Croatia",
+    "region": "Europe",
+    "lat": 43.508889,
+    "lon": 16.439167,
+    "date": "c. 300 CE",
+    "start": 300,
+    "era": "Late Roman and medieval",
+    "focus": "Palace and living town",
+    "status": "preview",
+    "desc": "A late Roman palace became the framework for a continually adapted town.",
+    "fact": "Clearing and excavations exposed lower vaulted chambers.",
+    "tags": [
+      "roman",
+      "urban layers",
+      "vaults"
+    ],
+    "source": "https://whc.unesco.org/en/list/97/",
+    "aliases": [
+      "Diocletian's Palace and historic Split"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Official Split visitor source records mid-nineteenth-century clearing and twentieth-century excavations of the substructure.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/97/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/97/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://visitsplit.com/index.php/en/529/the-cellars"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          43,
+          30,
+          32
+        ],
+        "lon": [
+          16,
+          26,
+          21
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "acropolis",
+    "name": "Acropolis of Athens",
+    "place": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.97087,
+    "lon": 23.72618,
+    "date": "c. 447 BCE",
+    "start": -447,
+    "era": "Classical Greek and later",
+    "focus": "Temple conservation",
+    "status": "preview",
+    "desc": "Classical temples stand on a plateau shaped by successive historical uses.",
+    "fact": "Systematic conservation and restoration began in 1975.",
+    "tags": [
+      "temples",
+      "classical",
+      "conservation"
+    ],
+    "source": "https://whc.unesco.org/en/list/404/",
+    "aliases": [
+      "Acropolis of Athens"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "YSMA documents the Parthenon’s construction and destruction history and systematic modern restoration.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/404/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/404/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.ysma.gr/en/monuments/parthenon/"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          37,
+          58,
+          15.132
+        ],
+        "lon": [
+          23,
+          43,
+          34.248
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "butrint",
+    "name": "Butrint",
+    "place": "Vlorë County",
+    "country": "Albania",
+    "region": "Europe",
+    "lat": 39.745732,
+    "lon": 20.02095,
+    "date": "c. 400 BCE",
+    "start": -400,
+    "era": "Greek, Roman and later",
+    "focus": "Lagoon settlement",
+    "status": "preview",
+    "desc": "Successive urban cultures developed beside a lagoon and channel.",
+    "fact": "International archaeological excavations began anew in 1994.",
+    "tags": [
+      "greek",
+      "roman",
+      "excavation"
+    ],
+    "source": "https://whc.unesco.org/en/list/570/",
+    "aliases": [
+      "Butrint"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Butrint Foundation documents twentieth-century fieldwork and joint excavations from 1994; reports https://www.butrintfoundation.co.uk/excavation-reports.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO property reference point, not a specific structure",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/570/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/570/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.butrintfoundation.co.uk/about2"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          39,
+          44,
+          44.635
+        ],
+        "lon": [
+          20,
+          1,
+          15.42
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  },
+  {
+    "id": "skarabrae",
+    "name": "Skara Brae",
+    "place": "Orkney, Scotland",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 59.048825,
+    "lon": -3.341608,
+    "date": "c. 3100 BCE",
+    "start": -3100,
+    "era": "Neolithic",
+    "focus": "Stone village and storm exposure",
+    "status": "preview",
+    "desc": "Stone-built homes and passageways survive within a coastal dune landscape.",
+    "fact": "A storm exposed ruins in 1850; later archaeological work investigated them.",
+    "tags": [
+      "neolithic",
+      "stone",
+      "coastal erosion"
+    ],
+    "source": "https://whc.unesco.org/en/list/514/",
+    "aliases": [
+      "Skara Brae"
+    ],
+    "evidence": {
+      "classification": "documentary-archaeology",
+      "note": "Published or institutional evidence context is linked. No actual survey geometry is imported.",
+      "method": "Historic Environment Scotland documents the 1850 storm exposure and later excavations; see https://blog.historicenvironment.scot/2026/01/the-story-of-skara-brae/.",
+      "interpretation": "Illustrative procedural scene only; no measured point cloud, site plan, architectural dimensions, or reconstruction. Phase dates are historical lenses, not precise survey dates or simultaneous building inventories.",
+      "historicalAge": "Selected historical lenses; a later excavation, discovery or research date is not the date a feature was created. No age is inferred from the illustrative geometry.",
+      "geometry": "schematic-no-survey-import",
+      "rights": "No media or geometry imported; source rights not separately cleared. Original factual summaries only.",
+      "coordinateScope": "UNESCO component 514bis-004, not entire group",
+      "sources": [
+        {
+          "label": "Heritage / historical reference",
+          "url": "https://whc.unesco.org/en/list/514/"
+        },
+        {
+          "label": "Coordinate / property reference",
+          "url": "https://whc.unesco.org/en/list/514/maps/"
+        },
+        {
+          "label": "Published method or excavation context",
+          "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
+        }
+      ],
+      "coordinateDMS": {
+        "lat": [
+          59,
+          2,
+          55.77
+        ],
+        "lon": [
+          -3,
+          20,
+          29.79
+        ]
+      },
+      "observationClass": "documented",
+      "interpretationClass": "interpretive"
+    }
+  }
 ]

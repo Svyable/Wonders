@@ -49,28 +49,35 @@ function tpUpdateUI(){if(!tp.id)return;const s=siteMap.get(tp.id),p=PORTAL_MAP.g
  document.getElementById('tpEra').textContent=p.stages[stage].name;
  document.getElementById('tpFinalTick').textContent=p.stages[2].year>=2025?'PRESENT / LEGACY':'TURNING POINT';
  document.getElementById('tpStory').textContent=p.stages[stage].story;
+ const clock=p.stages[stage].clock||(p.stages[stage].year>=2025?'heritage':'history');
+ document.getElementById('tpClockClass').textContent=({history:'Historical occupation / construction',research:'Research or discovery date · not construction',heritage:'Heritage / conservation context'})[clock];
+ document.getElementById('tpClockBadge').textContent=({history:'SCHEMATIC · HISTORY',research:'SCHEMATIC · RESEARCH DATE',heritage:'SCHEMATIC · HERITAGE'})[clock];
+ document.getElementById('tpEvidenceTimeline').textContent=p.evidenceTimeline||'';
+ document.getElementById('tpStageSources').innerHTML=(p.stages[stage].sources||[{label:'Site reference',url:p.source}]).map(x=>`<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.label)} ↗</a>`).join('');
  document.getElementById('tpRange').value=Math.round(tp.p*500);
  document.getElementById('tpStatus').textContent=tp.playing?'PAUSE':'PLAY HISTORY';
  document.getElementById('tpChapter').textContent=`0${stage+1} / 03`;
  tpNode.querySelectorAll('[data-tp-stage]').forEach((b,i)=>b.classList.toggle('active',i===stage));
  if(s){document.getElementById('tpGlobeLabel').textContent=`${Math.abs(s.lat).toFixed(2)}° ${s.lat>=0?'N':'S'} / ${Math.abs(s.lon).toFixed(2)}° ${s.lon>=0?'E':'W'}`;}
 }
-function openPortal(id){const p=PORTAL_MAP.get(id),s=siteMap.get(id);if(!p||!s)return;
+function openPortal(id,requestedYear=null){const p=PORTAL_MAP.get(id),s=siteMap.get(id);if(!p||!s)return;
  closeOverlay();document.getElementById('conversation').classList.remove('open');
- tp.id=id;tp.p=1;tp.playing=false;tp.yaw=id==='petra'?.03:-.59;tp.pitch=.5;tp.zoom=1;tp.last=0;tp.pointers.clear();
+ tp.id=id;tp.p=requestedYear===null?1:p.stages.reduce((best,stage,i)=>Math.abs(stage.year-requestedYear)<Math.abs(p.stages[best].year-requestedYear)?i:best,0);tp.playing=false;tp.yaw=id==='petra'?.03:-.59;tp.pitch=.5;tp.zoom=1;tp.last=0;tp.pointers.clear();
  tpNode.classList.add('open');tpNode.setAttribute('aria-hidden','false');tpNode.querySelector('.tp-grid').scrollTop=0;
  document.getElementById('tpTitle').textContent=s.name;document.getElementById('tpLocation').textContent=`${s.place} · ${s.era}`;
  document.getElementById('tpFocus').textContent=s.focus;
- document.getElementById('tpCaveat').textContent=p.caveat;
+ document.getElementById('tpCaveat').textContent=p.caveat+(p.scene?' '+p.scene.note:'');
  document.getElementById('tpSource').href=p.source;document.getElementById('tpSource').textContent='Primary site reference ↗';
  document.getElementById('tpStages').innerHTML=p.stages.map((e,i)=>`<button type="button" data-tp-stage="${i}" aria-label="Jump to ${escapeHtml(e.name)}"><span>${tpYear(e.year)}</span><strong>${escapeHtml(e.name)}</strong></button>`).join('');
- document.getElementById('tpStageFacts').textContent=`${s.fact}`;
- focusSite(id,true);tpUpdateUI();tpResize();tpDraw();if(!tp.raf)tp.raf=requestAnimationFrame(tpLoop);document.getElementById('tpClose').focus({preventScroll:true});tpNode.querySelector('.tp-grid').scrollTop=0;
+ document.getElementById('tpStageFacts').textContent=s.fact;
+ document.getElementById('tpEvidenceClass').textContent=evidenceLabels[evidenceClass(s)]+' · interpretive model';
+ focusSite(id,true);tpSyncLink();tpUpdateUI();tpResize();tpDraw();if(!tp.raf)tp.raf=requestAnimationFrame(tpLoop);document.getElementById('tpClose').focus({preventScroll:true});tpNode.querySelector('.tp-grid').scrollTop=0;
 }
+function tpSyncLink(){if(!tp.id)return;try{history.replaceState(null,'',`#site=${encodeURIComponent(tp.id)}&year=${Math.round(tpCurrentYear())}&view=portal`)}catch{}}
 function closePortal(){tp.playing=false;tpNode.classList.remove('open');tpNode.setAttribute('aria-hidden','true');if(tp.id){setYear(tpClamp(Math.round(tpCurrentYear()),-10000,2026))}tp.id=null;tp.pointers.clear()}
 document.getElementById('tpClose').onclick=closePortal;
-document.getElementById('tpRange').oninput=e=>{tp.playing=false;tp.p=Number(e.target.value)/500;tpUpdateUI();tpDraw()};
-document.getElementById('tpStages').onclick=e=>{let b=e.target.closest('[data-tp-stage]');if(!b)return;tp.playing=false;tp.p=Number(b.dataset.tpStage);tpUpdateUI();tpDraw()};
+document.getElementById('tpRange').oninput=e=>{tp.playing=false;tp.p=Number(e.target.value)/500;tpSyncLink();tpUpdateUI();tpDraw()};
+document.getElementById('tpStages').onclick=e=>{let b=e.target.closest('[data-tp-stage]');if(!b)return;tp.playing=false;tp.p=Number(b.dataset.tpStage);tpSyncLink();tpUpdateUI();tpDraw()};
 document.getElementById('tpPlay').onclick=()=>{if(tp.p>=1.99&&!tp.playing)tp.p=0;tp.playing=!tp.playing;tpUpdateUI()};
 document.getElementById('tpReset').onclick=()=>{tp.yaw=tp.id==='petra'?.03:-.59;tp.pitch=.5;tp.zoom=1;tpDraw()};
 document.getElementById('tpZoomIn').onclick=()=>{tp.zoom=tpClamp(tp.zoom*1.18,.67,1.7);tpDraw()};
@@ -81,7 +88,7 @@ tpCanvas.addEventListener('pointerdown',e=>{tpCanvas.setPointerCapture(e.pointer
 tpCanvas.addEventListener('pointermove',e=>{if(!tp.pointers.has(e.pointerId))return;const old=tp.pointers.get(e.pointerId);tp.pointers.set(e.pointerId,[e.clientX,e.clientY]);if(tp.pointers.size===2){const pts=[...tp.pointers.values()];const d=Math.hypot(pts[0][0]-pts[1][0],pts[0][1]-pts[1][1]);if(tp.pinchDistance)tp.zoom=tpClamp(tp.zoom*d/tp.pinchDistance,.65,1.8);tp.pinchDistance=d;tpDraw();return}tp.pinchDistance=null;tp.yaw+=(e.clientX-old[0])*.009;tp.pitch=tpClamp(tp.pitch+(e.clientY-old[1])*.005,.15,1.12);tpDraw()});
 for(let ev of ['pointerup','pointercancel','lostpointercapture'])tpCanvas.addEventListener(ev,e=>{tp.pointers.delete(e.pointerId);tp.drag=tp.pointers.size>0;tp.pinchDistance=null});
 tpCanvas.addEventListener('wheel',e=>{if(!tp.id)return;e.preventDefault();tp.zoom=tpClamp(tp.zoom*(e.deltaY>0?.91:1.10),.65,1.8);tpDraw()},{passive:false});
-tpNode.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();closePortal()}else if(e.key==='ArrowRight'&&!['INPUT'].includes(document.activeElement.tagName)){e.preventDefault();tp.p=tpClamp(tp.p+.1,0,2);tpUpdateUI();tpDraw()}else if(e.key==='ArrowLeft'&&!['INPUT'].includes(document.activeElement.tagName)){e.preventDefault();tp.p=tpClamp(tp.p-.1,0,2);tpUpdateUI();tpDraw()}});
+tpNode.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();closePortal()}else if(e.key==='ArrowRight'&&!['INPUT'].includes(document.activeElement.tagName)){e.preventDefault();tp.p=tpClamp(tp.p+.1,0,2);tpSyncLink();tpUpdateUI();tpDraw()}else if(e.key==='ArrowLeft'&&!['INPUT'].includes(document.activeElement.tagName)){e.preventDefault();tp.p=tpClamp(tp.p-.1,0,2);tpSyncLink();tpUpdateUI();tpDraw()}});
 function tpLoop(now){tp.raf=requestAnimationFrame(tpLoop);if(!tp.id)return;const dt=tp.last?Math.min(.07,(now-tp.last)/1000):0;tp.last=now;if(tp.playing){tp.p=tpClamp(tp.p+dt*.21,0,2);if(tp.p>=2)tp.playing=false;tpUpdateUI();tpDraw()}}
 function tpResize(){if(!tp.id)return;const rect=tpCanvas.getBoundingClientRect();if(!rect.width||!rect.height)return;const ratio=Math.min(devicePixelRatio||1,2);const w=Math.round(rect.width*ratio),h=Math.round(rect.height*ratio);if(tpCanvas.width!==w||tpCanvas.height!==h){tpCanvas.width=w;tpCanvas.height=h}tpCtx.setTransform(ratio,0,0,ratio,0,0)}
 window.addEventListener('resize',()=>{if(tp.id){tpResize();tpDraw()}});
@@ -132,6 +139,43 @@ function tpScene(id,time){const P=PORTAL_MAP.get(id),C=TP_COLORS[P.palette]||TP_
  // Symmetric procedural marks make the area feel like a geospatial field diorama.
  for(let z=-9;z<=9;z+=3)for(let x=-12;x<=12;x+=3){if(Math.abs(x)>12||Math.abs(z)>9)continue;obox(x,-.001,z,.03,.009,.03,tpMix(C.ground,C.light,.24))}
  const baseFaceCount=faces.length;
+ // New sites use individually authored feature sets. Heights are narrative units.
+ // Phase factors illustrate named changes, never inferred historical measurements.
+ if(P.scene){
+  const i=time<1?0:1,fraction=tpClamp(time-i,0,1);
+  for(const f of P.scene.features){
+   const k=tpLerp(f.phases[i],f.phases[i+1],fraction);
+   if(k<=.001)continue;
+   const a=f.args,c=C[f.color]||C.stone;
+   switch(f.shape){
+    case 'box':obox(a[0],a[1]*k,a[2],a[3],a[4]*k,a[5],c,a[6]||0);break;
+    case 'cylinder':cyl(a[0],a[1]*k,a[2],a[3],a[4]*k,c,a[5]||12);break;
+    case 'cone':cone(a[0],a[1]*k,a[2],a[3],a[4],a[5]*k,c,a[6]||12);break;
+    case 'pyramid':pyramid(a[0],a[1],a[2],a[3]*k,a[4],c);break;
+    case 'ring':ring(a[0],a[1],a[2],a[3],a[4]*k,a[5],c,a[6]||Math.PI*2);break;
+    case 'path':linePath(a[0],a[1]*k,a[2],c);break;
+    case 'water':pool(a[0],a[1],a[2],a[3]);break;
+    case 'tree':tree(a[0],a[1],a[2]*k);break;
+    case 'stairs':stairs(a[0],a[1],a[2],a[3]*k,a[4]);break;
+    case 'walls':lowWalls(a[0],a[1],a[2],a[3],a[4]*k,c,a[5]||0);break;
+    case 'roof':pitchedRoof(a[0],a[1],a[2],a[3],a[4]*k,c);break;
+    case 'wheel':{
+      // A stylized upright disc, not a measured diameter.
+      const [x,y,z,r,d]=a;const pts=[];
+      for(let j=0;j<16;j++){const t=j*Math.PI/8;pts.push([x+r*Math.cos(t),y*k+r*Math.sin(t)*k,z])}
+      polygon(pts,c);polygon(pts.map(([px,py,pz])=>[px,py,pz+d]),tpMix(c,C.light,.14));break;
+    }
+    case 'arch':{
+      const [x,y,z,r,w,d]=a;
+      for(let j=0;j<12;j++){const t=j*Math.PI/12,nt=(j+1)*Math.PI/12;
+        for(let dz of [0,d])polygon([[x+r*Math.cos(t),y*k+r*Math.sin(t)*k,z+dz],[x+(r+w)*Math.cos(t),y*k+(r+w)*Math.sin(t)*k,z+dz],[x+(r+w)*Math.cos(nt),y*k+(r+w)*Math.sin(nt)*k,z+dz],[x+r*Math.cos(nt),y*k+r*Math.sin(nt)*k,z+dz]],c);
+      }break;
+    }
+    default:throw Error('Unknown authored feature '+f.shape);
+   }
+  }
+  return {faces,C,build,aged,baseFaceCount};
+ }
  switch(id){
  case 'gobekli':{
   for(const [cx,cz,rr] of [[-3.7,0,5],[5,1.5,3.6]]){ring(cx,cz,rr,22,.75*safe,.72,C.dark);for(let i=0;i<12;i++){const a=i*Math.PI/6,x=cx+rr*Math.cos(a),z=cz+rr*Math.sin(a);obox(x,0,z,.58,(2.4+(i%3)*.15)*safe,.53,C.stone);obox(x,2.16*safe,z,1.16,.43*safe,.54,C.light)}for(let dx of [-1.4,1.4]){obox(cx+dx,0,cz,.79,4.3*safe,.72,C.light);obox(cx+dx,4.0*safe,cz,1.68,.50*safe,.76,C.stone)}}break}
