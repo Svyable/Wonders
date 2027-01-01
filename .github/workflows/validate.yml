@@ -19,5 +19,10 @@ jobs:
       - name: Rebuild standalone HTML and assert checked-in reproducibility
         run: |
           cp index.html /tmp/WonderTime-prebuild.html
+          python source/subsurface/build.py
+          git diff --exit-code -- beneath/index.html
           python source/build.py
           cmp -s /tmp/WonderTime-prebuild.html index.html
+          python source/build_share_routes.py
+          git diff --exit-code -- giza/index.html
+          python tests/share_cards.py . --metadata-only

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "baseURL": "https://svyable.github.io/Wonders/",
+  "sites": [
+    {
+      "id": "giza",
+      "year": -2500,
+      "image": "giza-atlas-social-v3.jpg",
+      "title": "Wonders: Giza",
+      "description": "Enter the actual interactive Giza atlas around 2500 BCE. Trace the native timeline, then explore source-linked BENEATH observations and interpretive sections.",
+      "alt": "Actual Wonders Giza timeline view and BENEATH schematic research view; native visualizations, not measured survey or scan data."
+    }
+  ]
+}

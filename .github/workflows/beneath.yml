@@ -9,6 +9,12 @@ on:
       - 'tests/subsurface_grid.test.js'
       - 'tests/subsurface_browser.py'
       - 'tests/beneath_root_browser.py'
+      - 'tests/capture_native_share.py'
+      - 'tests/share_cards.py'
+      - 'source/share_routes.json'
+      - 'source/build_share_routes.py'
+      - 'source/publish_pages.py'
+      - 'giza/**'
       - 'source/template.html'
       - 'source/build.py'
       - 'index.html'
@@ -22,6 +28,12 @@ on:
       - 'tests/subsurface_grid.test.js'
       - 'tests/subsurface_browser.py'
       - 'tests/beneath_root_browser.py'
+      - 'tests/capture_native_share.py'
+      - 'tests/share_cards.py'
+      - 'source/share_routes.json'
+      - 'source/build_share_routes.py'
+      - 'source/publish_pages.py'
+      - 'giza/**'
       - 'source/template.html'
       - 'source/build.py'
       - 'index.html'
@@ -30,7 +42,7 @@ permissions:
   contents: read
 jobs:
   contract:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,7 +62,25 @@ jobs:
           node --check /tmp/beneath.js
       - name: Install browser test dependencies
         run: |
-          python -m pip install playwright
+          python -m pip install playwright==1.56.0 Pillow==11.3.0
           python -m playwright install --with-deps chromium
+      - name: Capture genuine native Giza and BENEATH candidate media
+        if: github.event_name == 'pull_request'
+        run: |
+          python source/build.py
+          python source/build_share_routes.py
+          git diff --exit-code -- index.html giza/index.html
+          python tests/capture_native_share.py
+          python tests/share_cards.py .
+          out="$RUNNER_TEMP/wonders-candidate"
+          python source/publish_pages.py --out "$out"
+          python source/publish_pages.py --check --out "$out"
+          python tests/share_cards.py "$out"
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'pull_request'
+        with:
+          name: native-giza-share-review
+          path: artifacts/native-share/
+          if-no-files-found: warn
       - run: python tests/subsurface_browser.py
       - run: python tests/beneath_root_browser.py

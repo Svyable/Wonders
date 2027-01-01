@@ -1,8 +1,8 @@
-# WonderTime 3.0 — The World Is a Time Machine
+# Wonders — The World Is a Time Machine
 
 **Release:** 16 November 2026 · **Format:** one portable HTML application with an editable source package.
 
-WonderTime has become a 24-site planetary atlas: **two legacy deep site atlases (Giza and Hawara)** and **22 new interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
+Wonders has become a 24-site planetary atlas: **two legacy deep site atlases (Giza and Hawara)** and **22 new interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
 
 ## Run
 
