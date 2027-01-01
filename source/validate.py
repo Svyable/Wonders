@@ -14,7 +14,7 @@ for s in sites:
     ids.add(s['id'])
     assert all(s.get(k) for k in ('id','name','place','country','region','date','era','desc','source'))
     assert -90<=s['lat']<=90 and -180<=s['lon']<=180
-    assert -12000<=s['start']<=2026
+    assert -50000<=s['start']<=2026
     assert s['region'] in ('Africa','Asia','Europe','North America','South America','Oceania')
     assert s['status'] in ('preview','immersive') and https(s['source'])
     if 'evidence' in s:
@@ -31,7 +31,7 @@ for s in sites:
                 assert abs(dec-s[axis])<1e-5,(s['id'],axis,dec,s[axis])
 for e in events:
     assert e['site_id'] in ids,e['site_id']
-    assert isinstance(e['year'],(int,float)) and -12000<=e['year']<=2026
+    assert isinstance(e['year'],(int,float)) and -50000<=e['year']<=2026
     assert e.get('title') and e.get('description')
     if e.get('entry_type')=='portal-phase':
         assert e['clock'] in ('history','research','heritage') and sources(e['sources'])

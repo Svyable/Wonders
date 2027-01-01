@@ -3963,5 +3963,2707 @@
         "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
       }
     ]
+  },
+  {
+    "site_id": "headsmash",
+    "year": -4000,
+    "title": "Early documented use",
+    "description": "A representative early horizon of almost six millennia of activity.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/158/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.headsmashedin.ca/?lang=en"
+      }
+    ]
+  },
+  {
+    "site_id": "headsmash",
+    "year": 1800,
+    "title": "Late traditional use",
+    "description": "The landscape remains part of Plains communities’ traditional knowledge.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/158/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.headsmashedin.ca/?lang=en"
+      }
+    ]
+  },
+  {
+    "site_id": "headsmash",
+    "year": 1981,
+    "title": "World Heritage recognition",
+    "description": "The public heritage designation recognizes archaeological and cultural significance.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/158/"
+      }
+    ]
+  },
+  {
+    "site_id": "aisinaipi",
+    "year": -2000,
+    "title": "Earlier occupation evidence",
+    "description": "The valley contains archaeological deposits dated to prehistoric activity; this lens is not a glyph date.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1597/"
+      }
+    ]
+  },
+  {
+    "site_id": "aisinaipi",
+    "year": 1700,
+    "title": "Continuing cultural connection",
+    "description": "Blackfoot traditions maintain enduring ties to the landscape; representative historical period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1597/"
+      }
+    ]
+  },
+  {
+    "site_id": "aisinaipi",
+    "year": 2019,
+    "title": "World Heritage recognition",
+    "description": "Designation recognizes a living sacred landscape, not a newly discovered culture.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1597/"
+      }
+    ]
+  },
+  {
+    "site_id": "chaco",
+    "year": 850,
+    "title": "Early center",
+    "description": "Public architecture develops in the canyon.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/353/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.nps.gov/chcu/planyourvisit/pueblo-bonito.htm"
+      }
+    ]
+  },
+  {
+    "site_id": "chaco",
+    "year": 1100,
+    "title": "Great-house period",
+    "description": "Large masonry buildings organize ceremonial and communal spaces.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/353/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.nps.gov/chcu/planyourvisit/pueblo-bonito.htm"
+      }
+    ]
+  },
+  {
+    "site_id": "chaco",
+    "year": 1250,
+    "title": "Late center horizon",
+    "description": "The UNESCO chronology places the major center’s later period around this date.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/353/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.nps.gov/chcu/planyourvisit/pueblo-bonito.htm"
+      }
+    ]
+  },
+  {
+    "site_id": "povertypoint",
+    "year": -1750,
+    "title": "Early monumental horizon",
+    "description": "A community modifies the raised valley landform.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1435/"
+      }
+    ]
+  },
+  {
+    "site_id": "povertypoint",
+    "year": -1300,
+    "title": "Late monumental horizon",
+    "description": "Concentric ridges and mounds mark the later part of the published chronology.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1435/"
+      }
+    ]
+  },
+  {
+    "site_id": "povertypoint",
+    "year": 2014,
+    "title": "World Heritage recognition",
+    "description": "The site is recognized as an outstanding example of Indigenous earth construction.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1435/"
+      }
+    ]
+  },
+  {
+    "site_id": "montealban",
+    "year": -500,
+    "title": "Early urban center",
+    "description": "Settlement and civic architecture develop on the summit.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/415/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://lugares.inah.gob.mx/en/node/5597"
+      }
+    ]
+  },
+  {
+    "site_id": "montealban",
+    "year": 500,
+    "title": "Major Zapotec center",
+    "description": "Platforms and terraces shape the ceremonial core.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/415/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://lugares.inah.gob.mx/en/node/5597"
+      }
+    ]
+  },
+  {
+    "site_id": "montealban",
+    "year": 1932,
+    "title": "Archaeological research",
+    "description": "Caso’s excavation program investigates the site’s material history.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/415/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.oaxaca.gob.mx/ageo/el-arqueologo-alfonso-caso-y-su-informe-con-relacion-a-los-trabajos-en-monte-alban/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://lugares.inah.gob.mx/en/node/5597"
+      }
+    ]
+  },
+  {
+    "site_id": "uxmal",
+    "year": 700,
+    "title": "Early monumental horizon",
+    "description": "The town develops in the early part of its published building chronology.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/791/"
+      }
+    ]
+  },
+  {
+    "site_id": "uxmal",
+    "year": 900,
+    "title": "Puuc civic architecture",
+    "description": "Courtyard complexes and high stepped forms shape the center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/791/"
+      }
+    ]
+  },
+  {
+    "site_id": "uxmal",
+    "year": 1996,
+    "title": "World Heritage recognition",
+    "description": "Public designation recognizes Uxmal and its associated towns.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/791/"
+      }
+    ]
+  },
+  {
+    "site_id": "joyaceren",
+    "year": 550,
+    "title": "Farming village",
+    "description": "After earlier ash deposits weathered, a farming community developed.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/675/"
+      }
+    ]
+  },
+  {
+    "site_id": "joyaceren",
+    "year": 600,
+    "title": "Volcanic burial",
+    "description": "A later eruption buried the settlement around this period; chronology approximate.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/675/"
+      }
+    ]
+  },
+  {
+    "site_id": "joyaceren",
+    "year": 1976,
+    "title": "Archaeological exposure",
+    "description": "Construction unexpectedly uncovered a clay-built structure.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/675/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/activities/751/"
+      }
+    ]
+  },
+  {
+    "site_id": "quirigua",
+    "year": 200,
+    "title": "Early settlement",
+    "description": "The published history records occupation from the second century.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/149/"
+      }
+    ]
+  },
+  {
+    "site_id": "quirigua",
+    "year": 750,
+    "title": "Dynastic monument phase",
+    "description": "Tall carved monuments mark the eighth-century autonomous polity.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/149/"
+      }
+    ]
+  },
+  {
+    "site_id": "quirigua",
+    "year": 1981,
+    "title": "World Heritage recognition",
+    "description": "The protected site receives international designation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/149/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanagustin",
+    "year": 100,
+    "title": "Early published horizon",
+    "description": "A representative early century within the documented flourishing period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/744/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanagustin",
+    "year": 600,
+    "title": "Monumental tradition",
+    "description": "Carved forms and earthen settings mark an enduring tradition, not a fixed building inventory.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/744/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanagustin",
+    "year": 1995,
+    "title": "World Heritage recognition",
+    "description": "Designation acknowledges the archaeological park’s significance.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/744/"
+      }
+    ]
+  },
+  {
+    "site_id": "chanchan",
+    "year": 1000,
+    "title": "Urban development",
+    "description": "The Chimú capital develops in the coastal desert.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/366/"
+      }
+    ]
+  },
+  {
+    "site_id": "chanchan",
+    "year": 1450,
+    "title": "Late capital",
+    "description": "The great walled city reaches the late phase of its political prominence.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/366/"
+      }
+    ]
+  },
+  {
+    "site_id": "chanchan",
+    "year": 1986,
+    "title": "World Heritage recognition",
+    "description": "The property is recognized and listed in danger, reflecting conservation concerns.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/366/"
+      }
+    ]
+  },
+  {
+    "site_id": "chavin",
+    "year": -1500,
+    "title": "Early cultural horizon",
+    "description": "Early published chronology marks development of the Chavín cultural horizon.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/330/"
+      }
+    ]
+  },
+  {
+    "site_id": "chavin",
+    "year": -700,
+    "title": "Ceremonial center",
+    "description": "Plazas and stone structures organize a significant pilgrimage center.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/330/"
+      }
+    ]
+  },
+  {
+    "site_id": "chavin",
+    "year": 1985,
+    "title": "World Heritage recognition",
+    "description": "Modern heritage recognition establishes no additional ancient construction date.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/330/"
+      }
+    ]
+  },
+  {
+    "site_id": "serracapivara",
+    "year": -10000,
+    "title": "Prehistoric landscape lens",
+    "description": "Broad ancient context for archaeological deposits and rock art, not a date for a specific image or earliest occupation.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/606/"
+      }
+    ]
+  },
+  {
+    "site_id": "serracapivara",
+    "year": 1979,
+    "title": "National park established",
+    "description": "A public conservation framework is established for the cultural landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/606/"
+      }
+    ]
+  },
+  {
+    "site_id": "serracapivara",
+    "year": 1991,
+    "title": "World Heritage recognition",
+    "description": "International designation recognizes its archaeological significance.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/606/"
+      }
+    ]
+  },
+  {
+    "site_id": "cuevamanos",
+    "year": -11000,
+    "title": "Early rock-art horizon",
+    "description": "A representative early lens of the published prehistoric age range.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/936/"
+      }
+    ]
+  },
+  {
+    "site_id": "cuevamanos",
+    "year": -7500,
+    "title": "Later rock-art horizon",
+    "description": "The broad rock-art chronology spans distinct episodes, with no single age assigned to a panel.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/936/"
+      }
+    ]
+  },
+  {
+    "site_id": "cuevamanos",
+    "year": 1999,
+    "title": "World Heritage recognition",
+    "description": "International designation recognizes the protected canyon site.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/936/"
+      }
+    ]
+  },
+  {
+    "site_id": "ggantija",
+    "year": -3600,
+    "title": "Early temple horizon",
+    "description": "A Neolithic megalithic construction tradition develops.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/132/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://visitgozo.com/wp-content/uploads/2024/03/XAGHRA_ENGLISH_NM.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "site_id": "ggantija",
+    "year": -3000,
+    "title": "Later temple horizon",
+    "description": "Lobed chambers and massive walls remain part of the later temple period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/132/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://visitgozo.com/wp-content/uploads/2024/03/XAGHRA_ENGLISH_NM.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "site_id": "ggantija",
+    "year": 1980,
+    "title": "World Heritage recognition",
+    "description": "The Ġgantija site receives World Heritage recognition; the serial property later expanded.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/132/"
+      }
+    ]
+  },
+  {
+    "site_id": "mycenae",
+    "year": -1500,
+    "title": "Palatial cultural horizon",
+    "description": "Mycenaean culture develops monumental centers in this period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/941/"
+      }
+    ]
+  },
+  {
+    "site_id": "mycenae",
+    "year": -1250,
+    "title": "Fortified center",
+    "description": "Massive stone masonry and monumental entrances dominate the civic landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/941/"
+      }
+    ]
+  },
+  {
+    "site_id": "mycenae",
+    "year": 1876,
+    "title": "Archaeological excavations",
+    "description": "Schliemann’s excavation program investigates graves at Mycenae.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/941/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.argolisculture.gr/media/1577/mycenae.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "site_id": "delphi",
+    "year": -800,
+    "title": "Sanctuary develops",
+    "description": "The published history places the sanctuary’s development in the eighth century BCE.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/393/"
+      }
+    ]
+  },
+  {
+    "site_id": "delphi",
+    "year": -550,
+    "title": "Pan-Hellenic center",
+    "description": "The site becomes a prominent religious and civic meeting place.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/393/"
+      }
+    ]
+  },
+  {
+    "site_id": "delphi",
+    "year": 1892,
+    "title": "Great Excavation",
+    "description": "Systematic archaeological work investigates the surviving monumental complex.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/393/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://delphi.culture.gr/archaelogical-site/excavations/"
+      }
+    ]
+  },
+  {
+    "site_id": "aquileia",
+    "year": -181,
+    "title": "Roman colony",
+    "description": "The city’s foundation anchors its early Roman history.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/825/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.fondazioneaquileia.it/en/must-see/basilica"
+      }
+    ]
+  },
+  {
+    "site_id": "aquileia",
+    "year": 400,
+    "title": "Late antique basilica context",
+    "description": "A religious complex develops within the late antique urban setting.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/825/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.fondazioneaquileia.it/en/must-see/basilica"
+      }
+    ]
+  },
+  {
+    "site_id": "aquileia",
+    "year": 1031,
+    "title": "Medieval basilica phase",
+    "description": "The later basilica incorporates older architectural and mosaic contexts.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/825/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.fondazioneaquileia.it/en/must-see/basilica"
+      }
+    ]
+  },
+  {
+    "site_id": "cerveteri",
+    "year": -800,
+    "title": "Early necropolis horizon",
+    "description": "Burial traditions develop within the published chronology.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      }
+    ]
+  },
+  {
+    "site_id": "cerveteri",
+    "year": -500,
+    "title": "Monumental tumuli",
+    "description": "Rock-cut tombs and earthen mounds organize a city-like funerary landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      }
+    ]
+  },
+  {
+    "site_id": "cerveteri",
+    "year": 2004,
+    "title": "World Heritage recognition",
+    "description": "International designation recognizes the Etruscan necropolises.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      }
+    ]
+  },
+  {
+    "site_id": "portanigra",
+    "year": 170,
+    "title": "Roman gate horizon",
+    "description": "A monumental stone gate takes shape in the Roman city.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/367/"
+      }
+    ]
+  },
+  {
+    "site_id": "portanigra",
+    "year": 1100,
+    "title": "Medieval reuse",
+    "description": "The older gate is adapted in the medieval urban context.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/367/"
+      }
+    ]
+  },
+  {
+    "site_id": "portanigra",
+    "year": 1986,
+    "title": "World Heritage recognition",
+    "description": "The surviving gate is designated as part of Trier’s monument group.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/367/"
+      }
+    ]
+  },
+  {
+    "site_id": "pontdugard",
+    "year": 50,
+    "title": "Aqueduct construction",
+    "description": "The mid-first-century chronology places the crossing in the Roman supply system.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/344/"
+      }
+    ]
+  },
+  {
+    "site_id": "pontdugard",
+    "year": 150,
+    "title": "Working water infrastructure",
+    "description": "The bridge illustrates gravity-fed water delivery to ancient Nîmes.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/344/"
+      }
+    ]
+  },
+  {
+    "site_id": "pontdugard",
+    "year": 1985,
+    "title": "World Heritage recognition",
+    "description": "Historic engineering and surviving masonry receive international designation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/344/"
+      }
+    ]
+  },
+  {
+    "site_id": "lascaux",
+    "year": -17000,
+    "title": "Approximate decorated-cave horizon",
+    "description": "An illustrative broad Upper Palaeolithic lens; figures do not all have one proven date.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/85/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/four-discoverers"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/max-sarradet-1915-2006"
+      }
+    ]
+  },
+  {
+    "site_id": "lascaux",
+    "year": 1940,
+    "title": "Recorded discovery",
+    "description": "The modern discovery opens a new stage of documentation.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/85/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/four-discoverers"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/max-sarradet-1915-2006"
+      }
+    ]
+  },
+  {
+    "site_id": "lascaux",
+    "year": 1963,
+    "title": "Conservation closure",
+    "description": "Public access to the original cave ends to protect its fragile environment.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/85/"
+      }
+    ]
+  },
+  {
+    "site_id": "nessebar",
+    "year": -1000,
+    "title": "Early settlement horizon",
+    "description": "A Thracian settlement develops on the Black Sea peninsula.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/217/"
+      }
+    ]
+  },
+  {
+    "site_id": "nessebar",
+    "year": -550,
+    "title": "Greek colony horizon",
+    "description": "The early sixth-century BCE chronology records colonial development.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/217/"
+      }
+    ]
+  },
+  {
+    "site_id": "nessebar",
+    "year": 1000,
+    "title": "Medieval coastal town",
+    "description": "Byzantine-era urban architecture forms another historical layer.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/217/"
+      }
+    ]
+  },
+  {
+    "site_id": "boyana",
+    "year": 950,
+    "title": "Early church",
+    "description": "The eastern church is built in the tenth century.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/42/"
+      }
+    ]
+  },
+  {
+    "site_id": "boyana",
+    "year": 1259,
+    "title": "Medieval painted phase",
+    "description": "A dated painting program is completed in the second church.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/42/"
+      }
+    ]
+  },
+  {
+    "site_id": "boyana",
+    "year": 1810,
+    "title": "Later addition lens",
+    "description": "A further church building completes the ensemble in the early nineteenth century.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/42/"
+      }
+    ]
+  },
+  {
+    "site_id": "sarmizegetusa",
+    "year": -50,
+    "title": "Dacian monumental horizon",
+    "description": "Terraced and masonry settings develop in the late Iron Age.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/906/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.romansociety.org/Portals/0/Report_JoaoFonte.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "site_id": "sarmizegetusa",
+    "year": 106,
+    "title": "End of Dacian royal phase",
+    "description": "Roman conquest ends the political context of the Dacian capitals.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/906/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://www.romansociety.org/Portals/0/Report_JoaoFonte.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "site_id": "sarmizegetusa",
+    "year": 1999,
+    "title": "World Heritage recognition",
+    "description": "The fortresses receive international heritage designation.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/906/"
+      }
+    ]
+  },
+  {
+    "site_id": "jelling",
+    "year": 950,
+    "title": "Royal mound horizon",
+    "description": "The monumental landscape reflects the tenth-century royal context.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/697/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/ny-undersoegelse-jelling-palisade-er-fra-harald-blaatands-tid/"
+      }
+    ]
+  },
+  {
+    "site_id": "jelling",
+    "year": 965,
+    "title": "Christian transition",
+    "description": "Harald’s runestone and church context reflect a major religious transition.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/697/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/ny-undersoegelse-jelling-palisade-er-fra-harald-blaatands-tid/"
+      }
+    ]
+  },
+  {
+    "site_id": "jelling",
+    "year": 2007,
+    "title": "New archaeological excavations",
+    "description": "Archaeologists identify a large enclosure and earlier building phases.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase evidence",
+        "url": "https://whc.unesco.org/en/list/697/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/new-excavations-at-jelling/"
+      },
+      {
+        "label": "Phase evidence",
+        "url": "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/ny-undersoegelse-jelling-palisade-er-fra-harald-blaatands-tid/"
+      }
+    ]
+  },
+  {
+    "site_id": "timbuktu",
+    "year": 1300,
+    "title": "Mosque building",
+    "description": "Construction traditions associated with the medieval city develop.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/119/"
+      }
+    ]
+  },
+  {
+    "site_id": "timbuktu",
+    "year": 1550,
+    "title": "Scholarly centre",
+    "description": "Mosques, schools and manuscript exchange help sustain an intellectual hub.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/119/"
+      }
+    ]
+  },
+  {
+    "site_id": "timbuktu",
+    "year": 2026,
+    "title": "Living manuscripts and architecture",
+    "description": "Communities and conservation projects preserve religious buildings and written collections.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/119/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://www.aliph-foundation.org/en/projects/preserving-manuscripts-in-the-al-aqib-library-sankore-mosque-of-timbuktu"
+      }
+    ]
+  },
+  {
+    "site_id": "timgad",
+    "year": 100,
+    "title": "Colony founded",
+    "description": "A new Roman colony is laid out with two major perpendicular axes.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/194/"
+      }
+    ]
+  },
+  {
+    "site_id": "timgad",
+    "year": 200,
+    "title": "Urban development",
+    "description": "Public buildings and streets develop within and around the geometric city plan.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/194/"
+      }
+    ]
+  },
+  {
+    "site_id": "timgad",
+    "year": 2026,
+    "title": "Exposed street fabric",
+    "description": "Ruins allow the ancient layout to be read from ground-level traces.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/194/"
+      }
+    ]
+  },
+  {
+    "site_id": "leptis",
+    "year": -650,
+    "title": "Trading port",
+    "description": "Phoenician trading settlement develops beside the Mediterranean.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/183/"
+      }
+    ]
+  },
+  {
+    "site_id": "leptis",
+    "year": 210,
+    "title": "Severan city",
+    "description": "Imperial building activity expands and embellishes public spaces.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/183/"
+      }
+    ]
+  },
+  {
+    "site_id": "leptis",
+    "year": 2026,
+    "title": "Archaeological harbour",
+    "description": "Excavated monuments and port remains preserve the city’s changing fabric.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/183/"
+      }
+    ]
+  },
+  {
+    "site_id": "cyrene",
+    "year": -600,
+    "title": "Colonial city",
+    "description": "Greek settlement from Thera grows into a regional urban centre.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/190/"
+      }
+    ]
+  },
+  {
+    "site_id": "cyrene",
+    "year": 365,
+    "title": "Earthquake transition",
+    "description": "A major earthquake marks the end of Cyrene’s long period of prominence.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/190/"
+      }
+    ]
+  },
+  {
+    "site_id": "cyrene",
+    "year": 2026,
+    "title": "Layered ruins",
+    "description": "Surviving Greek and Roman structures offer evidence of a changing urban landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/190/"
+      }
+    ]
+  },
+  {
+    "site_id": "carthage",
+    "year": -850,
+    "title": "Punic foundation",
+    "description": "A settlement emerges beside the Gulf of Tunis.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/37/"
+      }
+    ]
+  },
+  {
+    "site_id": "carthage",
+    "year": -146,
+    "title": "Destruction and rebuilding",
+    "description": "The Punic city is destroyed; a later Roman city develops on the site.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/37/"
+      }
+    ]
+  },
+  {
+    "site_id": "carthage",
+    "year": 2026,
+    "title": "Archaeological palimpsest",
+    "description": "Excavations and surviving Roman monuments preserve layers of the two cities.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/37/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://openheritage3d.org/project.php?id=qkhk-s475"
+      }
+    ]
+  },
+  {
+    "site_id": "mapungubwe",
+    "year": 900,
+    "title": "Earlier settlements",
+    "description": "The regional settlement network begins its documented growth.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1099/"
+      }
+    ]
+  },
+  {
+    "site_id": "mapungubwe",
+    "year": 1250,
+    "title": "Kingdom at prominence",
+    "description": "Hilltop and dependent settlements reflect changing political and commercial institutions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1099/"
+      }
+    ]
+  },
+  {
+    "site_id": "mapungubwe",
+    "year": 2026,
+    "title": "Landscape archaeology",
+    "description": "Archaeological research and conservation record the connected sites.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1099/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://www.up.ac.za/research-matters/news/analysis-continued-threat-of-coal-mining-mapungubwe-world-heritage-site"
+      }
+    ]
+  },
+  {
+    "site_id": "koutammakou",
+    "year": 600,
+    "title": "Earlier community history",
+    "description": "The Beninese portion includes evidence of long occupation, not a date for today’s houses.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1140/"
+      }
+    ]
+  },
+  {
+    "site_id": "koutammakou",
+    "year": 2004,
+    "title": "Togolese inscription",
+    "description": "The internationally recognized heritage area reflects enduring land and building traditions.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1140/"
+      }
+    ]
+  },
+  {
+    "site_id": "koutammakou",
+    "year": 2023,
+    "title": "Transboundary extension",
+    "description": "The protected property is extended to neighbouring Benin.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1140/"
+      }
+    ]
+  },
+  {
+    "site_id": "aapravasi",
+    "year": 1834,
+    "title": "Indenture system begins",
+    "description": "British colonial policy begins its indentured-labour experiment as an alternative to enslaved labour; exploitative constraints persist.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1227/"
+      }
+    ]
+  },
+  {
+    "site_id": "aapravasi",
+    "year": 1900,
+    "title": "Migration and labour",
+    "description": "The port depot records people entering or transiting the labour system.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1227/"
+      }
+    ]
+  },
+  {
+    "site_id": "aapravasi",
+    "year": 2026,
+    "title": "Preserved testimony",
+    "description": "Surviving buildings document an unequal labour system and its human consequences.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1227/"
+      }
+    ]
+  },
+  {
+    "site_id": "mbanzakongo",
+    "year": 1350,
+    "title": "Capital takes shape",
+    "description": "The royal and civic landscape develops within the kingdom.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1511/"
+      }
+    ]
+  },
+  {
+    "site_id": "mbanzakongo",
+    "year": 1500,
+    "title": "Cultural encounters",
+    "description": "Introduced European-style stone building joins indigenous urban traditions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1511/"
+      }
+    ]
+  },
+  {
+    "site_id": "mbanzakongo",
+    "year": 2026,
+    "title": "Living heritage",
+    "description": "Remains and local traditions connect the current city with the former capital.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1511/"
+      }
+    ]
+  },
+  {
+    "site_id": "zanzibar",
+    "year": 1700,
+    "title": "Port architecture grows",
+    "description": "The town’s stone-built fabric takes shape around coastal exchange.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/173/"
+      }
+    ]
+  },
+  {
+    "site_id": "zanzibar",
+    "year": 1850,
+    "title": "Trading town develops",
+    "description": "Merchants and changing political institutions shape a diverse urban landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/173/"
+      }
+    ]
+  },
+  {
+    "site_id": "zanzibar",
+    "year": 2026,
+    "title": "Living town",
+    "description": "Historic buildings coexist with the everyday life and conservation of an active city.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/173/"
+      }
+    ]
+  },
+  {
+    "site_id": "ephesus",
+    "year": -350,
+    "title": "New city phase",
+    "description": "Hellenistic settlement develops in a changing coastal landscape.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1018/"
+      }
+    ]
+  },
+  {
+    "site_id": "ephesus",
+    "year": 150,
+    "title": "Roman public monuments",
+    "description": "Grand buildings line the principal urban routes.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1018/"
+      }
+    ]
+  },
+  {
+    "site_id": "ephesus",
+    "year": 2026,
+    "title": "Excavated city inland",
+    "description": "Sedimentation and archaeological remains reveal the changing relationship to the sea.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1018/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://www.ephesos.at/en/completed-projects"
+      }
+    ]
+  },
+  {
+    "site_id": "hattusha",
+    "year": -1500,
+    "title": "Imperial city",
+    "description": "Hattusha develops as the capital and focus of regional power.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/377/"
+      }
+    ]
+  },
+  {
+    "site_id": "hattusha",
+    "year": -1250,
+    "title": "Temple and gates",
+    "description": "Monumental temples and fortifications reflect late Bronze Age design.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/377/"
+      }
+    ]
+  },
+  {
+    "site_id": "hattusha",
+    "year": 2026,
+    "title": "Archaeological surveys",
+    "description": "Excavated urban foundations and monumental remains are documented.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/377/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://www.iris.unina.it/handle/11588/886016"
+      }
+    ]
+  },
+  {
+    "site_id": "palmyra",
+    "year": 100,
+    "title": "Urban prosperity",
+    "description": "The oasis city grows into a crossroads of ancient trade and culture.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/23/"
+      }
+    ]
+  },
+  {
+    "site_id": "palmyra",
+    "year": 200,
+    "title": "Monumental urban fabric",
+    "description": "Colonnades and monumental structures reflect interregional architectural traditions.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/23/"
+      }
+    ]
+  },
+  {
+    "site_id": "palmyra",
+    "year": 2026,
+    "title": "Damaged heritage and documentation",
+    "description": "Conservation and records distinguish surviving remains from lost structures.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/23/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://openheritage3d.org/project.php?id=D6CP4M"
+      }
+    ]
+  },
+  {
+    "site_id": "baalbek",
+    "year": -200,
+    "title": "Heliopolis",
+    "description": "The earlier religious centre continues during Hellenistic times.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/294/"
+      }
+    ]
+  },
+  {
+    "site_id": "baalbek",
+    "year": 200,
+    "title": "Roman sanctuary",
+    "description": "Large temple structures develop through successive building programmes.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/294/"
+      }
+    ]
+  },
+  {
+    "site_id": "baalbek",
+    "year": 2026,
+    "title": "Preserved monumental foundations",
+    "description": "Standing columns and foundations document the former ensemble.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/294/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://www.cipaheritagedocumentation.org/wp-content/uploads/2018/12/Alamouri-Gruendig-3D-Reconstruction-of-the-Historic-Baalbek-Lebanon-Based-on-Historical-Aerial-Oblique-and-Terrestrial-Photos.pdf"
+      }
+    ]
+  },
+  {
+    "site_id": "ur-ahwar",
+    "year": -3500,
+    "title": "Early city landscape",
+    "description": "Settlement systems develop in the southern Mesopotamian delta.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1481/"
+      }
+    ]
+  },
+  {
+    "site_id": "ur-ahwar",
+    "year": -2500,
+    "title": "Sumerian urban development",
+    "description": "Urban and administrative traditions grow across the ancient cities.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1481/"
+      }
+    ]
+  },
+  {
+    "site_id": "ur-ahwar",
+    "year": 2026,
+    "title": "Relict cities and marshes",
+    "description": "Archaeological components and living marsh ecosystems form a single serial heritage property.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1481/"
+      }
+    ]
+  },
+  {
+    "site_id": "nalanda",
+    "year": -250,
+    "title": "Early archaeological phase",
+    "description": "The earliest remains in the property indicate a long monastic landscape history.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1502/"
+      }
+    ]
+  },
+  {
+    "site_id": "nalanda",
+    "year": 600,
+    "title": "Scholastic institution",
+    "description": "Organized teaching and monastic life develop through patronage and exchange.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1502/"
+      }
+    ]
+  },
+  {
+    "site_id": "nalanda",
+    "year": 2026,
+    "title": "Excavated courts",
+    "description": "Brick foundations, shrines and educational structures preserve the site’s material history.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1502/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanchi",
+    "year": -250,
+    "title": "Early sanctuary",
+    "description": "The sacred hill begins a long history of Buddhist monumental building.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/524/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanchi",
+    "year": -100,
+    "title": "Monuments develop",
+    "description": "Stone stupas, gates and associated structures expand over time.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/524/"
+      }
+    ]
+  },
+  {
+    "site_id": "sanchi",
+    "year": 2026,
+    "title": "Preserved ensemble",
+    "description": "The site’s surviving monastic and sacred monuments remain protected.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/524/"
+      }
+    ]
+  },
+  {
+    "site_id": "dambulla",
+    "year": -250,
+    "title": "Monastic occupation",
+    "description": "Forest-dwelling monks inhabit natural shelters.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/561/"
+      }
+    ]
+  },
+  {
+    "site_id": "dambulla",
+    "year": 1750,
+    "title": "Renovated shrines",
+    "description": "Long patronage and restoration produce new interior forms and paintings.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/561/"
+      }
+    ]
+  },
+  {
+    "site_id": "dambulla",
+    "year": 2026,
+    "title": "Living pilgrimage place",
+    "description": "The shrine ensemble continues as a protected sacred landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/561/"
+      }
+    ]
+  },
+  {
+    "site_id": "longmen",
+    "year": 490,
+    "title": "Early carving",
+    "description": "Northern Wei patronage contributes early cliffside caves.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1003/"
+      }
+    ]
+  },
+  {
+    "site_id": "longmen",
+    "year": 700,
+    "title": "Tang monumental carving",
+    "description": "Sculptural techniques evolve as large niches and ensembles are created.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1003/"
+      }
+    ]
+  },
+  {
+    "site_id": "longmen",
+    "year": 2026,
+    "title": "Conservation and digital study",
+    "description": "Researchers document existing works and study missing elements separately.",
+    "category": "evidence",
+    "clock": "research",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1003/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://caea.lib.uchicago.edu/dcadp/en/longmenbcc/"
+      }
+    ]
+  },
+  {
+    "site_id": "gyeongju",
+    "year": 600,
+    "title": "Capital institutions",
+    "description": "Monumental religious and civic building traditions expand.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/976/"
+      }
+    ]
+  },
+  {
+    "site_id": "gyeongju",
+    "year": 800,
+    "title": "Cultural flowering",
+    "description": "Stone pagodas, sculptural and architectural forms mark the city’s cultural prominence.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/976/"
+      }
+    ]
+  },
+  {
+    "site_id": "gyeongju",
+    "year": 2026,
+    "title": "Distinct historic belts",
+    "description": "Preserved and excavated monuments document different areas of the former capital.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/976/"
+      }
+    ]
+  },
+  {
+    "site_id": "budjbim",
+    "year": -4050,
+    "title": "Aquaculture development",
+    "description": "Archaeological evidence records an enduring engineered water landscape over millennia.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1577/"
+      }
+    ]
+  },
+  {
+    "site_id": "budjbim",
+    "year": 2010,
+    "title": "Water flow restored",
+    "description": "A cultural weir restores traditional flows after historical drainage.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1577/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://doi.org/10.1080/03122417.2026.2655731"
+      }
+    ]
+  },
+  {
+    "site_id": "budjbim",
+    "year": 2026,
+    "title": "Living Country",
+    "description": "Gunditjmara knowledge and management continue within the heritage landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1577/"
+      },
+      {
+        "label": "Published research or conservation context",
+        "url": "https://doi.org/10.1080/03122417.2026.2655731"
+      }
+    ]
+  },
+  {
+    "site_id": "kakadu",
+    "year": -48000,
+    "title": "Deep-time occupation",
+    "description": "Archaeological evidence places Aboriginal connections to the area in deep time.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/147/"
+      }
+    ]
+  },
+  {
+    "site_id": "kakadu",
+    "year": 1981,
+    "title": "International recognition",
+    "description": "Major parts of the cultural and natural landscape receive World Heritage recognition.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/147/"
+      }
+    ]
+  },
+  {
+    "site_id": "kakadu",
+    "year": 2026,
+    "title": "Co-managed living Country",
+    "description": "Traditional owners and park managers care for diverse ecosystems and heritage.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/147/"
+      }
+    ]
+  },
+  {
+    "site_id": "willandra",
+    "year": -45000,
+    "title": "Lake landscape and occupation",
+    "description": "Pleistocene lake environments preserve evidence of early human activity.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/167/"
+      }
+    ]
+  },
+  {
+    "site_id": "willandra",
+    "year": -16500,
+    "title": "Drying lake system",
+    "description": "The former lake system ceases to function as a lake ecosystem around 18,500 years ago.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/167/"
+      }
+    ]
+  },
+  {
+    "site_id": "willandra",
+    "year": 2026,
+    "title": "Living heritage",
+    "description": "Custodians and conservation teams protect this archaeological and environmental landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/167/"
+      }
+    ]
+  },
+  {
+    "site_id": "taputapuatea",
+    "year": 1350,
+    "title": "Marae development",
+    "description": "Monumental marae traditions develop across the historical period.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1529/"
+      }
+    ]
+  },
+  {
+    "site_id": "taputapuatea",
+    "year": 1750,
+    "title": "Oceanic exchange",
+    "description": "The landscape reflects continuing connections among Polynesian communities.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1529/"
+      }
+    ]
+  },
+  {
+    "site_id": "taputapuatea",
+    "year": 2026,
+    "title": "Protected living heritage",
+    "description": "Custodians retain connections to the lagoon and ceremonial landscape.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1529/"
+      }
+    ]
+  },
+  {
+    "site_id": "levuka",
+    "year": 1820,
+    "title": "Trading port emerges",
+    "description": "Maritime activity develops around existing island communities.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1399/"
+      }
+    ]
+  },
+  {
+    "site_id": "levuka",
+    "year": 1874,
+    "title": "Colonial capital",
+    "description": "The town takes on colonial administrative functions following the cession.",
+    "category": "site",
+    "clock": "history",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Phase reference",
+        "url": "https://whc.unesco.org/en/list/1399/"
+      }
+    ]
+  },
+  {
+    "site_id": "levuka",
+    "year": 2026,
+    "title": "Living waterfront heritage",
+    "description": "The low-rise historic fabric retains evidence of changing cultural and commercial connections.",
+    "category": "heritage",
+    "clock": "heritage",
+    "entry_type": "portal-phase",
+    "evidence_basis": "Source-linked selected historical lens; not measured reconstruction",
+    "scene_effect": "Interpretive scene; modern evidence does not date construction",
+    "sources": [
+      {
+        "label": "Published research or conservation context",
+        "url": "https://whc.unesco.org/en/list/1399/"
+      }
+    ]
   }
 ]

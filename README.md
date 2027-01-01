@@ -1,8 +1,8 @@
 # Wonders — The World Is a Time Machine
 
-**Release:** 50-site atlas · January 2027 · **Format:** one portable HTML application with an editable source package.
+**Release:** 100-site atlas · January 2027 · **Format:** one portable HTML application with an editable source package.
 
-Wonders is now a 50-site planetary atlas: **two preserved deep site atlases (Giza and Hawara)** and **48 interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
+Wonders is now a 100-site planetary atlas: **two preserved deep site atlases (Giza and Hawara)** and **98 interactive, evidence-labelled Timeportals**. A Timeportal is a real-time orbitable *3D-style conceptual diorama* with a three-stage temporal progression and an evidence-labelled civilization HUD. It is not a laser scan, measured reconstruction, photogrammetry model or archaeological ground truth.
 
 ## Run
 
@@ -18,7 +18,8 @@ Open `index.html` in an up-to-date browser. The globe, local natural-language de
 ## Experiences
 
 - **22 original locations with distinct scene compositions:** Göbekli Tepe, Stonehenge, Petra, Machu Picchu, Angkor, Chichén Itzá, Teotihuacan, Borobudur, Rapa Nui, Nan Madol, Tikal, Great Zimbabwe, Pompeii, the Colosseum, the Great Wall, Taj Mahal, Abu Simbel, Sigiriya, Mohenjo-daro, Lalibela, Persepolis and Sacsayhuamán/Cusco.
-- **26 added locations, each with an individually authored scene:** Sahure’s pyramid at Abusir, Aksum, Meroë, Kilwa, Djenné, Bagan, Hampi, Sukhothai, Nara, Taxila, Samarkand, Kuk, Chief Roi Mata’s Domain, Cahokia, Mesa Verde, L’Anse aux Meadows, Palenque, Copán, Tiwanaku, Caral, Brú na Bóinne, Alhambra, Split, the Athens Acropolis, Butrint and Skara Brae.
+- **50 additional locations:** 13 Americas, 12 Europe, 10 Africa, 10 Asia, 5 Oceania. Each includes three source-linked lenses and an original schematic scene. Deep-time lenses extend the global chronology to 50,000 BCE; no new historical precision is implied. Published survey context (including Sarmizegetusa, Ephesus and Budj Bim) is linked only, not imported. Carthage amphitheatre LiDAR is linked with its noncommercial share-alike terms; Palmyra scan remains embargoed and was not acquired. Sensitive living heritage is landscape-scale only.
+- **26 locations retained from the 50-site release, each with an individually authored scene:** Sahure’s pyramid at Abusir, Aksum, Meroë, Kilwa, Djenné, Bagan, Hampi, Sukhothai, Nara, Taxila, Samarkand, Kuk, Chief Roi Mata’s Domain, Cahokia, Mesa Verde, L’Anse aux Meadows, Palenque, Copán, Tiwanaku, Caral, Brú na Bóinne, Alhambra, Split, the Athens Acropolis, Butrint and Skara Brae.
 - Every Timeportal has **three named, dated story phases**, a visual evidence limitation, a time-scoped civilization HUD and a source link.
 - The civilization HUD shows language, writing/records, political setting, engineering, ecological/economic context and population estimates **only when scope and evidence justify a number**. The HUD never synthesizes population-by-year curves.
 - Pompeii now has representative urban architecture and ash-fall stages; Great Zimbabwe, Mohenjo-daro and Lalibela have substantially revised silhouettes.
@@ -29,19 +30,19 @@ Open `index.html` in an up-to-date browser. The globe, local natural-language de
 
 | File | Purpose |
 | --- | --- |
-| `source/sites.json` | Georeferenced 50-site registry; two sites retain `immersive` status, others remain research-level `preview` status plus a new Timeportal scene. |
-| `source/portals.json` | Declarative 48-portal phases, stage sources and clocks; 26 new original schematic feature sets; original 22 native scene cases preserved. |
-| `source/civilization.json` | Evidence-qualified, 144-stage civilization context dataset with scoped population claims. |
+| `source/sites.json` | Georeferenced 100-site registry; two sites retain `immersive` status, others remain research-level `preview` status plus a new Timeportal scene. |
+| `source/portals.json` | Declarative 98-portal phases, stage sources and clocks; 76 individually authored schematic feature sets; original 22 native scene cases preserved. |
+| `source/civilization.json` | Evidence-qualified, 294-stage civilization context dataset with scoped population claims. |
 | `docs/CIVILIZATION_DATA_POLICY.md` | Rules for temporal attribution, evidence classes and population comparisons. |
 | `source/timeportal_engine.js` | Offline Canvas software 3D rendering, camera orbit, phased architecture, controls, PNG export. |
 | `source/timeportal.css` | Timeportal desktop/mobile UI. |
 | `source/timeportal_markup.html` | Portal interface template. |
 | `source/template.html` | Assembled shell + embedded engine source, using placeholder tokens. |
-| `source/chronology.json` | 82 preserved Giza/Hawara chapters plus 144 source-linked Timeportal phase entries (226 total; not 226 long-form chapters). |
+| `source/chronology.json` | 82 preserved Giza/Hawara chapters plus 294 source-linked Timeportal phase entries (376 total; not 376 long-form chapters). |
 | `source/legacy_giza_hawara_v2.html` | Preserved deep Giza/Hawara atlas. |
 | `assets/earth.webp` | Locally generated globe art, not geospatial or satellite proof. |
 | `source/build.py` | Standard-library single HTML builder. |
-| `source/atlas_release.json` | Exact 50-site cohort and entry-type counts, with zero imported measured survey geometry. |
+| `source/atlas_release.json` | Exact 100-site cohort and entry-type counts, with zero imported measured survey geometry. |
 | `source/validate.py` | Geographic, source, evidence and portal data validation. |
 | `tests/` | Desktop, mobile, navigation and rendering smoke tests. |
 
