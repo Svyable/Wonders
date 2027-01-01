@@ -145,6 +145,9 @@ main{height:calc(100dvh - 74px - 132px);min-height:375px;display:grid;grid-templ
 @media(max-width:800px){.dock-civilization{max-width:230px;font-size:9px}}
 
 .project-links{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;color:var(--muted);font-size:10px;line-height:1.4;border-top:1px solid var(--border);padding-top:10px}.project-links a{color:var(--cyan);text-underline-offset:.2em}
+
+/* Calm finite reveals preserve the existing Wonders star and the native globe. */
+.brand-emblem{transform-origin:center;animation:wonders-mark-reveal 3.4s ease-out both}.hero-star{display:inline-block;width:1em;vertical-align:baseline;color:var(--gold);transform-origin:center;animation:wonders-hero-reveal 3.4s ease-out both}.site-feature::after{animation:wonders-feature-reveal 3.4s ease-out both}@keyframes wonders-mark-reveal{0%{transform:rotate(-24deg);box-shadow:0 0 0 transparent}65%{transform:rotate(-8deg);box-shadow:0 0 17px #e9bc7233}100%{transform:rotate(-10deg);box-shadow:0 0 0 transparent}}@keyframes wonders-hero-reveal{0%{transform:scale(.86);opacity:.55}100%{transform:scale(1);opacity:1}}@keyframes wonders-feature-reveal{0%{transform:rotate(-5deg);opacity:.6}100%{transform:rotate(0);opacity:1}}@media(prefers-reduced-motion:reduce){.brand-emblem,.hero-star,.site-feature::after{animation:none!important}}
 </style>
 </head>
 <body>
@@ -155,7 +158,7 @@ main{height:calc(100dvh - 74px - 132px);min-height:375px;display:grid;grid-templ
   <div class="top-actions"><span class="coordinates" id="coords">29.98° N · 31.13° E</span><button class="circle-btn" id="trailBtn" title="My saved trail" aria-label="View my saved trail">☆</button><button class="circle-btn" id="helpBtn" title="About Wonders" aria-label="About Wonders">ⓘ</button></div>
 </header>
 <main>
-  <section class="intro" aria-labelledby="headline"><div class="eyebrow smallcaps">A planet of stories</div><h1 id="headline">The world<br>is a <em>time machine.</em></h1><p>Cross continents. Cross millennia. Discover the places that changed what it means to be human.</p>
+  <section class="intro" aria-labelledby="headline"><div class="eyebrow smallcaps"><span class="hero-star" aria-hidden="true">✦</span> A planet of stories</div><h1 id="headline">The world<br>is a <em>time machine.</em></h1><p>Cross continents. Cross millennia. Discover the places that changed what it means to be human.</p>
     <form id="queryForm" class="searchbox" autocomplete="off"><label class="sr-only" for="query">Ask the planet or search a wonder</label><div class="query-shell"><span class="search-icon" aria-hidden="true">✧</span><input type="search" id="query" placeholder="Take me to the pyramids…" spellcheck="false"/><button class="ask-btn" type="submit" aria-label="Explore search">↗</button></div><div class="searchhint"><span class="live-dot"></span><span>On-device guide · natural-language discovery · no account needed</span></div></form>
     <div class="suggestions" aria-label="Suggested journeys"><button class="chip" data-query="Take me to Giza">Giza pyramids ↗</button><button class="chip" data-query="Show ancient engineering">Ancient engineering</button><button class="chip" data-query="Explore the Americas">Across the Americas</button><button class="chip" data-query="Take me to Hawara">Hawara Labyrinth</button><button class="chip" data-query="Show LiDAR discoveries">LiDAR revelations ✧</button></div>
     <div id="conversation" class="conversation" aria-live="polite"></div>
