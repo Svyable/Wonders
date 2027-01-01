@@ -73,11 +73,20 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
             page.goto(base+'?deep_link=1#site=sahure&year=2026&view=portal')
             expect(page.locator('#tpTitle')).to_have_text(site_map['sahure']['name'])
             expect(page.locator('#tpDate')).to_have_text('2026 CE')
+            # These share URLs differ by fragment only: exercise same-document navigation.
+            page.evaluate("window.__wondersHashNavigationProbe = 'same-document'")
             page.locator('#tpClose').click()
             page.goto(base+'?deep_link=1#site=kakadu&year=-48000&view=portal')
+            assert page.evaluate("window.__wondersHashNavigationProbe") == 'same-document'
             expect(page.locator('#tpTitle')).to_have_text(site_map['kakadu']['name'])
             expect(page.locator('#tpDate')).to_have_text('c. 48,000 BCE')
             expect(page.locator('#tpClockClass')).to_contain_text('Historical occupation')
+            page.locator('#tpClose').click()
+            expect(page.locator('#timeSlider')).to_have_value('-48000')
+            # Fresh document navigation must deliver the same deep-time anchor as well.
+            page.goto(base+'?deep_link=2#site=kakadu&year=-48000&view=portal')
+            expect(page.locator('#tpTitle')).to_have_text(site_map['kakadu']['name'])
+            expect(page.locator('#tpDate')).to_have_text('c. 48,000 BCE')
             page.locator('#tpClose').click()
             expect(page.locator('#timeSlider')).to_have_value('-48000')
             assert not errors,errors

@@ -876,7 +876,25 @@ $('#discoveryRecenter').onclick=()=>{dl.reveal=.65;dl.scale=1;dl.x=dl.y=0;$('#re
 let dlDrag=null;dlCanvas.addEventListener('pointerdown',e=>{dlDrag={x:e.clientX,y:e.clientY,ox:dl.x,oy:dl.y};dlCanvas.setPointerCapture(e.pointerId)});dlCanvas.addEventListener('pointermove',e=>{if(!dlDrag)return;dl.x=clamp(dlDrag.ox+(e.clientX-dlDrag.x)/dlCanvas.clientWidth,-1,1);dl.y=clamp(dlDrag.oy+(e.clientY-dlDrag.y)/dlCanvas.clientHeight,-1,1);dlPaint()});dlCanvas.addEventListener('pointerup',()=>dlDrag=null);dlCanvas.addEventListener('pointercancel',()=>dlDrag=null);dlCanvas.addEventListener('wheel',e=>{e.preventDefault();dl.scale=clamp(dl.scale*(e.deltaY<0?1.13:.88),.8,2.4);dlPaint()},{passive:false});
 const dlResize=new ResizeObserver(()=>{if($('#discoveryLab').classList.contains('open'))dlPaint()});dlResize.observe(dlCanvas);
 
-initGlobe();createMarkers();stars();const startupHash=location.hash;let hash=startupHash.match(/site=([a-z0-9_-]+)(?:&year=(-?\d+))?/);if(hash&&siteMap.has(hash[1])){const id=hash[1],view=new URLSearchParams(startupHash.slice(1)).get('view');focusSite(id,true);setYear(Number(hash[2]??-2500));if(view==='atlas'&&siteMap.get(id).status==='immersive')launchLegacy(id,app.year,window.parent!==window);else if(view==='portal'&&PORTAL_MAP.has(id)){openPortal(id,app.year)}}else{setYear(-2500);focusSite('giza',true)}requestAnimationFrame(frame);
+// A shared fragment can arrive on document load or by navigating within this document.
+function applyDeepLink(fragment){
+ const hash=fragment.match(/site=([a-z0-9_-]+)(?:&year=(-?\d+))?/);
+ if(!hash||!siteMap.has(hash[1]))return false;
+ const id=hash[1],view=new URLSearchParams(fragment.slice(1)).get('view'),year=Number(hash[2]??-2500);
+ // Save the requested fragment before closing a previous scene: closePortal updates the URL.
+ if(tp.id)closePortal();
+ closeOverlay();closeDiscoveryLab();closeBeneath();
+ $('#archive').classList.remove('open');
+ legacyYearRequest=null;
+ focusSite(id,true);setYear(year);
+ if(view==='atlas'&&siteMap.get(id).status==='immersive')launchLegacy(id,app.year,window.parent!==window);
+ else if(view==='portal'&&PORTAL_MAP.has(id))openPortal(id,app.year);
+ return true;
+}
+initGlobe();createMarkers();stars();
+ if(!applyDeepLink(location.hash)){setYear(-2500);focusSite('giza',true)}
+ window.addEventListener('hashchange',()=>applyDeepLink(location.hash));
+ requestAnimationFrame(frame);
 })();
 </script>
 </body></html>
